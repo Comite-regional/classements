@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-28T10:02:32.896821Z",
+    "generated_at": "2026-11-29T10:04:36.313562Z",
     "saison": "2027",
     "ligue": "CR12"
   },
@@ -132,7 +132,7 @@
       "DISCIPLINE": "3"
     },
     {
-      "RANG": "14",
+      "RANG": "15",
       "RANG_LIGUE": "1",
       "DIVISION": "",
       "PRE_INSCRIT": "",
