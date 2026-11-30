@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T10:04:36.313562Z",
+    "generated_at": "2026-11-30T11:21:34.243548Z",
     "saison": "2027",
     "ligue": "CR12"
   },
@@ -29,7 +29,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "OPEN",
       "CAT_CLASS": "ST",
-      "RANG_NAT": "5",
+      "RANG_NAT": "7",
       "_classement_nom": "OPEN Scratch Hommes Arc Classique 2027"
     },
     {
@@ -48,15 +48,15 @@
       "DEPARTEMENT": "49",
       "SCORE1": "442",
       "SCORE2": "431",
-      "SCORE3": "0",
-      "MOY_SCORE": "436",
+      "SCORE3": "428",
+      "MOY_SCORE": "433",
       "DISCIPLINE": "I",
       "DISTANCE": "",
       "BLASON": "",
       "TAE_TYPE": "",
       "CAT_TIR": "OPEN",
       "CAT_CLASS": "ST",
-      "RANG_NAT": "17",
+      "RANG_NAT": "19",
       "_classement_nom": "OPEN Scratch Hommes Arc Classique 2027"
     },
     {
@@ -83,7 +83,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "OPEN",
       "CAT_CLASS": "",
-      "RANG_NAT": "25",
+      "RANG_NAT": "27",
       "_classement_nom": "OPEN Scratch Hommes Arc Classique 2027"
     },
     {
@@ -110,7 +110,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "OPEN",
       "CAT_CLASS": "",
-      "RANG_NAT": "27",
+      "RANG_NAT": "29",
       "_classement_nom": "OPEN Scratch Hommes Arc Classique 2027"
     },
     {
@@ -137,7 +137,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "OPEN",
       "CAT_CLASS": "ST",
-      "RANG_NAT": "30",
+      "RANG_NAT": "32",
       "_classement_nom": "OPEN Scratch Hommes Arc Classique 2027"
     },
     {
@@ -164,7 +164,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "FEDERAL",
       "CAT_CLASS": "SOURD",
-      "RANG_NAT": "15",
+      "RANG_NAT": "14",
       "_classement_nom": "FEDERAL Scratch Hommes Arc Classique 2027"
     },
     {
@@ -181,10 +181,10 @@
       "NOM_ABREGE": "SILLE LE GUILLAUME",
       "CODE_STRUCTURE": "1272109",
       "DEPARTEMENT": "72",
-      "SCORE1": "416",
-      "SCORE2": "412",
-      "SCORE3": "407",
-      "MOY_SCORE": "411",
+      "SCORE1": "419",
+      "SCORE2": "416",
+      "SCORE3": "412",
+      "MOY_SCORE": "415",
       "DISCIPLINE": "I",
       "DISTANCE": "",
       "BLASON": "",
@@ -236,9 +236,9 @@
       "CODE_STRUCTURE": "1272108",
       "DEPARTEMENT": "72",
       "SCORE1": "404",
-      "SCORE2": "0",
+      "SCORE2": "369",
       "SCORE3": "0",
-      "MOY_SCORE": "404",
+      "MOY_SCORE": "386",
       "DISCIPLINE": "I",
       "DISTANCE": "",
       "BLASON": "",
@@ -272,7 +272,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "FEDERAL",
       "CAT_CLASS": "",
-      "RANG_NAT": "7",
+      "RANG_NAT": "8",
       "_classement_nom": "FEDERAL Scratch Hommes Arc à Poulies 2027"
     },
     {
@@ -434,7 +434,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "OPEN",
       "CAT_CLASS": "",
-      "RANG_NAT": "30",
+      "RANG_NAT": "31",
       "_classement_nom": "OPEN Scratch Hommes Arc à Poulies 2027"
     },
     {
@@ -480,8 +480,8 @@
       "DEPARTEMENT": "72",
       "SCORE1": "491",
       "SCORE2": "486",
-      "SCORE3": "0",
-      "MOY_SCORE": "488",
+      "SCORE3": "447",
+      "MOY_SCORE": "474",
       "DISCIPLINE": "I",
       "DISTANCE": "",
       "BLASON": "",
@@ -505,10 +505,10 @@
       "NOM_ABREGE": "LE MANS MAINE",
       "CODE_STRUCTURE": "1272108",
       "DEPARTEMENT": "72",
-      "SCORE1": "381",
-      "SCORE2": "363",
-      "SCORE3": "0",
-      "MOY_SCORE": "372",
+      "SCORE1": "462",
+      "SCORE2": "381",
+      "SCORE3": "363",
+      "MOY_SCORE": "402",
       "DISCIPLINE": "I",
       "DISTANCE": "",
       "BLASON": "",
@@ -559,17 +559,17 @@
       "NOM_ABREGE": "LE MANS MAINE",
       "CODE_STRUCTURE": "1272108",
       "DEPARTEMENT": "72",
-      "SCORE1": "156",
-      "SCORE2": "0",
+      "SCORE1": "188",
+      "SCORE2": "156",
       "SCORE3": "0",
-      "MOY_SCORE": "156",
+      "MOY_SCORE": "172",
       "DISCIPLINE": "I",
       "DISTANCE": "",
       "BLASON": "",
       "TAE_TYPE": "",
       "CAT_TIR": "HV1",
       "CAT_CLASS": "",
-      "RANG_NAT": "5",
+      "RANG_NAT": "6",
       "_classement_nom": "HV1 Scratch Mixte 2027"
     },
     {
