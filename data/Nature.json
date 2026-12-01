@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T11:21:34.243548Z",
+    "generated_at": "2026-12-01T18:58:34.296025Z",
     "saison": "2027",
     "ligue": "CR12"
   },
@@ -380,7 +380,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "30",
+      "RANG_NAT": "31",
       "_classement_nom": "Senior 1 Homme Arc Nu 2027"
     },
     {
@@ -488,7 +488,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "77",
+      "RANG_NAT": "78",
       "_classement_nom": "Senior 2 Femme Arc Nu 2027"
     },
     {
@@ -515,7 +515,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "40",
+      "RANG_NAT": "41",
       "_classement_nom": "Senior 3 Homme Arc Nu 2027"
     },
     {
@@ -542,7 +542,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "85",
+      "RANG_NAT": "86",
       "_classement_nom": "Senior 3 Homme Arc Nu 2027"
     },
     {
@@ -569,7 +569,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "94",
+      "RANG_NAT": "95",
       "_classement_nom": "Senior 3 Homme Arc Nu 2027"
     },
     {
@@ -596,7 +596,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "112",
+      "RANG_NAT": "113",
       "_classement_nom": "Senior 3 Homme Arc Nu 2027"
     },
     {
@@ -623,7 +623,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "145",
+      "RANG_NAT": "146",
       "_classement_nom": "Senior 3 Homme Arc Nu 2027"
     },
     {
@@ -723,15 +723,15 @@
       "DEPARTEMENT": "72",
       "SCORE1": "480",
       "SCORE2": "335",
-      "SCORE3": "0",
-      "MOY_SCORE": "407",
+      "SCORE3": "295",
+      "MOY_SCORE": "370",
       "DISCIPLINE": "N",
       "DISTANCE": "",
       "BLASON": "",
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "62",
+      "RANG_NAT": "76",
       "_classement_nom": "Senior 2 Homme Arc Droit 2027"
     },
     {
@@ -785,7 +785,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "38",
+      "RANG_NAT": "39",
       "_classement_nom": "Senior 3 Homme Arc Droit 2027"
     },
     {
@@ -1001,7 +1001,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "49",
+      "RANG_NAT": "50",
       "_classement_nom": "Senior 2 Femme Arc Chasse 2027"
     },
     {
@@ -1109,7 +1109,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "165",
+      "RANG_NAT": "166",
       "_classement_nom": "Senior 3 Homme Arc Chasse 2027"
     },
     {
@@ -1136,7 +1136,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "193",
+      "RANG_NAT": "196",
       "_classement_nom": "Senior 3 Homme Arc Chasse 2027"
     },
     {
@@ -1290,15 +1290,15 @@
       "DEPARTEMENT": "72",
       "SCORE1": "520",
       "SCORE2": "510",
-      "SCORE3": "470",
-      "MOY_SCORE": "500",
+      "SCORE3": "480",
+      "MOY_SCORE": "503",
       "DISCIPLINE": "N",
       "DISTANCE": "",
       "BLASON": "",
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "12",
+      "RANG_NAT": "11",
       "_classement_nom": "Senior 1 Femme Arc Libre 2027"
     },
     {

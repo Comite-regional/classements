@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T11:21:34.243548Z",
+    "generated_at": "2026-12-01T18:58:34.296025Z",
     "saison": "2027",
     "ligue": "CR12"
   },
@@ -29,7 +29,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "OPEN",
       "CAT_CLASS": "ST",
-      "RANG_NAT": "7",
+      "RANG_NAT": "6",
       "_classement_nom": "OPEN Scratch Hommes Arc Classique 2027"
     },
     {
@@ -73,17 +73,17 @@
       "NOM_ABREGE": "BEIGNON BASSET",
       "CODE_STRUCTURE": "1285131",
       "DEPARTEMENT": "85",
-      "SCORE1": "411",
-      "SCORE2": "402",
-      "SCORE3": "388",
-      "MOY_SCORE": "400",
+      "SCORE1": "467",
+      "SCORE2": "411",
+      "SCORE3": "402",
+      "MOY_SCORE": "426",
       "DISCIPLINE": "I",
       "DISTANCE": "",
       "BLASON": "",
       "TAE_TYPE": "",
       "CAT_TIR": "OPEN",
       "CAT_CLASS": "",
-      "RANG_NAT": "27",
+      "RANG_NAT": "23",
       "_classement_nom": "OPEN Scratch Hommes Arc Classique 2027"
     },
     {
@@ -170,6 +170,33 @@
     {
       "Rang_ligue": 2,
       "RANG": 2,
+      "NO_LICENCE": "0960081S",
+      "NOM_PERSONNE": "GUERIN",
+      "PRENOM_PERSONNE": "Gaetan",
+      "SEXE": "H",
+      "ARME": "C",
+      "CAT": "S2",
+      "CATEGORIE": "S2",
+      "NOM_STRUCTURE": "LES ARCHERS DE LA DIGUE",
+      "NOM_ABREGE": "MONTAIGU",
+      "CODE_STRUCTURE": "1285121",
+      "DEPARTEMENT": "85",
+      "SCORE1": "416",
+      "SCORE2": "0",
+      "SCORE3": "0",
+      "MOY_SCORE": "416",
+      "DISCIPLINE": "I",
+      "DISTANCE": "",
+      "BLASON": "",
+      "TAE_TYPE": "",
+      "CAT_TIR": "FEDERAL",
+      "CAT_CLASS": "NEI",
+      "RANG_NAT": "21",
+      "_classement_nom": "FEDERAL Scratch Hommes Arc Classique 2027"
+    },
+    {
+      "Rang_ligue": 3,
+      "RANG": 3,
       "NO_LICENCE": "1035056O",
       "NOM_PERSONNE": "ROBERT",
       "PRENOM_PERSONNE": "Olivier",
@@ -191,7 +218,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "FEDERAL",
       "CAT_CLASS": "",
-      "RANG_NAT": "21",
+      "RANG_NAT": "22",
       "_classement_nom": "FEDERAL Scratch Hommes Arc Classique 2027"
     },
     {
@@ -353,7 +380,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "OPEN",
       "CAT_CLASS": "ST",
-      "RANG_NAT": "5",
+      "RANG_NAT": "6",
       "_classement_nom": "OPEN Scratch Hommes Arc à Poulies 2027"
     },
     {
