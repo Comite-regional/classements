@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-01T18:58:34.296025Z",
+    "generated_at": "2026-12-03T00:10:59.525092Z",
     "saison": "2027",
     "ligue": "CR12"
   },
@@ -326,7 +326,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "19",
+      "RANG_NAT": "20",
       "_classement_nom": "U18-U21 Femme Arc Nu 2027"
     },
     {
@@ -353,7 +353,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "10",
+      "RANG_NAT": "11",
       "_classement_nom": "U18 Femme Arc Nu 2027"
     },
     {
@@ -434,7 +434,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "65",
+      "RANG_NAT": "66",
       "_classement_nom": "Senior 2 Homme Arc Nu 2027"
     },
     {
@@ -488,7 +488,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "78",
+      "RANG_NAT": "79",
       "_classement_nom": "Senior 2 Femme Arc Nu 2027"
     },
     {
@@ -731,7 +731,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "76",
+      "RANG_NAT": "77",
       "_classement_nom": "Senior 2 Homme Arc Droit 2027"
     },
     {
@@ -758,7 +758,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "34",
+      "RANG_NAT": "35",
       "_classement_nom": "Senior 2 Femme Arc Droit 2027"
     },
     {
@@ -839,7 +839,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "111",
+      "RANG_NAT": "112",
       "_classement_nom": "Senior 3 Homme Arc Droit 2027"
     },
     {
@@ -1055,7 +1055,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "39",
+      "RANG_NAT": "40",
       "_classement_nom": "Senior 3 Homme Arc Chasse 2027"
     },
     {
@@ -1082,7 +1082,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "77",
+      "RANG_NAT": "76",
       "_classement_nom": "Senior 3 Homme Arc Chasse 2027"
     },
     {
@@ -1331,6 +1331,33 @@
     {
       "Rang_ligue": 2,
       "RANG": 2,
+      "NO_LICENCE": "0835938D",
+      "NOM_PERSONNE": "RATEL",
+      "PRENOM_PERSONNE": "Christophe",
+      "SEXE": "H",
+      "ARME": "L",
+      "CAT": "S2",
+      "CATEGORIE": "S2",
+      "NOM_STRUCTURE": "ARC DU MAINE (LE MANS)",
+      "NOM_ABREGE": "LE MANS MAINE",
+      "CODE_STRUCTURE": "1272108",
+      "DEPARTEMENT": "72",
+      "SCORE1": "735",
+      "SCORE2": "720",
+      "SCORE3": "720",
+      "MOY_SCORE": "725",
+      "DISCIPLINE": "N",
+      "DISTANCE": "",
+      "BLASON": "",
+      "TAE_TYPE": "",
+      "CAT_TIR": "",
+      "CAT_CLASS": "",
+      "RANG_NAT": "4",
+      "_classement_nom": "Senior 2 Homme Arc Libre 2027"
+    },
+    {
+      "Rang_ligue": 3,
+      "RANG": 3,
       "NO_LICENCE": "0913608C",
       "NOM_PERSONNE": "PEDRON",
       "PRENOM_PERSONNE": "Anthony",
@@ -1352,34 +1379,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6",
-      "_classement_nom": "Senior 2 Homme Arc Libre 2027"
-    },
-    {
-      "Rang_ligue": 3,
-      "RANG": 3,
-      "NO_LICENCE": "0835938D",
-      "NOM_PERSONNE": "RATEL",
-      "PRENOM_PERSONNE": "Christophe",
-      "SEXE": "H",
-      "ARME": "L",
-      "CAT": "S2",
-      "CATEGORIE": "S2",
-      "NOM_STRUCTURE": "ARC DU MAINE (LE MANS)",
-      "NOM_ABREGE": "LE MANS MAINE",
-      "CODE_STRUCTURE": "1272108",
-      "DEPARTEMENT": "72",
-      "SCORE1": "720",
-      "SCORE2": "720",
-      "SCORE3": "710",
-      "MOY_SCORE": "716",
-      "DISCIPLINE": "N",
-      "DISTANCE": "",
-      "BLASON": "",
-      "TAE_TYPE": "",
-      "CAT_TIR": "",
-      "CAT_CLASS": "",
-      "RANG_NAT": "10",
+      "RANG_NAT": "7",
       "_classement_nom": "Senior 2 Homme Arc Libre 2027"
     },
     {
