@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-03T00:10:59.525092Z",
+    "generated_at": "2026-12-04T02:59:53.774137Z",
     "saison": "2027",
     "ligue": "CR12"
   },
@@ -299,7 +299,7 @@
       "TAE_TYPE": "I",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "11",
+      "RANG_NAT": "12",
       "_classement_nom": "Scratch Femme Classique 2027"
     },
     {
@@ -623,7 +623,7 @@
       "TAE_TYPE": "I",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2",
+      "RANG_NAT": "3",
       "_classement_nom": "Senior 2 Femme Arc Classique 2027"
     },
     {
