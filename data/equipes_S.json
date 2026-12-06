@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-05T10:26:21.288482Z",
+    "generated_at": "2026-12-06T10:07:39.451657Z",
     "saison": "2027",
     "ligue": "CR12"
   },
@@ -552,7 +552,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "284",
+      "RANG": "283",
       "RANG_LIGUE": "27",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -573,7 +573,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "290",
+      "RANG": "289",
       "RANG_LIGUE": "28",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -594,7 +594,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "292",
+      "RANG": "291",
       "RANG_LIGUE": "29",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -615,7 +615,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "301",
+      "RANG": "300",
       "RANG_LIGUE": "30",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -1056,7 +1056,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "638",
+      "RANG": "640",
       "RANG_LIGUE": "51",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -1077,7 +1077,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "649",
+      "RANG": "650",
       "RANG_LIGUE": "52",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -1476,7 +1476,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "958",
+      "RANG": "957",
       "RANG_LIGUE": "71",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -1560,7 +1560,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "993",
+      "RANG": "992",
       "RANG_LIGUE": "75",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2232,7 +2232,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "213",
+      "RANG": "214",
       "RANG_LIGUE": "20",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2274,7 +2274,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "221",
+      "RANG": "222",
       "RANG_LIGUE": "22",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2379,7 +2379,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "239",
+      "RANG": "240",
       "RANG_LIGUE": "27",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2421,7 +2421,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "286",
+      "RANG": "287",
       "RANG_LIGUE": "29",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2442,7 +2442,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "291",
+      "RANG": "292",
       "RANG_LIGUE": "30",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2463,7 +2463,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "302",
+      "RANG": "303",
       "RANG_LIGUE": "31",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2484,7 +2484,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "314",
+      "RANG": "315",
       "RANG_LIGUE": "32",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2505,7 +2505,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "329",
+      "RANG": "330",
       "RANG_LIGUE": "33",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2526,7 +2526,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "362",
+      "RANG": "363",
       "RANG_LIGUE": "34",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2547,7 +2547,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "382",
+      "RANG": "383",
       "RANG_LIGUE": "35",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2568,7 +2568,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "390",
+      "RANG": "391",
       "RANG_LIGUE": "36",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2589,7 +2589,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "428",
+      "RANG": "429",
       "RANG_LIGUE": "37",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2610,7 +2610,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "453",
+      "RANG": "454",
       "RANG_LIGUE": "38",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2631,7 +2631,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "454",
+      "RANG": "455",
       "RANG_LIGUE": "39",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2652,7 +2652,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "465",
+      "RANG": "467",
       "RANG_LIGUE": "40",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2673,7 +2673,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "478",
+      "RANG": "480",
       "RANG_LIGUE": "41",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2694,7 +2694,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "524",
+      "RANG": "526",
       "RANG_LIGUE": "42",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2715,7 +2715,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "540",
+      "RANG": "542",
       "RANG_LIGUE": "43",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2736,7 +2736,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "577",
+      "RANG": "579",
       "RANG_LIGUE": "44",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2757,7 +2757,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "595",
+      "RANG": "596",
       "RANG_LIGUE": "45",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2778,7 +2778,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "598",
+      "RANG": "599",
       "RANG_LIGUE": "46",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2799,7 +2799,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "609",
+      "RANG": "610",
       "RANG_LIGUE": "47",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2820,7 +2820,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "618",
+      "RANG": "619",
       "RANG_LIGUE": "48",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2841,7 +2841,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "627",
+      "RANG": "628",
       "RANG_LIGUE": "49",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2862,7 +2862,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "636",
+      "RANG": "637",
       "RANG_LIGUE": "50",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2883,7 +2883,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "648",
+      "RANG": "649",
       "RANG_LIGUE": "51",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2925,7 +2925,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "665",
+      "RANG": "666",
       "RANG_LIGUE": "53",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2967,7 +2967,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "681",
+      "RANG": "682",
       "RANG_LIGUE": "55",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2988,7 +2988,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "687",
+      "RANG": "688",
       "RANG_LIGUE": "56",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -3009,7 +3009,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "693",
+      "RANG": "694",
       "RANG_LIGUE": "57",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -3030,7 +3030,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "725",
+      "RANG": "727",
       "RANG_LIGUE": "58",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -3051,7 +3051,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "772",
+      "RANG": "774",
       "RANG_LIGUE": "59",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -3072,7 +3072,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "778",
+      "RANG": "780",
       "RANG_LIGUE": "60",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -3093,7 +3093,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "826",
+      "RANG": "828",
       "RANG_LIGUE": "61",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -3114,7 +3114,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "827",
+      "RANG": "829",
       "RANG_LIGUE": "62",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -3135,7 +3135,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "834",
+      "RANG": "836",
       "RANG_LIGUE": "63",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -3156,7 +3156,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "850",
+      "RANG": "851",
       "RANG_LIGUE": "64",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -3177,7 +3177,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "856",
+      "RANG": "857",
       "RANG_LIGUE": "65",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -3198,7 +3198,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "894",
+      "RANG": "895",
       "RANG_LIGUE": "66",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -3219,7 +3219,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "902",
+      "RANG": "903",
       "RANG_LIGUE": "67",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -3240,7 +3240,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "917",
+      "RANG": "918",
       "RANG_LIGUE": "68",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -3261,7 +3261,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "927",
+      "RANG": "928",
       "RANG_LIGUE": "69",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -3282,7 +3282,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "951",
+      "RANG": "952",
       "RANG_LIGUE": "70",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -3303,7 +3303,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "974",
+      "RANG": "975",
       "RANG_LIGUE": "71",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -3513,7 +3513,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "47",
+      "RANG": "48",
       "RANG_LIGUE": "3",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -3786,7 +3786,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "155",
+      "RANG": "157",
       "RANG_LIGUE": "16",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -3807,7 +3807,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "169",
+      "RANG": "168",
       "RANG_LIGUE": "17",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -3828,7 +3828,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "193",
+      "RANG": "191",
       "RANG_LIGUE": "18",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -3849,7 +3849,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "214",
+      "RANG": "213",
       "RANG_LIGUE": "19",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -3870,7 +3870,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "243",
+      "RANG": "242",
       "RANG_LIGUE": "20",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -3891,7 +3891,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "246",
+      "RANG": "245",
       "RANG_LIGUE": "21",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -3912,7 +3912,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "270",
+      "RANG": "269",
       "RANG_LIGUE": "22",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -3933,7 +3933,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "275",
+      "RANG": "270",
       "RANG_LIGUE": "23",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -3954,7 +3954,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "287",
+      "RANG": "291",
       "RANG_LIGUE": "24",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -3975,7 +3975,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "294",
+      "RANG": "293",
       "RANG_LIGUE": "25",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -3996,7 +3996,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "297",
+      "RANG": "296",
       "RANG_LIGUE": "26",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4017,7 +4017,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "327",
+      "RANG": "326",
       "RANG_LIGUE": "27",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4038,7 +4038,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "330",
+      "RANG": "328",
       "RANG_LIGUE": "28",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4059,7 +4059,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "359",
+      "RANG": "358",
       "RANG_LIGUE": "29",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4080,7 +4080,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "376",
+      "RANG": "375",
       "RANG_LIGUE": "30",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4101,7 +4101,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "385",
+      "RANG": "384",
       "RANG_LIGUE": "31",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4122,7 +4122,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "392",
+      "RANG": "391",
       "RANG_LIGUE": "32",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4143,7 +4143,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "412",
+      "RANG": "411",
       "RANG_LIGUE": "33",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4164,7 +4164,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "422",
+      "RANG": "421",
       "RANG_LIGUE": "34",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4185,7 +4185,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "457",
+      "RANG": "458",
       "RANG_LIGUE": "35",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4206,7 +4206,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "463",
+      "RANG": "462",
       "RANG_LIGUE": "36",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4227,7 +4227,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "513",
+      "RANG": "512",
       "RANG_LIGUE": "37",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4248,7 +4248,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "516",
+      "RANG": "515",
       "RANG_LIGUE": "38",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4269,7 +4269,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "553",
+      "RANG": "552",
       "RANG_LIGUE": "39",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4290,7 +4290,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "564",
+      "RANG": "563",
       "RANG_LIGUE": "40",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4311,7 +4311,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "568",
+      "RANG": "567",
       "RANG_LIGUE": "41",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4332,7 +4332,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "581",
+      "RANG": "580",
       "RANG_LIGUE": "42",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4353,7 +4353,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "599",
+      "RANG": "598",
       "RANG_LIGUE": "43",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4374,7 +4374,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "616",
+      "RANG": "615",
       "RANG_LIGUE": "44",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4395,7 +4395,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "623",
+      "RANG": "620",
       "RANG_LIGUE": "45",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4416,7 +4416,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "626",
+      "RANG": "624",
       "RANG_LIGUE": "46",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4437,7 +4437,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "650",
+      "RANG": "648",
       "RANG_LIGUE": "47",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4479,7 +4479,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "676",
+      "RANG": "675",
       "RANG_LIGUE": "49",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4500,7 +4500,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "693",
+      "RANG": "692",
       "RANG_LIGUE": "50",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4521,7 +4521,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "694",
+      "RANG": "693",
       "RANG_LIGUE": "51",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4563,7 +4563,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "726",
+      "RANG": "725",
       "RANG_LIGUE": "53",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4584,7 +4584,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "747",
+      "RANG": "746",
       "RANG_LIGUE": "54",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4605,7 +4605,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "755",
+      "RANG": "754",
       "RANG_LIGUE": "55",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4626,7 +4626,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "773",
+      "RANG": "771",
       "RANG_LIGUE": "56",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4647,7 +4647,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "774",
+      "RANG": "773",
       "RANG_LIGUE": "57",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4689,7 +4689,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "806",
+      "RANG": "805",
       "RANG_LIGUE": "59",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4710,7 +4710,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "829",
+      "RANG": "827",
       "RANG_LIGUE": "60",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4731,7 +4731,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "833",
+      "RANG": "831",
       "RANG_LIGUE": "61",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4752,7 +4752,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "846",
+      "RANG": "844",
       "RANG_LIGUE": "62",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4794,7 +4794,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "33",
+      "RANG": "35",
       "RANG_LIGUE": "2",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4815,19 +4815,19 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "38",
+      "RANG": "39",
       "RANG_LIGUE": "3",
       "DIVISION": "",
       "PRE_INSCRIT": "",
       "QUOTA": "",
-      "NOM_ABREGE": "MONTREUIL JUIGNE",
-      "NOM_STRUCTURE": "MONTREUIL JUIGNE TIR A L'ARC",
+      "NOM_ABREGE": "EVRON",
+      "NOM_STRUCTURE": "CLUB ATHLETIQUE EVRONNAIS",
       "SEXE_EQUIPE": "F",
       "ARME_EQUIPE": "P",
       "CATEGORIE_CLASSEMENT": "Arc à Poulies Femme 2027",
-      "CODE_STRUCTURE": "1249067",
+      "CODE_STRUCTURE": "1253076",
       "VILLE": "",
-      "DEPARTEMENT": "49",
+      "DEPARTEMENT": "53",
       "SCORE1": "559",
       "SCORE2": "0",
       "SCORE3": "0",
@@ -4862,14 +4862,14 @@
       "DIVISION": "",
       "PRE_INSCRIT": "",
       "QUOTA": "",
-      "NOM_ABREGE": "EVRON",
-      "NOM_STRUCTURE": "CLUB ATHLETIQUE EVRONNAIS",
+      "NOM_ABREGE": "MONTREUIL JUIGNE",
+      "NOM_STRUCTURE": "MONTREUIL JUIGNE TIR A L'ARC",
       "SEXE_EQUIPE": "F",
       "ARME_EQUIPE": "P",
       "CATEGORIE_CLASSEMENT": "Arc à Poulies Femme 2027",
-      "CODE_STRUCTURE": "1253076",
+      "CODE_STRUCTURE": "1249067",
       "VILLE": "",
-      "DEPARTEMENT": "53",
+      "DEPARTEMENT": "49",
       "SCORE1": "559",
       "SCORE2": "0",
       "SCORE3": "0",
@@ -4983,7 +4983,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "153",
+      "RANG": "154",
       "RANG_LIGUE": "11",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -5004,7 +5004,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "171",
+      "RANG": "172",
       "RANG_LIGUE": "12",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -5025,7 +5025,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "188",
+      "RANG": "192",
       "RANG_LIGUE": "13",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -5046,7 +5046,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "212",
+      "RANG": "214",
       "RANG_LIGUE": "14",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -5067,7 +5067,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "240",
+      "RANG": "241",
       "RANG_LIGUE": "15",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -5088,7 +5088,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "244",
+      "RANG": "245",
       "RANG_LIGUE": "16",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -5109,29 +5109,8 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "285",
-      "RANG_LIGUE": "17",
-      "DIVISION": "",
-      "PRE_INSCRIT": "",
-      "QUOTA": "",
-      "NOM_ABREGE": "LA FLECHE",
-      "NOM_STRUCTURE": "COMPAGNIE D'ARC DE LA FLECHE",
-      "SEXE_EQUIPE": "F",
-      "ARME_EQUIPE": "P",
-      "CATEGORIE_CLASSEMENT": "Arc à Poulies Femme 2027",
-      "CODE_STRUCTURE": "1272098",
-      "VILLE": "",
-      "DEPARTEMENT": "72",
-      "SCORE1": "513",
-      "SCORE2": "0",
-      "SCORE3": "0",
-      "MOY_SCORE": "513",
-      "_classement_nom": "Arc à Poulies Femme 2027",
-      "DISCIPLINE": "S"
-    },
-    {
       "RANG": "286",
-      "RANG_LIGUE": "18",
+      "RANG_LIGUE": "17",
       "DIVISION": "",
       "PRE_INSCRIT": "",
       "QUOTA": "",
@@ -5151,7 +5130,28 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "351",
+      "RANG": "287",
+      "RANG_LIGUE": "18",
+      "DIVISION": "",
+      "PRE_INSCRIT": "",
+      "QUOTA": "",
+      "NOM_ABREGE": "LA FLECHE",
+      "NOM_STRUCTURE": "COMPAGNIE D'ARC DE LA FLECHE",
+      "SEXE_EQUIPE": "F",
+      "ARME_EQUIPE": "P",
+      "CATEGORIE_CLASSEMENT": "Arc à Poulies Femme 2027",
+      "CODE_STRUCTURE": "1272098",
+      "VILLE": "",
+      "DEPARTEMENT": "72",
+      "SCORE1": "513",
+      "SCORE2": "0",
+      "SCORE3": "0",
+      "MOY_SCORE": "513",
+      "_classement_nom": "Arc à Poulies Femme 2027",
+      "DISCIPLINE": "S"
+    },
+    {
+      "RANG": "350",
       "RANG_LIGUE": "19",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -5172,7 +5172,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "371",
+      "RANG": "372",
       "RANG_LIGUE": "20",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -5193,7 +5193,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "397",
+      "RANG": "398",
       "RANG_LIGUE": "21",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -5214,7 +5214,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "415",
+      "RANG": "416",
       "RANG_LIGUE": "22",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -5235,7 +5235,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "417",
+      "RANG": "418",
       "RANG_LIGUE": "23",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -5256,7 +5256,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "419",
+      "RANG": "420",
       "RANG_LIGUE": "24",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -5277,7 +5277,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "424",
+      "RANG": "425",
       "RANG_LIGUE": "25",
       "DIVISION": "",
       "PRE_INSCRIT": "",
