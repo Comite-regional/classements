@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-07T11:15:06.299940Z",
+    "generated_at": "2026-12-08T12:59:37.927703Z",
     "saison": "2027",
     "ligue": "CR12"
   },
@@ -3323,7 +3323,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "73",
+      "RANG_NAT": "74",
       "_classement_nom": "Scratch Femme Arc Droit 2027"
     },
     {
@@ -3350,7 +3350,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "75",
+      "RANG_NAT": "76",
       "_classement_nom": "Scratch Femme Arc Droit 2027"
     },
     {
@@ -4079,7 +4079,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "31",
+      "RANG_NAT": "32",
       "_classement_nom": "Senior 3 Femme Arc Droit 2027"
     },
     {
@@ -4193,17 +4193,17 @@
     {
       "Rang_ligue": 3,
       "RANG": 3,
-      "NO_LICENCE": "0970386T",
-      "NOM_PERSONNE": "BARRAUD",
-      "PRENOM_PERSONNE": "Eric",
+      "NO_LICENCE": "0427934W",
+      "NOM_PERSONNE": "ADET",
+      "PRENOM_PERSONNE": "Yves",
       "SEXE": "H",
       "ARME": "H",
-      "CAT": "S2",
-      "CATEGORIE": "S2",
-      "NOM_STRUCTURE": "ARCHERS DE LA CHOUANNERIE",
-      "NOM_ABREGE": "LES MAGNILS REIGNIERS",
-      "CODE_STRUCTURE": "1285130",
-      "DEPARTEMENT": "85",
+      "CAT": "S3",
+      "CATEGORIE": "S3",
+      "NOM_STRUCTURE": "ASSO NOUVELLE DES ARCHERS DE LA NATURE - LE MANS",
+      "NOM_ABREGE": "LE MANS NATURE",
+      "CODE_STRUCTURE": "1272103",
+      "DEPARTEMENT": "72",
       "SCORE1": "298",
       "SCORE2": "0",
       "SCORE3": "0",
@@ -4220,17 +4220,17 @@
     {
       "Rang_ligue": 4,
       "RANG": 4,
-      "NO_LICENCE": "0427934W",
-      "NOM_PERSONNE": "ADET",
-      "PRENOM_PERSONNE": "Yves",
+      "NO_LICENCE": "0970386T",
+      "NOM_PERSONNE": "BARRAUD",
+      "PRENOM_PERSONNE": "Eric",
       "SEXE": "H",
       "ARME": "H",
-      "CAT": "S3",
-      "CATEGORIE": "S3",
-      "NOM_STRUCTURE": "ASSO NOUVELLE DES ARCHERS DE LA NATURE - LE MANS",
-      "NOM_ABREGE": "LE MANS NATURE",
-      "CODE_STRUCTURE": "1272103",
-      "DEPARTEMENT": "72",
+      "CAT": "S2",
+      "CATEGORIE": "S2",
+      "NOM_STRUCTURE": "ARCHERS DE LA CHOUANNERIE",
+      "NOM_ABREGE": "LES MAGNILS REIGNIERS",
+      "CODE_STRUCTURE": "1285130",
+      "DEPARTEMENT": "85",
       "SCORE1": "298",
       "SCORE2": "0",
       "SCORE3": "0",
@@ -4349,7 +4349,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "143",
+      "RANG_NAT": "144",
       "_classement_nom": "Scratch Homme Arc Chasse 2027"
     },
     {
@@ -4376,7 +4376,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "146",
+      "RANG_NAT": "147",
       "_classement_nom": "Scratch Homme Arc Chasse 2027"
     },
     {
@@ -4403,7 +4403,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "152",
+      "RANG_NAT": "153",
       "_classement_nom": "Scratch Homme Arc Chasse 2027"
     },
     {
@@ -4430,7 +4430,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "170",
+      "RANG_NAT": "171",
       "_classement_nom": "Scratch Homme Arc Chasse 2027"
     },
     {
@@ -4457,7 +4457,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "184",
+      "RANG_NAT": "185",
       "_classement_nom": "Scratch Homme Arc Chasse 2027"
     },
     {
@@ -4484,7 +4484,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "204",
+      "RANG_NAT": "207",
       "_classement_nom": "Scratch Homme Arc Chasse 2027"
     },
     {
@@ -4511,7 +4511,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "214",
+      "RANG_NAT": "216",
       "_classement_nom": "Scratch Homme Arc Chasse 2027"
     },
     {
@@ -4538,7 +4538,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "221",
+      "RANG_NAT": "223",
       "_classement_nom": "Scratch Homme Arc Chasse 2027"
     },
     {
@@ -4565,7 +4565,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "225",
+      "RANG_NAT": "227",
       "_classement_nom": "Scratch Homme Arc Chasse 2027"
     },
     {
@@ -4592,7 +4592,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "237",
+      "RANG_NAT": "239",
       "_classement_nom": "Scratch Homme Arc Chasse 2027"
     },
     {
@@ -4619,7 +4619,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "249",
+      "RANG_NAT": "250",
       "_classement_nom": "Scratch Homme Arc Chasse 2027"
     },
     {
@@ -4646,7 +4646,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "253",
+      "RANG_NAT": "254",
       "_classement_nom": "Scratch Homme Arc Chasse 2027"
     },
     {
@@ -4673,7 +4673,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "262",
+      "RANG_NAT": "263",
       "_classement_nom": "Scratch Homme Arc Chasse 2027"
     },
     {
@@ -4700,7 +4700,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "270",
+      "RANG_NAT": "271",
       "_classement_nom": "Scratch Homme Arc Chasse 2027"
     },
     {
@@ -4727,7 +4727,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "281",
+      "RANG_NAT": "282",
       "_classement_nom": "Scratch Homme Arc Chasse 2027"
     },
     {
@@ -4754,7 +4754,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "287",
+      "RANG_NAT": "288",
       "_classement_nom": "Scratch Homme Arc Chasse 2027"
     },
     {
@@ -4781,7 +4781,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "298",
+      "RANG_NAT": "299",
       "_classement_nom": "Scratch Homme Arc Chasse 2027"
     },
     {
@@ -4808,7 +4808,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "315",
+      "RANG_NAT": "316",
       "_classement_nom": "Scratch Homme Arc Chasse 2027"
     },
     {
@@ -5348,7 +5348,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "88",
+      "RANG_NAT": "89",
       "_classement_nom": "Senior 2 Homme Arc Chasse 2027"
     },
     {
@@ -5375,7 +5375,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "90",
+      "RANG_NAT": "91",
       "_classement_nom": "Senior 2 Homme Arc Chasse 2027"
     },
     {
@@ -5510,7 +5510,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "115",
+      "RANG_NAT": "116",
       "_classement_nom": "Senior 2 Homme Arc Chasse 2027"
     },
     {
@@ -5672,7 +5672,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "69",
+      "RANG_NAT": "70",
       "_classement_nom": "Senior 3 Homme Arc Chasse 2027"
     },
     {
@@ -5699,7 +5699,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "84",
+      "RANG_NAT": "85",
       "_classement_nom": "Senior 3 Homme Arc Chasse 2027"
     },
     {
@@ -5726,7 +5726,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "93",
+      "RANG_NAT": "94",
       "_classement_nom": "Senior 3 Homme Arc Chasse 2027"
     },
     {
@@ -5753,7 +5753,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "103",
+      "RANG_NAT": "104",
       "_classement_nom": "Senior 3 Homme Arc Chasse 2027"
     },
     {
@@ -5780,7 +5780,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "110",
+      "RANG_NAT": "111",
       "_classement_nom": "Senior 3 Homme Arc Chasse 2027"
     },
     {

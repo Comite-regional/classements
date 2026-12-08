@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-07T11:15:06.299940Z",
+    "generated_at": "2026-12-08T12:59:37.927703Z",
     "saison": "2027",
     "ligue": "CR12"
   },
@@ -722,16 +722,16 @@
       "CODE_STRUCTURE": "1249050",
       "DEPARTEMENT": "49",
       "SCORE1": "688",
-      "SCORE2": "0",
+      "SCORE2": "671",
       "SCORE3": "0",
-      "MOY_SCORE": "688",
+      "MOY_SCORE": "679",
       "DISCIPLINE": "T",
       "DISTANCE": "",
       "BLASON": "",
       "TAE_TYPE": "I",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3",
+      "RANG_NAT": "8",
       "_classement_nom": "Scratch Homme Poulies 2027"
     },
     {
@@ -758,7 +758,7 @@
       "TAE_TYPE": "I",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "17",
+      "RANG_NAT": "16",
       "_classement_nom": "Scratch Homme Poulies 2027"
     },
     {
@@ -830,16 +830,16 @@
       "CODE_STRUCTURE": "1249050",
       "DEPARTEMENT": "49",
       "SCORE1": "688",
-      "SCORE2": "0",
+      "SCORE2": "671",
       "SCORE3": "0",
-      "MOY_SCORE": "688",
+      "MOY_SCORE": "679",
       "DISCIPLINE": "T",
       "DISTANCE": "",
       "BLASON": "",
       "TAE_TYPE": "I",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1",
+      "RANG_NAT": "2",
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
