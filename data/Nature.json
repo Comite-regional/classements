@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-13T15:47:12.872017Z",
+    "generated_at": "2026-12-14T17:05:57.959061Z",
     "saison": "2027",
     "ligue": "CR12"
   },
@@ -164,7 +164,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "32",
+      "RANG_NAT": "35",
       "_classement_nom": "U15 Homme Arc Nu 2027"
     },
     {
@@ -434,7 +434,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "67",
+      "RANG_NAT": "68",
       "_classement_nom": "Senior 2 Homme Arc Nu 2027"
     },
     {
@@ -488,7 +488,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "79",
+      "RANG_NAT": "80",
       "_classement_nom": "Senior 2 Femme Arc Nu 2027"
     },
     {
@@ -704,7 +704,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "20",
+      "RANG_NAT": "21",
       "_classement_nom": "Senior 2 Homme Arc Droit 2027"
     },
     {
@@ -785,7 +785,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "39",
+      "RANG_NAT": "40",
       "_classement_nom": "Senior 3 Homme Arc Droit 2027"
     },
     {
@@ -812,12 +812,39 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "49",
+      "RANG_NAT": "50",
       "_classement_nom": "Senior 3 Homme Arc Droit 2027"
     },
     {
       "Rang_ligue": 3,
       "RANG": 3,
+      "NO_LICENCE": "0215211A",
+      "NOM_PERSONNE": "GUERRY",
+      "PRENOM_PERSONNE": "Benoit",
+      "SEXE": "H",
+      "ARME": "D",
+      "CAT": "S3",
+      "CATEGORIE": "S3",
+      "NOM_STRUCTURE": "ARCHERS DE LA CHOUANNERIE",
+      "NOM_ABREGE": "LES MAGNILS REIGNIERS",
+      "CODE_STRUCTURE": "1285130",
+      "DEPARTEMENT": "85",
+      "SCORE1": "455",
+      "SCORE2": "345",
+      "SCORE3": "0",
+      "MOY_SCORE": "400",
+      "DISCIPLINE": "N",
+      "DISTANCE": "",
+      "BLASON": "",
+      "TAE_TYPE": "",
+      "CAT_TIR": "",
+      "CAT_CLASS": "",
+      "RANG_NAT": "94",
+      "_classement_nom": "Senior 3 Homme Arc Droit 2027"
+    },
+    {
+      "Rang_ligue": 4,
+      "RANG": 4,
       "NO_LICENCE": "0626848G",
       "NOM_PERSONNE": "LESUEUR",
       "PRENOM_PERSONNE": "Michel",
@@ -839,12 +866,12 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "113",
+      "RANG_NAT": "116",
       "_classement_nom": "Senior 3 Homme Arc Droit 2027"
     },
     {
-      "Rang_ligue": 4,
-      "RANG": 4,
+      "Rang_ligue": 5,
+      "RANG": 5,
       "NO_LICENCE": "0726639A",
       "NOM_PERSONNE": "VERRON",
       "PRENOM_PERSONNE": "Pascal",
@@ -866,7 +893,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "165",
+      "RANG_NAT": "168",
       "_classement_nom": "Senior 3 Homme Arc Droit 2027"
     },
     {
@@ -899,6 +926,33 @@
     {
       "Rang_ligue": 2,
       "RANG": 2,
+      "NO_LICENCE": "0801257G",
+      "NOM_PERSONNE": "GUERRY",
+      "PRENOM_PERSONNE": "Florence",
+      "SEXE": "F",
+      "ARME": "D",
+      "CAT": "S3",
+      "CATEGORIE": "S3",
+      "NOM_STRUCTURE": "ARCHERS DE LA CHOUANNERIE",
+      "NOM_ABREGE": "LES MAGNILS REIGNIERS",
+      "CODE_STRUCTURE": "1285130",
+      "DEPARTEMENT": "85",
+      "SCORE1": "370",
+      "SCORE2": "280",
+      "SCORE3": "0",
+      "MOY_SCORE": "325",
+      "DISCIPLINE": "N",
+      "DISTANCE": "",
+      "BLASON": "",
+      "TAE_TYPE": "",
+      "CAT_TIR": "",
+      "CAT_CLASS": "",
+      "RANG_NAT": "19",
+      "_classement_nom": "Senior 3 Femme Arc Droit 2027"
+    },
+    {
+      "Rang_ligue": 3,
+      "RANG": 3,
       "NO_LICENCE": "0332292M",
       "NOM_PERSONNE": "THEPAULT",
       "PRENOM_PERSONNE": "Gwenaelle",
@@ -920,7 +974,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "22",
+      "RANG_NAT": "23",
       "_classement_nom": "Senior 3 Femme Arc Droit 2027"
     },
     {
@@ -1028,7 +1082,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "35",
+      "RANG_NAT": "38",
       "_classement_nom": "Senior 3 Homme Arc Chasse 2027"
     },
     {
@@ -1055,7 +1109,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "41",
+      "RANG_NAT": "44",
       "_classement_nom": "Senior 3 Homme Arc Chasse 2027"
     },
     {
@@ -1082,7 +1136,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "78",
+      "RANG_NAT": "79",
       "_classement_nom": "Senior 3 Homme Arc Chasse 2027"
     },
     {
@@ -1109,7 +1163,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "167",
+      "RANG_NAT": "168",
       "_classement_nom": "Senior 3 Homme Arc Chasse 2027"
     },
     {
@@ -1136,7 +1190,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "197",
+      "RANG_NAT": "198",
       "_classement_nom": "Senior 3 Homme Arc Chasse 2027"
     },
     {
@@ -1163,7 +1217,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "19",
+      "RANG_NAT": "20",
       "_classement_nom": "Senior 3 Femme Arc Chasse 2027"
     },
     {
