@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T07:56:03.021099Z",
+    "generated_at": "2026-12-19T07:39:17.384104Z",
     "saison": "2027",
     "ligue": "CR12"
   },
@@ -447,7 +447,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "243",
+      "RANG": "244",
       "RANG_LIGUE": "22",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -510,7 +510,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "281",
+      "RANG": "282",
       "RANG_LIGUE": "25",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -972,29 +972,8 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "508",
+      "RANG": "517",
       "RANG_LIGUE": "47",
-      "DIVISION": "",
-      "PRE_INSCRIT": "",
-      "QUOTA": "",
-      "NOM_ABREGE": "CHATEAU DU LOIR",
-      "NOM_STRUCTURE": "CLUB OMNISPORT CHATEAU DU LOIR",
-      "SEXE_EQUIPE": "H",
-      "ARME_EQUIPE": "C",
-      "CATEGORIE_CLASSEMENT": "Arc Classique Homme 2027",
-      "CODE_STRUCTURE": "1272106",
-      "VILLE": "",
-      "DEPARTEMENT": "72",
-      "SCORE1": "532",
-      "SCORE2": "495",
-      "SCORE3": "490",
-      "MOY_SCORE": "1517",
-      "_classement_nom": "Arc Classique Homme 2027",
-      "DISCIPLINE": "S"
-    },
-    {
-      "RANG": "518",
-      "RANG_LIGUE": "48",
       "DIVISION": "",
       "PRE_INSCRIT": "",
       "QUOTA": "",
@@ -1014,8 +993,8 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "533",
-      "RANG_LIGUE": "49",
+      "RANG": "532",
+      "RANG_LIGUE": "48",
       "DIVISION": "",
       "PRE_INSCRIT": "",
       "QUOTA": "",
@@ -1035,8 +1014,8 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "538",
-      "RANG_LIGUE": "50",
+      "RANG": "537",
+      "RANG_LIGUE": "49",
       "DIVISION": "",
       "PRE_INSCRIT": "",
       "QUOTA": "",
@@ -1056,8 +1035,8 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "584",
-      "RANG_LIGUE": "51",
+      "RANG": "583",
+      "RANG_LIGUE": "50",
       "DIVISION": "",
       "PRE_INSCRIT": "",
       "QUOTA": "",
@@ -1077,8 +1056,8 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "589",
-      "RANG_LIGUE": "52",
+      "RANG": "588",
+      "RANG_LIGUE": "51",
       "DIVISION": "",
       "PRE_INSCRIT": "",
       "QUOTA": "",
@@ -1094,6 +1073,27 @@
       "SCORE2": "495",
       "SCORE3": "488",
       "MOY_SCORE": "1499",
+      "_classement_nom": "Arc Classique Homme 2027",
+      "DISCIPLINE": "S"
+    },
+    {
+      "RANG": "609",
+      "RANG_LIGUE": "52",
+      "DIVISION": "",
+      "PRE_INSCRIT": "",
+      "QUOTA": "",
+      "NOM_ABREGE": "CHATEAU DU LOIR",
+      "NOM_STRUCTURE": "CLUB OMNISPORT CHATEAU DU LOIR",
+      "SEXE_EQUIPE": "H",
+      "ARME_EQUIPE": "C",
+      "CATEGORIE_CLASSEMENT": "Arc Classique Homme 2027",
+      "CODE_STRUCTURE": "1272106",
+      "VILLE": "",
+      "DEPARTEMENT": "72",
+      "SCORE1": "532",
+      "SCORE2": "490",
+      "SCORE3": "471",
+      "MOY_SCORE": "1493",
       "_classement_nom": "Arc Classique Homme 2027",
       "DISCIPLINE": "S"
     },
@@ -1539,7 +1539,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "988",
+      "RANG": "989",
       "RANG_LIGUE": "74",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -1686,7 +1686,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "1094",
+      "RANG": "1095",
       "RANG_LIGUE": "81",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2106,7 +2106,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "139",
+      "RANG": "140",
       "RANG_LIGUE": "14",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2442,7 +2442,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "332",
+      "RANG": "333",
       "RANG_LIGUE": "30",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2463,7 +2463,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "348",
+      "RANG": "349",
       "RANG_LIGUE": "31",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2484,7 +2484,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "356",
+      "RANG": "357",
       "RANG_LIGUE": "32",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2505,7 +2505,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "366",
+      "RANG": "367",
       "RANG_LIGUE": "33",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2778,7 +2778,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "603",
+      "RANG": "602",
       "RANG_LIGUE": "46",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2799,7 +2799,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "618",
+      "RANG": "617",
       "RANG_LIGUE": "47",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2820,7 +2820,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "621",
+      "RANG": "620",
       "RANG_LIGUE": "48",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2841,7 +2841,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "627",
+      "RANG": "626",
       "RANG_LIGUE": "49",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2862,7 +2862,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "637",
+      "RANG": "636",
       "RANG_LIGUE": "50",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -2883,7 +2883,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "645",
+      "RANG": "644",
       "RANG_LIGUE": "51",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -3009,7 +3009,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "728",
+      "RANG": "729",
       "RANG_LIGUE": "57",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4206,7 +4206,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "511",
+      "RANG": "512",
       "RANG_LIGUE": "35",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4227,7 +4227,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "545",
+      "RANG": "546",
       "RANG_LIGUE": "36",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4248,7 +4248,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "552",
+      "RANG": "553",
       "RANG_LIGUE": "37",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -4353,7 +4353,7 @@
       "DISCIPLINE": "S"
     },
     {
-      "RANG": "603",
+      "RANG": "604",
       "RANG_LIGUE": "42",
       "DIVISION": "",
       "PRE_INSCRIT": "",
