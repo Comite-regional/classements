@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T08:39:48.668624Z",
+    "generated_at": "2026-12-22T08:40:10.328429Z",
     "saison": "2027",
     "ligue": "CR12"
   },
   "rows": [
     {
-      "RANG": "18",
+      "RANG": "16",
       "RANG_LIGUE": "1",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -19,15 +19,15 @@
       "CODE_STRUCTURE": "1272093",
       "VILLE": "",
       "DEPARTEMENT": "72",
-      "SCORE1": "1835",
-      "SCORE2": "1715",
-      "SCORE3": "1355",
-      "MOY_SCORE": "1775",
+      "SCORE1": "683",
+      "SCORE2": "661",
+      "SCORE3": "498",
+      "MOY_SCORE": "1842",
       "_classement_nom": "Homme Equipe Parcours Nature",
       "DISCIPLINE": "N"
     },
     {
-      "RANG": "27",
+      "RANG": "40",
       "RANG_LIGUE": "2",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -40,15 +40,15 @@
       "CODE_STRUCTURE": "1244002",
       "VILLE": "",
       "DEPARTEMENT": "44",
-      "SCORE1": "1735",
-      "SCORE2": "0",
-      "SCORE3": "0",
-      "MOY_SCORE": "1735",
+      "SCORE1": "680",
+      "SCORE2": "565",
+      "SCORE3": "480",
+      "MOY_SCORE": "1725",
       "_classement_nom": "Homme Equipe Parcours Nature",
       "DISCIPLINE": "N"
     },
     {
-      "RANG": "25",
+      "RANG": "26",
       "RANG_LIGUE": "1",
       "DIVISION": "",
       "PRE_INSCRIT": "",
@@ -61,10 +61,10 @@
       "CODE_STRUCTURE": "1272103",
       "VILLE": "",
       "DEPARTEMENT": "72",
-      "SCORE1": "1265",
-      "SCORE2": "1205",
-      "SCORE3": "1115",
-      "MOY_SCORE": "1235",
+      "SCORE1": "581",
+      "SCORE2": "361",
+      "SCORE3": "261",
+      "MOY_SCORE": "1203",
       "_classement_nom": "Femme Equipe Parcours Nature",
       "DISCIPLINE": "N"
     }
