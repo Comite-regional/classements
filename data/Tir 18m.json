@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T08:34:32.611306Z",
+    "generated_at": "2026-12-25T08:49:13.612784Z",
     "saison": "2027",
     "ligue": "CR12"
   },
@@ -72044,33 +72044,6 @@
     {
       "Rang_ligue": 53,
       "RANG": 53,
-      "NO_LICENCE": "0252963K",
-      "NOM_PERSONNE": "HELBECQUE",
-      "PRENOM_PERSONNE": "Stephane",
-      "SEXE": "H",
-      "ARME": "P",
-      "CAT": "S2",
-      "CATEGORIE": "S2",
-      "NOM_STRUCTURE": "LES ARCHERS DU PAYS DU GOIS",
-      "NOM_ABREGE": "BEAUVOIR SUR MER",
-      "CODE_STRUCTURE": "1285123",
-      "DEPARTEMENT": "85",
-      "SCORE1": "562",
-      "SCORE2": "555",
-      "SCORE3": "0",
-      "MOY_SCORE": "558",
-      "DISCIPLINE": "S",
-      "DISTANCE": "",
-      "BLASON": "",
-      "TAE_TYPE": "",
-      "CAT_TIR": "",
-      "CAT_CLASS": "",
-      "RANG_NAT": "749",
-      "_classement_nom": "Scratch Homme Arc à Poulies 2027"
-    },
-    {
-      "Rang_ligue": 54,
-      "RANG": 54,
       "NO_LICENCE": "1023360S",
       "NOM_PERSONNE": "BOHERS",
       "PRENOM_PERSONNE": "Tom",
@@ -72096,8 +72069,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 55,
-      "RANG": 55,
+      "Rang_ligue": 54,
+      "RANG": 54,
       "NO_LICENCE": "0907355F",
       "NOM_PERSONNE": "EISENBETH",
       "PRENOM_PERSONNE": "Michael",
@@ -72123,8 +72096,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 56,
-      "RANG": 56,
+      "Rang_ligue": 55,
+      "RANG": 55,
       "NO_LICENCE": "0676889Z",
       "NOM_PERSONNE": "GUYON",
       "PRENOM_PERSONNE": "Dominique",
@@ -72150,8 +72123,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 57,
-      "RANG": 57,
+      "Rang_ligue": 56,
+      "RANG": 56,
       "NO_LICENCE": "0894188U",
       "NOM_PERSONNE": "MAUPILET",
       "PRENOM_PERSONNE": "Gilbert",
@@ -72177,8 +72150,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 58,
-      "RANG": 58,
+      "Rang_ligue": 57,
+      "RANG": 57,
       "NO_LICENCE": "0434306X",
       "NOM_PERSONNE": "CAVELLEC",
       "PRENOM_PERSONNE": "Solen",
@@ -72204,8 +72177,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 59,
-      "RANG": 59,
+      "Rang_ligue": 58,
+      "RANG": 58,
       "NO_LICENCE": "0806905W",
       "NOM_PERSONNE": "GRISON",
       "PRENOM_PERSONNE": "Didier",
@@ -72231,8 +72204,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 60,
-      "RANG": 60,
+      "Rang_ligue": 59,
+      "RANG": 59,
       "NO_LICENCE": "0856100U",
       "NOM_PERSONNE": "BODEREAU",
       "PRENOM_PERSONNE": "Sylvain",
@@ -72258,8 +72231,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 61,
-      "RANG": 61,
+      "Rang_ligue": 60,
+      "RANG": 60,
       "NO_LICENCE": "0351343V",
       "NOM_PERSONNE": "ROBET",
       "PRENOM_PERSONNE": "Christophe",
@@ -72285,8 +72258,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 62,
-      "RANG": 62,
+      "Rang_ligue": 61,
+      "RANG": 61,
       "NO_LICENCE": "0293658U",
       "NOM_PERSONNE": "CHAILLEUX",
       "PRENOM_PERSONNE": "Lionel",
@@ -72312,8 +72285,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 63,
-      "RANG": 63,
+      "Rang_ligue": 62,
+      "RANG": 62,
       "NO_LICENCE": "0442561V",
       "NOM_PERSONNE": "LEMOINE",
       "PRENOM_PERSONNE": "Gael",
@@ -72339,8 +72312,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 64,
-      "RANG": 64,
+      "Rang_ligue": 63,
+      "RANG": 63,
       "NO_LICENCE": "0808572H",
       "NOM_PERSONNE": "PHAN",
       "PRENOM_PERSONNE": "Lucas",
@@ -72366,8 +72339,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 65,
-      "RANG": 65,
+      "Rang_ligue": 64,
+      "RANG": 64,
       "NO_LICENCE": "0056207V",
       "NOM_PERSONNE": "COLOMBIER",
       "PRENOM_PERSONNE": "Jean marie",
@@ -72393,8 +72366,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 66,
-      "RANG": 66,
+      "Rang_ligue": 65,
+      "RANG": 65,
       "NO_LICENCE": "0061925K",
       "NOM_PERSONNE": "RIBAULT",
       "PRENOM_PERSONNE": "Florian",
@@ -72420,8 +72393,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 67,
-      "RANG": 67,
+      "Rang_ligue": 66,
+      "RANG": 66,
       "NO_LICENCE": "0639090N",
       "NOM_PERSONNE": "DEBIEE",
       "PRENOM_PERSONNE": "Alain",
@@ -72447,8 +72420,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 68,
-      "RANG": 68,
+      "Rang_ligue": 67,
+      "RANG": 67,
       "NO_LICENCE": "0688052H",
       "NOM_PERSONNE": "HUBERT",
       "PRENOM_PERSONNE": "Nicolas",
@@ -72474,8 +72447,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 69,
-      "RANG": 69,
+      "Rang_ligue": 68,
+      "RANG": 68,
       "NO_LICENCE": "0640918A",
       "NOM_PERSONNE": "ROUSSEAU",
       "PRENOM_PERSONNE": "Daniel",
@@ -72501,8 +72474,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 70,
-      "RANG": 70,
+      "Rang_ligue": 69,
+      "RANG": 69,
       "NO_LICENCE": "0413423Y",
       "NOM_PERSONNE": "THEVEN",
       "PRENOM_PERSONNE": "Herve",
@@ -72528,8 +72501,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 71,
-      "RANG": 71,
+      "Rang_ligue": 70,
+      "RANG": 70,
       "NO_LICENCE": "0083238B",
       "NOM_PERSONNE": "PICOT",
       "PRENOM_PERSONNE": "Rene",
@@ -72555,8 +72528,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 72,
-      "RANG": 72,
+      "Rang_ligue": 71,
+      "RANG": 71,
       "NO_LICENCE": "0957655E",
       "NOM_PERSONNE": "LAUNAY",
       "PRENOM_PERSONNE": "Pascal",
@@ -72582,8 +72555,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 73,
-      "RANG": 73,
+      "Rang_ligue": 72,
+      "RANG": 72,
       "NO_LICENCE": "0722031S",
       "NOM_PERSONNE": "CASPAR",
       "PRENOM_PERSONNE": "Thomas",
@@ -72609,8 +72582,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 74,
-      "RANG": 74,
+      "Rang_ligue": 73,
+      "RANG": 73,
       "NO_LICENCE": "0983768N",
       "NOM_PERSONNE": "BESNIER",
       "PRENOM_PERSONNE": "Alex",
@@ -72636,8 +72609,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 75,
-      "RANG": 75,
+      "Rang_ligue": 74,
+      "RANG": 74,
       "NO_LICENCE": "0319153F",
       "NOM_PERSONNE": "VERGER",
       "PRENOM_PERSONNE": "Patrick",
@@ -72663,8 +72636,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 76,
-      "RANG": 76,
+      "Rang_ligue": 75,
+      "RANG": 75,
       "NO_LICENCE": "0957391T",
       "NOM_PERSONNE": "THEBAUD",
       "PRENOM_PERSONNE": "Jacques",
@@ -72690,8 +72663,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 77,
-      "RANG": 77,
+      "Rang_ligue": 76,
+      "RANG": 76,
       "NO_LICENCE": "0099446U",
       "NOM_PERSONNE": "SEGRETAIN",
       "PRENOM_PERSONNE": "Fabien",
@@ -72717,8 +72690,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 78,
-      "RANG": 78,
+      "Rang_ligue": 77,
+      "RANG": 77,
       "NO_LICENCE": "0404385Z",
       "NOM_PERSONNE": "HAMON",
       "PRENOM_PERSONNE": "Steve",
@@ -72744,8 +72717,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 79,
-      "RANG": 79,
+      "Rang_ligue": 78,
+      "RANG": 78,
       "NO_LICENCE": "0700382K",
       "NOM_PERSONNE": "LERAY",
       "PRENOM_PERSONNE": "Patrice",
@@ -72771,8 +72744,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 80,
-      "RANG": 80,
+      "Rang_ligue": 79,
+      "RANG": 79,
       "NO_LICENCE": "0001833T",
       "NOM_PERSONNE": "FORET",
       "PRENOM_PERSONNE": "Largo",
@@ -72798,8 +72771,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 81,
-      "RANG": 81,
+      "Rang_ligue": 80,
+      "RANG": 80,
       "NO_LICENCE": "0265986R",
       "NOM_PERSONNE": "HERVE",
       "PRENOM_PERSONNE": "Bruno",
@@ -72825,8 +72798,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 82,
-      "RANG": 82,
+      "Rang_ligue": 81,
+      "RANG": 81,
       "NO_LICENCE": "1014091F",
       "NOM_PERSONNE": "SCHWANENGEL",
       "PRENOM_PERSONNE": "Patrice",
@@ -72852,8 +72825,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 83,
-      "RANG": 83,
+      "Rang_ligue": 82,
+      "RANG": 82,
       "NO_LICENCE": "0935824A",
       "NOM_PERSONNE": "MARTIN",
       "PRENOM_PERSONNE": "Brivaël",
@@ -72879,8 +72852,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 84,
-      "RANG": 84,
+      "Rang_ligue": 83,
+      "RANG": 83,
       "NO_LICENCE": "0065027G",
       "NOM_PERSONNE": "GOUENNOU",
       "PRENOM_PERSONNE": "Robert",
@@ -72906,8 +72879,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 85,
-      "RANG": 85,
+      "Rang_ligue": 84,
+      "RANG": 84,
       "NO_LICENCE": "0788018S",
       "NOM_PERSONNE": "PELTIER",
       "PRENOM_PERSONNE": "Michael",
@@ -72933,8 +72906,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 86,
-      "RANG": 86,
+      "Rang_ligue": 85,
+      "RANG": 85,
       "NO_LICENCE": "1037279B",
       "NOM_PERSONNE": "DE JOUX",
       "PRENOM_PERSONNE": "Alan",
@@ -72960,8 +72933,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 87,
-      "RANG": 87,
+      "Rang_ligue": 86,
+      "RANG": 86,
       "NO_LICENCE": "0629548S",
       "NOM_PERSONNE": "FLEGEAU",
       "PRENOM_PERSONNE": "Thomas",
@@ -72987,8 +72960,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 88,
-      "RANG": 88,
+      "Rang_ligue": 87,
+      "RANG": 87,
       "NO_LICENCE": "0008516G",
       "NOM_PERSONNE": "BRIER",
       "PRENOM_PERSONNE": "Philippe",
@@ -73014,8 +72987,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 89,
-      "RANG": 89,
+      "Rang_ligue": 88,
+      "RANG": 88,
       "NO_LICENCE": "0024678Z",
       "NOM_PERSONNE": "JOLIVET",
       "PRENOM_PERSONNE": "Pascal",
@@ -73041,8 +73014,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 90,
-      "RANG": 90,
+      "Rang_ligue": 89,
+      "RANG": 89,
       "NO_LICENCE": "0793970L",
       "NOM_PERSONNE": "CADORET",
       "PRENOM_PERSONNE": "Valentin",
@@ -73068,8 +73041,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 91,
-      "RANG": 91,
+      "Rang_ligue": 90,
+      "RANG": 90,
       "NO_LICENCE": "0791253H",
       "NOM_PERSONNE": "FERAND",
       "PRENOM_PERSONNE": "Alexandre",
@@ -73095,8 +73068,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 92,
-      "RANG": 92,
+      "Rang_ligue": 91,
+      "RANG": 91,
       "NO_LICENCE": "1037417J",
       "NOM_PERSONNE": "VERBIGUIE",
       "PRENOM_PERSONNE": "Guillaume",
@@ -73122,8 +73095,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 93,
-      "RANG": 93,
+      "Rang_ligue": 92,
+      "RANG": 92,
       "NO_LICENCE": "0698718B",
       "NOM_PERSONNE": "PERTHUE",
       "PRENOM_PERSONNE": "Jacques",
@@ -73149,8 +73122,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 94,
-      "RANG": 94,
+      "Rang_ligue": 93,
+      "RANG": 93,
       "NO_LICENCE": "1026248U",
       "NOM_PERSONNE": "DENIS",
       "PRENOM_PERSONNE": "Jérôme",
@@ -73176,8 +73149,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 95,
-      "RANG": 95,
+      "Rang_ligue": 94,
+      "RANG": 94,
       "NO_LICENCE": "0870542S",
       "NOM_PERSONNE": "NICOLAS",
       "PRENOM_PERSONNE": "Philippe",
@@ -73203,8 +73176,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 96,
-      "RANG": 96,
+      "Rang_ligue": 95,
+      "RANG": 95,
       "NO_LICENCE": "0841602K",
       "NOM_PERSONNE": "ALLAINMAT",
       "PRENOM_PERSONNE": "Philippe",
@@ -73230,8 +73203,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 97,
-      "RANG": 97,
+      "Rang_ligue": 96,
+      "RANG": 96,
       "NO_LICENCE": "0332503S",
       "NOM_PERSONNE": "GAUTHIER-HATET",
       "PRENOM_PERSONNE": "Patrick",
@@ -73257,8 +73230,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 98,
-      "RANG": 98,
+      "Rang_ligue": 97,
+      "RANG": 97,
       "NO_LICENCE": "1019159D",
       "NOM_PERSONNE": "ORSSAUD",
       "PRENOM_PERSONNE": "Georges",
@@ -73284,8 +73257,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 99,
-      "RANG": 99,
+      "Rang_ligue": 98,
+      "RANG": 98,
       "NO_LICENCE": "0416640V",
       "NOM_PERSONNE": "HUMEAU",
       "PRENOM_PERSONNE": "Olivier",
@@ -73311,8 +73284,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 100,
-      "RANG": 100,
+      "Rang_ligue": 99,
+      "RANG": 99,
       "NO_LICENCE": "0212974U",
       "NOM_PERSONNE": "GUERRIER",
       "PRENOM_PERSONNE": "Norbert",
@@ -73338,8 +73311,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 101,
-      "RANG": 101,
+      "Rang_ligue": 100,
+      "RANG": 100,
       "NO_LICENCE": "0399733T",
       "NOM_PERSONNE": "BOUTREUX",
       "PRENOM_PERSONNE": "Michel",
@@ -73365,8 +73338,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 102,
-      "RANG": 102,
+      "Rang_ligue": 101,
+      "RANG": 101,
       "NO_LICENCE": "0804481L",
       "NOM_PERSONNE": "WILLEKENS",
       "PRENOM_PERSONNE": "Frederic",
@@ -73392,8 +73365,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 103,
-      "RANG": 103,
+      "Rang_ligue": 102,
+      "RANG": 102,
       "NO_LICENCE": "0718218X",
       "NOM_PERSONNE": "BLANDIN",
       "PRENOM_PERSONNE": "Benoit",
@@ -73419,8 +73392,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 104,
-      "RANG": 104,
+      "Rang_ligue": 103,
+      "RANG": 103,
       "NO_LICENCE": "1069379R",
       "NOM_PERSONNE": "CARRÉ",
       "PRENOM_PERSONNE": "Sébastien",
@@ -73446,8 +73419,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 105,
-      "RANG": 105,
+      "Rang_ligue": 104,
+      "RANG": 104,
       "NO_LICENCE": "0051614C",
       "NOM_PERSONNE": "GAIGNARD",
       "PRENOM_PERSONNE": "Xavier",
@@ -73473,8 +73446,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 106,
-      "RANG": 106,
+      "Rang_ligue": 105,
+      "RANG": 105,
       "NO_LICENCE": "1012555D",
       "NOM_PERSONNE": "GILBERT",
       "PRENOM_PERSONNE": "Hervé",
@@ -73500,8 +73473,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 107,
-      "RANG": 107,
+      "Rang_ligue": 106,
+      "RANG": 106,
       "NO_LICENCE": "0808388H",
       "NOM_PERSONNE": "LE ROCH",
       "PRENOM_PERSONNE": "Andre",
@@ -73527,8 +73500,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 108,
-      "RANG": 108,
+      "Rang_ligue": 107,
+      "RANG": 107,
       "NO_LICENCE": "0959649X",
       "NOM_PERSONNE": "BASCANS",
       "PRENOM_PERSONNE": "David",
@@ -73554,8 +73527,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 109,
-      "RANG": 109,
+      "Rang_ligue": 108,
+      "RANG": 108,
       "NO_LICENCE": "1069635N",
       "NOM_PERSONNE": "DUBAS",
       "PRENOM_PERSONNE": "Nicolas",
@@ -73581,8 +73554,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 110,
-      "RANG": 110,
+      "Rang_ligue": 109,
+      "RANG": 109,
       "NO_LICENCE": "0786850X",
       "NOM_PERSONNE": "DUCLOS",
       "PRENOM_PERSONNE": "Michel",
@@ -73608,8 +73581,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 111,
-      "RANG": 111,
+      "Rang_ligue": 110,
+      "RANG": 110,
       "NO_LICENCE": "0331275G",
       "NOM_PERSONNE": "MISRAKI",
       "PRENOM_PERSONNE": "Pierre-alexandre",
@@ -73635,8 +73608,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 112,
-      "RANG": 112,
+      "Rang_ligue": 111,
+      "RANG": 111,
       "NO_LICENCE": "0768348L",
       "NOM_PERSONNE": "GUERIN",
       "PRENOM_PERSONNE": "Jerome",
@@ -73662,8 +73635,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 113,
-      "RANG": 113,
+      "Rang_ligue": 112,
+      "RANG": 112,
       "NO_LICENCE": "0082905P",
       "NOM_PERSONNE": "LETULLE",
       "PRENOM_PERSONNE": "Damien",
@@ -73689,8 +73662,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 114,
-      "RANG": 114,
+      "Rang_ligue": 113,
+      "RANG": 113,
       "NO_LICENCE": "0610484V",
       "NOM_PERSONNE": "HERVE",
       "PRENOM_PERSONNE": "Florian",
@@ -73716,8 +73689,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 115,
-      "RANG": 115,
+      "Rang_ligue": 114,
+      "RANG": 114,
       "NO_LICENCE": "0012729L",
       "NOM_PERSONNE": "GOISBAULT",
       "PRENOM_PERSONNE": "Ethan",
@@ -73743,8 +73716,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 116,
-      "RANG": 116,
+      "Rang_ligue": 115,
+      "RANG": 115,
       "NO_LICENCE": "0778975M",
       "NOM_PERSONNE": "FLAMENT",
       "PRENOM_PERSONNE": "Michel",
@@ -73770,8 +73743,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 117,
-      "RANG": 117,
+      "Rang_ligue": 116,
+      "RANG": 116,
       "NO_LICENCE": "0430101B",
       "NOM_PERSONNE": "DEBRY",
       "PRENOM_PERSONNE": "Sylvain",
@@ -73797,8 +73770,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 118,
-      "RANG": 118,
+      "Rang_ligue": 117,
+      "RANG": 117,
       "NO_LICENCE": "0250357C",
       "NOM_PERSONNE": "PELISSIER",
       "PRENOM_PERSONNE": "Michel",
@@ -73824,8 +73797,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 119,
-      "RANG": 119,
+      "Rang_ligue": 118,
+      "RANG": 118,
       "NO_LICENCE": "0788273U",
       "NOM_PERSONNE": "MEUNIER",
       "PRENOM_PERSONNE": "Yvon",
@@ -73851,8 +73824,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 120,
-      "RANG": 120,
+      "Rang_ligue": 119,
+      "RANG": 119,
       "NO_LICENCE": "0809577A",
       "NOM_PERSONNE": "LECAS",
       "PRENOM_PERSONNE": "Gilles",
@@ -73878,8 +73851,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 121,
-      "RANG": 121,
+      "Rang_ligue": 120,
+      "RANG": 120,
       "NO_LICENCE": "0007579N",
       "NOM_PERSONNE": "QUEMERE",
       "PRENOM_PERSONNE": "Sebastien",
@@ -73905,8 +73878,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 122,
-      "RANG": 122,
+      "Rang_ligue": 121,
+      "RANG": 121,
       "NO_LICENCE": "0938206P",
       "NOM_PERSONNE": "QUETU",
       "PRENOM_PERSONNE": "Dominique",
@@ -73932,8 +73905,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 123,
-      "RANG": 123,
+      "Rang_ligue": 122,
+      "RANG": 122,
       "NO_LICENCE": "0919293G",
       "NOM_PERSONNE": "LEBLANC",
       "PRENOM_PERSONNE": "Jerome",
@@ -73959,8 +73932,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 124,
-      "RANG": 124,
+      "Rang_ligue": 123,
+      "RANG": 123,
       "NO_LICENCE": "0019333P",
       "NOM_PERSONNE": "BUGEON-BACHMATCH",
       "PRENOM_PERSONNE": "Boris",
@@ -73986,8 +73959,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 125,
-      "RANG": 125,
+      "Rang_ligue": 124,
+      "RANG": 124,
       "NO_LICENCE": "0596108U",
       "NOM_PERSONNE": "BREGEON",
       "PRENOM_PERSONNE": "Fabien",
@@ -74013,8 +73986,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 126,
-      "RANG": 126,
+      "Rang_ligue": 125,
+      "RANG": 125,
       "NO_LICENCE": "0867466Y",
       "NOM_PERSONNE": "LEFORT",
       "PRENOM_PERSONNE": "Gabriel",
@@ -74040,8 +74013,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 127,
-      "RANG": 127,
+      "Rang_ligue": 126,
+      "RANG": 126,
       "NO_LICENCE": "0914167K",
       "NOM_PERSONNE": "MOREAU DESCHENNES",
       "PRENOM_PERSONNE": "Baptiste",
@@ -74067,8 +74040,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 128,
-      "RANG": 128,
+      "Rang_ligue": 127,
+      "RANG": 127,
       "NO_LICENCE": "0904954W",
       "NOM_PERSONNE": "GUILLOTON",
       "PRENOM_PERSONNE": "Vincent",
@@ -74094,8 +74067,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 129,
-      "RANG": 129,
+      "Rang_ligue": 128,
+      "RANG": 128,
       "NO_LICENCE": "0985647F",
       "NOM_PERSONNE": "VAN DER MAELEN",
       "PRENOM_PERSONNE": "Titouan",
@@ -74121,8 +74094,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 130,
-      "RANG": 130,
+      "Rang_ligue": 129,
+      "RANG": 129,
       "NO_LICENCE": "0397550V",
       "NOM_PERSONNE": "HULLIN",
       "PRENOM_PERSONNE": "Bruno",
@@ -74148,8 +74121,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 131,
-      "RANG": 131,
+      "Rang_ligue": 130,
+      "RANG": 130,
       "NO_LICENCE": "0224650K",
       "NOM_PERSONNE": "BOURREAU",
       "PRENOM_PERSONNE": "Olivier",
@@ -74175,8 +74148,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 132,
-      "RANG": 132,
+      "Rang_ligue": 131,
+      "RANG": 131,
       "NO_LICENCE": "0660449E",
       "NOM_PERSONNE": "RONDINEAU",
       "PRENOM_PERSONNE": "Thomas",
@@ -74202,8 +74175,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 133,
-      "RANG": 133,
+      "Rang_ligue": 132,
+      "RANG": 132,
       "NO_LICENCE": "0370192H",
       "NOM_PERSONNE": "JOUSSELIN",
       "PRENOM_PERSONNE": "Nicol",
@@ -74229,8 +74202,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 134,
-      "RANG": 134,
+      "Rang_ligue": 133,
+      "RANG": 133,
       "NO_LICENCE": "0826997K",
       "NOM_PERSONNE": "COLLET-MONTAUFRAY",
       "PRENOM_PERSONNE": "Damien",
@@ -74256,8 +74229,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 135,
-      "RANG": 135,
+      "Rang_ligue": 134,
+      "RANG": 134,
       "NO_LICENCE": "0808778G",
       "NOM_PERSONNE": "BERNARD",
       "PRENOM_PERSONNE": "Jerome",
@@ -74283,8 +74256,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 136,
-      "RANG": 136,
+      "Rang_ligue": 135,
+      "RANG": 135,
       "NO_LICENCE": "0922351F",
       "NOM_PERSONNE": "SAUVE",
       "PRENOM_PERSONNE": "Guillaume",
@@ -74310,8 +74283,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 137,
-      "RANG": 137,
+      "Rang_ligue": 136,
+      "RANG": 136,
       "NO_LICENCE": "0794949A",
       "NOM_PERSONNE": "LE FLEM",
       "PRENOM_PERSONNE": "Bastien",
@@ -74337,8 +74310,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 138,
-      "RANG": 138,
+      "Rang_ligue": 137,
+      "RANG": 137,
       "NO_LICENCE": "0014282Z",
       "NOM_PERSONNE": "CHAILLOU",
       "PRENOM_PERSONNE": "Patrice",
@@ -74364,8 +74337,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 139,
-      "RANG": 139,
+      "Rang_ligue": 138,
+      "RANG": 138,
       "NO_LICENCE": "1052046A",
       "NOM_PERSONNE": "MARIANO",
       "PRENOM_PERSONNE": "Pierre",
@@ -74391,8 +74364,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 140,
-      "RANG": 140,
+      "Rang_ligue": 139,
+      "RANG": 139,
       "NO_LICENCE": "0598597Z",
       "NOM_PERSONNE": "PRIOUX",
       "PRENOM_PERSONNE": "Jean luc",
@@ -74418,8 +74391,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 141,
-      "RANG": 141,
+      "Rang_ligue": 140,
+      "RANG": 140,
       "NO_LICENCE": "0776458B",
       "NOM_PERSONNE": "JUNKER",
       "PRENOM_PERSONNE": "Guillaume",
@@ -74445,8 +74418,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 142,
-      "RANG": 142,
+      "Rang_ligue": 141,
+      "RANG": 141,
       "NO_LICENCE": "0593753J",
       "NOM_PERSONNE": "BOMPOIL",
       "PRENOM_PERSONNE": "Nicolas",
@@ -74472,8 +74445,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 143,
-      "RANG": 143,
+      "Rang_ligue": 142,
+      "RANG": 142,
       "NO_LICENCE": "0849598B",
       "NOM_PERSONNE": "FUSEAU",
       "PRENOM_PERSONNE": "Christophe",
@@ -74499,8 +74472,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 144,
-      "RANG": 144,
+      "Rang_ligue": 143,
+      "RANG": 143,
       "NO_LICENCE": "1014665H",
       "NOM_PERSONNE": "GOULAS",
       "PRENOM_PERSONNE": "Eric",
@@ -74526,8 +74499,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 145,
-      "RANG": 145,
+      "Rang_ligue": 144,
+      "RANG": 144,
       "NO_LICENCE": "1088883V",
       "NOM_PERSONNE": "WROBEL",
       "PRENOM_PERSONNE": "Alexandre",
@@ -74553,8 +74526,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 146,
-      "RANG": 146,
+      "Rang_ligue": 145,
+      "RANG": 145,
       "NO_LICENCE": "0057365D",
       "NOM_PERSONNE": "LE VAILLANT",
       "PRENOM_PERSONNE": "Fabien",
@@ -74580,8 +74553,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 147,
-      "RANG": 147,
+      "Rang_ligue": 146,
+      "RANG": 146,
       "NO_LICENCE": "0873563A",
       "NOM_PERSONNE": "MARSOLLIER",
       "PRENOM_PERSONNE": "Sylvain",
@@ -74607,8 +74580,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 148,
-      "RANG": 148,
+      "Rang_ligue": 147,
+      "RANG": 147,
       "NO_LICENCE": "0672372P",
       "NOM_PERSONNE": "RUIZ",
       "PRENOM_PERSONNE": "Jean-raphael",
@@ -74634,8 +74607,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 149,
-      "RANG": 149,
+      "Rang_ligue": 148,
+      "RANG": 148,
       "NO_LICENCE": "0635341N",
       "NOM_PERSONNE": "LARDAIS",
       "PRENOM_PERSONNE": "Yann eric",
@@ -74661,8 +74634,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 150,
-      "RANG": 150,
+      "Rang_ligue": 149,
+      "RANG": 149,
       "NO_LICENCE": "0035617P",
       "NOM_PERSONNE": "MEUNIER",
       "PRENOM_PERSONNE": "Cyrille",
@@ -74688,8 +74661,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 151,
-      "RANG": 151,
+      "Rang_ligue": 150,
+      "RANG": 150,
       "NO_LICENCE": "1017893L",
       "NOM_PERSONNE": "LEBASTARD",
       "PRENOM_PERSONNE": "Baptiste",
@@ -74715,8 +74688,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 152,
-      "RANG": 152,
+      "Rang_ligue": 151,
+      "RANG": 151,
       "NO_LICENCE": "1063820W",
       "NOM_PERSONNE": "MOIGNARD",
       "PRENOM_PERSONNE": "Yonni",
@@ -74742,8 +74715,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 153,
-      "RANG": 153,
+      "Rang_ligue": 152,
+      "RANG": 152,
       "NO_LICENCE": "0973780G",
       "NOM_PERSONNE": "LERAY",
       "PRENOM_PERSONNE": "Edwen",
@@ -74769,8 +74742,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 154,
-      "RANG": 154,
+      "Rang_ligue": 153,
+      "RANG": 153,
       "NO_LICENCE": "0054546P",
       "NOM_PERSONNE": "BARRE",
       "PRENOM_PERSONNE": "Valentin",
@@ -74796,8 +74769,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 155,
-      "RANG": 155,
+      "Rang_ligue": 154,
+      "RANG": 154,
       "NO_LICENCE": "0593752H",
       "NOM_PERSONNE": "BOMPOIL",
       "PRENOM_PERSONNE": "Martial",
@@ -74823,8 +74796,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 156,
-      "RANG": 156,
+      "Rang_ligue": 155,
+      "RANG": 155,
       "NO_LICENCE": "0826591U",
       "NOM_PERSONNE": "DELRUE",
       "PRENOM_PERSONNE": "Sebastien",
@@ -74850,8 +74823,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 157,
-      "RANG": 157,
+      "Rang_ligue": 156,
+      "RANG": 156,
       "NO_LICENCE": "0812241W",
       "NOM_PERSONNE": "LUSSEAU",
       "PRENOM_PERSONNE": "Laurent",
@@ -74877,8 +74850,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 158,
-      "RANG": 158,
+      "Rang_ligue": 157,
+      "RANG": 157,
       "NO_LICENCE": "0701611W",
       "NOM_PERSONNE": "POUPET",
       "PRENOM_PERSONNE": "Michel",
@@ -74904,8 +74877,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 159,
-      "RANG": 159,
+      "Rang_ligue": 158,
+      "RANG": 158,
       "NO_LICENCE": "0750353B",
       "NOM_PERSONNE": "BOULDAIRES",
       "PRENOM_PERSONNE": "Kevin",
@@ -74931,8 +74904,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 160,
-      "RANG": 160,
+      "Rang_ligue": 159,
+      "RANG": 159,
       "NO_LICENCE": "0977404W",
       "NOM_PERSONNE": "GIRARD",
       "PRENOM_PERSONNE": "Philippe",
@@ -74958,8 +74931,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 161,
-      "RANG": 161,
+      "Rang_ligue": 160,
+      "RANG": 160,
       "NO_LICENCE": "0005536T",
       "NOM_PERSONNE": "ROUSSELON",
       "PRENOM_PERSONNE": "Regis",
@@ -74985,8 +74958,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 162,
-      "RANG": 162,
+      "Rang_ligue": 161,
+      "RANG": 161,
       "NO_LICENCE": "1026118U",
       "NOM_PERSONNE": "MAINGUET",
       "PRENOM_PERSONNE": "Yves",
@@ -75012,8 +74985,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 163,
-      "RANG": 163,
+      "Rang_ligue": 162,
+      "RANG": 162,
       "NO_LICENCE": "0403796J",
       "NOM_PERSONNE": "DEPEYRE",
       "PRENOM_PERSONNE": "Pascal",
@@ -75039,8 +75012,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 164,
-      "RANG": 164,
+      "Rang_ligue": 163,
+      "RANG": 163,
       "NO_LICENCE": "0968375G",
       "NOM_PERSONNE": "DOUILLARD",
       "PRENOM_PERSONNE": "Olivier",
@@ -75066,8 +75039,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 165,
-      "RANG": 165,
+      "Rang_ligue": 164,
+      "RANG": 164,
       "NO_LICENCE": "1009131L",
       "NOM_PERSONNE": "WULKMAN",
       "PRENOM_PERSONNE": "Noah",
@@ -75093,8 +75066,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 166,
-      "RANG": 166,
+      "Rang_ligue": 165,
+      "RANG": 165,
       "NO_LICENCE": "0957579X",
       "NOM_PERSONNE": "BLANCHOUIN",
       "PRENOM_PERSONNE": "Alexis",
@@ -75120,8 +75093,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 167,
-      "RANG": 167,
+      "Rang_ligue": 166,
+      "RANG": 166,
       "NO_LICENCE": "1070035X",
       "NOM_PERSONNE": "GRARD",
       "PRENOM_PERSONNE": "Mikael",
@@ -75147,8 +75120,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 168,
-      "RANG": 168,
+      "Rang_ligue": 167,
+      "RANG": 167,
       "NO_LICENCE": "0876817M",
       "NOM_PERSONNE": "DUHOUX",
       "PRENOM_PERSONNE": "Pascal",
@@ -75174,8 +75147,8 @@
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 169,
-      "RANG": 169,
+      "Rang_ligue": 168,
+      "RANG": 168,
       "NO_LICENCE": "0469271C",
       "NOM_PERSONNE": "ROFFI",
       "PRENOM_PERSONNE": "Christophe",
@@ -79442,33 +79415,6 @@
     {
       "Rang_ligue": 32,
       "RANG": 32,
-      "NO_LICENCE": "0252963K",
-      "NOM_PERSONNE": "HELBECQUE",
-      "PRENOM_PERSONNE": "Stephane",
-      "SEXE": "H",
-      "ARME": "P",
-      "CAT": "S2",
-      "CATEGORIE": "S2",
-      "NOM_STRUCTURE": "LES ARCHERS DU PAYS DU GOIS",
-      "NOM_ABREGE": "BEAUVOIR SUR MER",
-      "CODE_STRUCTURE": "1285123",
-      "DEPARTEMENT": "85",
-      "SCORE1": "562",
-      "SCORE2": "555",
-      "SCORE3": "0",
-      "MOY_SCORE": "558",
-      "DISCIPLINE": "S",
-      "DISTANCE": "",
-      "BLASON": "",
-      "TAE_TYPE": "",
-      "CAT_TIR": "",
-      "CAT_CLASS": "",
-      "RANG_NAT": "334",
-      "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
-    },
-    {
-      "Rang_ligue": 33,
-      "RANG": 33,
       "NO_LICENCE": "0907355F",
       "NOM_PERSONNE": "EISENBETH",
       "PRENOM_PERSONNE": "Michael",
@@ -79494,8 +79440,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 34,
-      "RANG": 34,
+      "Rang_ligue": 33,
+      "RANG": 33,
       "NO_LICENCE": "0434306X",
       "NOM_PERSONNE": "CAVELLEC",
       "PRENOM_PERSONNE": "Solen",
@@ -79521,8 +79467,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 35,
-      "RANG": 35,
+      "Rang_ligue": 34,
+      "RANG": 34,
       "NO_LICENCE": "0856100U",
       "NOM_PERSONNE": "BODEREAU",
       "PRENOM_PERSONNE": "Sylvain",
@@ -79548,8 +79494,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 36,
-      "RANG": 36,
+      "Rang_ligue": 35,
+      "RANG": 35,
       "NO_LICENCE": "0293658U",
       "NOM_PERSONNE": "CHAILLEUX",
       "PRENOM_PERSONNE": "Lionel",
@@ -79575,8 +79521,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 37,
-      "RANG": 37,
+      "Rang_ligue": 36,
+      "RANG": 36,
       "NO_LICENCE": "0056207V",
       "NOM_PERSONNE": "COLOMBIER",
       "PRENOM_PERSONNE": "Jean marie",
@@ -79602,8 +79548,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 38,
-      "RANG": 38,
+      "Rang_ligue": 37,
+      "RANG": 37,
       "NO_LICENCE": "0061925K",
       "NOM_PERSONNE": "RIBAULT",
       "PRENOM_PERSONNE": "Florian",
@@ -79629,8 +79575,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 39,
-      "RANG": 39,
+      "Rang_ligue": 38,
+      "RANG": 38,
       "NO_LICENCE": "0688052H",
       "NOM_PERSONNE": "HUBERT",
       "PRENOM_PERSONNE": "Nicolas",
@@ -79656,8 +79602,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 40,
-      "RANG": 40,
+      "Rang_ligue": 39,
+      "RANG": 39,
       "NO_LICENCE": "0413423Y",
       "NOM_PERSONNE": "THEVEN",
       "PRENOM_PERSONNE": "Herve",
@@ -79683,8 +79629,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 41,
-      "RANG": 41,
+      "Rang_ligue": 40,
+      "RANG": 40,
       "NO_LICENCE": "0957655E",
       "NOM_PERSONNE": "LAUNAY",
       "PRENOM_PERSONNE": "Pascal",
@@ -79710,8 +79656,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 42,
-      "RANG": 42,
+      "Rang_ligue": 41,
+      "RANG": 41,
       "NO_LICENCE": "0700382K",
       "NOM_PERSONNE": "LERAY",
       "PRENOM_PERSONNE": "Patrice",
@@ -79737,8 +79683,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 43,
-      "RANG": 43,
+      "Rang_ligue": 42,
+      "RANG": 42,
       "NO_LICENCE": "1014091F",
       "NOM_PERSONNE": "SCHWANENGEL",
       "PRENOM_PERSONNE": "Patrice",
@@ -79764,8 +79710,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 44,
-      "RANG": 44,
+      "Rang_ligue": 43,
+      "RANG": 43,
       "NO_LICENCE": "0788018S",
       "NOM_PERSONNE": "PELTIER",
       "PRENOM_PERSONNE": "Michael",
@@ -79791,8 +79737,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 45,
-      "RANG": 45,
+      "Rang_ligue": 44,
+      "RANG": 44,
       "NO_LICENCE": "0791253H",
       "NOM_PERSONNE": "FERAND",
       "PRENOM_PERSONNE": "Alexandre",
@@ -79818,8 +79764,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 46,
-      "RANG": 46,
+      "Rang_ligue": 45,
+      "RANG": 45,
       "NO_LICENCE": "1026248U",
       "NOM_PERSONNE": "DENIS",
       "PRENOM_PERSONNE": "Jérôme",
@@ -79845,8 +79791,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 47,
-      "RANG": 47,
+      "Rang_ligue": 46,
+      "RANG": 46,
       "NO_LICENCE": "0870542S",
       "NOM_PERSONNE": "NICOLAS",
       "PRENOM_PERSONNE": "Philippe",
@@ -79872,8 +79818,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 48,
-      "RANG": 48,
+      "Rang_ligue": 47,
+      "RANG": 47,
       "NO_LICENCE": "0804481L",
       "NOM_PERSONNE": "WILLEKENS",
       "PRENOM_PERSONNE": "Frederic",
@@ -79899,8 +79845,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 49,
-      "RANG": 49,
+      "Rang_ligue": 48,
+      "RANG": 48,
       "NO_LICENCE": "1069379R",
       "NOM_PERSONNE": "CARRÉ",
       "PRENOM_PERSONNE": "Sébastien",
@@ -79926,8 +79872,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 50,
-      "RANG": 50,
+      "Rang_ligue": 49,
+      "RANG": 49,
       "NO_LICENCE": "0051614C",
       "NOM_PERSONNE": "GAIGNARD",
       "PRENOM_PERSONNE": "Xavier",
@@ -79953,8 +79899,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 51,
-      "RANG": 51,
+      "Rang_ligue": 50,
+      "RANG": 50,
       "NO_LICENCE": "1012555D",
       "NOM_PERSONNE": "GILBERT",
       "PRENOM_PERSONNE": "Hervé",
@@ -79980,8 +79926,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 52,
-      "RANG": 52,
+      "Rang_ligue": 51,
+      "RANG": 51,
       "NO_LICENCE": "0959649X",
       "NOM_PERSONNE": "BASCANS",
       "PRENOM_PERSONNE": "David",
@@ -80007,8 +79953,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 53,
-      "RANG": 53,
+      "Rang_ligue": 52,
+      "RANG": 52,
       "NO_LICENCE": "1069635N",
       "NOM_PERSONNE": "DUBAS",
       "PRENOM_PERSONNE": "Nicolas",
@@ -80034,8 +79980,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 54,
-      "RANG": 54,
+      "Rang_ligue": 53,
+      "RANG": 53,
       "NO_LICENCE": "0331275G",
       "NOM_PERSONNE": "MISRAKI",
       "PRENOM_PERSONNE": "Pierre-alexandre",
@@ -80061,8 +80007,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 55,
-      "RANG": 55,
+      "Rang_ligue": 54,
+      "RANG": 54,
       "NO_LICENCE": "0768348L",
       "NOM_PERSONNE": "GUERIN",
       "PRENOM_PERSONNE": "Jerome",
@@ -80088,8 +80034,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 56,
-      "RANG": 56,
+      "Rang_ligue": 55,
+      "RANG": 55,
       "NO_LICENCE": "0082905P",
       "NOM_PERSONNE": "LETULLE",
       "PRENOM_PERSONNE": "Damien",
@@ -80115,8 +80061,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 57,
-      "RANG": 57,
+      "Rang_ligue": 56,
+      "RANG": 56,
       "NO_LICENCE": "0610484V",
       "NOM_PERSONNE": "HERVE",
       "PRENOM_PERSONNE": "Florian",
@@ -80142,8 +80088,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 58,
-      "RANG": 58,
+      "Rang_ligue": 57,
+      "RANG": 57,
       "NO_LICENCE": "0430101B",
       "NOM_PERSONNE": "DEBRY",
       "PRENOM_PERSONNE": "Sylvain",
@@ -80169,8 +80115,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 59,
-      "RANG": 59,
+      "Rang_ligue": 58,
+      "RANG": 58,
       "NO_LICENCE": "0007579N",
       "NOM_PERSONNE": "QUEMERE",
       "PRENOM_PERSONNE": "Sebastien",
@@ -80196,8 +80142,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 60,
-      "RANG": 60,
+      "Rang_ligue": 59,
+      "RANG": 59,
       "NO_LICENCE": "0919293G",
       "NOM_PERSONNE": "LEBLANC",
       "PRENOM_PERSONNE": "Jerome",
@@ -80223,8 +80169,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 61,
-      "RANG": 61,
+      "Rang_ligue": 60,
+      "RANG": 60,
       "NO_LICENCE": "0596108U",
       "NOM_PERSONNE": "BREGEON",
       "PRENOM_PERSONNE": "Fabien",
@@ -80250,8 +80196,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 62,
-      "RANG": 62,
+      "Rang_ligue": 61,
+      "RANG": 61,
       "NO_LICENCE": "0904954W",
       "NOM_PERSONNE": "GUILLOTON",
       "PRENOM_PERSONNE": "Vincent",
@@ -80277,8 +80223,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 63,
-      "RANG": 63,
+      "Rang_ligue": 62,
+      "RANG": 62,
       "NO_LICENCE": "0224650K",
       "NOM_PERSONNE": "BOURREAU",
       "PRENOM_PERSONNE": "Olivier",
@@ -80304,8 +80250,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 64,
-      "RANG": 64,
+      "Rang_ligue": 63,
+      "RANG": 63,
       "NO_LICENCE": "0660449E",
       "NOM_PERSONNE": "RONDINEAU",
       "PRENOM_PERSONNE": "Thomas",
@@ -80331,8 +80277,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 65,
-      "RANG": 65,
+      "Rang_ligue": 64,
+      "RANG": 64,
       "NO_LICENCE": "0776458B",
       "NOM_PERSONNE": "JUNKER",
       "PRENOM_PERSONNE": "Guillaume",
@@ -80358,8 +80304,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 66,
-      "RANG": 66,
+      "Rang_ligue": 65,
+      "RANG": 65,
       "NO_LICENCE": "0593753J",
       "NOM_PERSONNE": "BOMPOIL",
       "PRENOM_PERSONNE": "Nicolas",
@@ -80385,8 +80331,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 67,
-      "RANG": 67,
+      "Rang_ligue": 66,
+      "RANG": 66,
       "NO_LICENCE": "0849598B",
       "NOM_PERSONNE": "FUSEAU",
       "PRENOM_PERSONNE": "Christophe",
@@ -80412,8 +80358,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 68,
-      "RANG": 68,
+      "Rang_ligue": 67,
+      "RANG": 67,
       "NO_LICENCE": "1014665H",
       "NOM_PERSONNE": "GOULAS",
       "PRENOM_PERSONNE": "Eric",
@@ -80439,8 +80385,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 69,
-      "RANG": 69,
+      "Rang_ligue": 68,
+      "RANG": 68,
       "NO_LICENCE": "1088883V",
       "NOM_PERSONNE": "WROBEL",
       "PRENOM_PERSONNE": "Alexandre",
@@ -80466,8 +80412,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 70,
-      "RANG": 70,
+      "Rang_ligue": 69,
+      "RANG": 69,
       "NO_LICENCE": "0057365D",
       "NOM_PERSONNE": "LE VAILLANT",
       "PRENOM_PERSONNE": "Fabien",
@@ -80493,8 +80439,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 71,
-      "RANG": 71,
+      "Rang_ligue": 70,
+      "RANG": 70,
       "NO_LICENCE": "0873563A",
       "NOM_PERSONNE": "MARSOLLIER",
       "PRENOM_PERSONNE": "Sylvain",
@@ -80520,8 +80466,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 72,
-      "RANG": 72,
+      "Rang_ligue": 71,
+      "RANG": 71,
       "NO_LICENCE": "0635341N",
       "NOM_PERSONNE": "LARDAIS",
       "PRENOM_PERSONNE": "Yann eric",
@@ -80547,8 +80493,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 73,
-      "RANG": 73,
+      "Rang_ligue": 72,
+      "RANG": 72,
       "NO_LICENCE": "0035617P",
       "NOM_PERSONNE": "MEUNIER",
       "PRENOM_PERSONNE": "Cyrille",
@@ -80574,8 +80520,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 74,
-      "RANG": 74,
+      "Rang_ligue": 73,
+      "RANG": 73,
       "NO_LICENCE": "1063820W",
       "NOM_PERSONNE": "MOIGNARD",
       "PRENOM_PERSONNE": "Yonni",
@@ -80601,8 +80547,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 75,
-      "RANG": 75,
+      "Rang_ligue": 74,
+      "RANG": 74,
       "NO_LICENCE": "0826591U",
       "NOM_PERSONNE": "DELRUE",
       "PRENOM_PERSONNE": "Sebastien",
@@ -80628,8 +80574,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 76,
-      "RANG": 76,
+      "Rang_ligue": 75,
+      "RANG": 75,
       "NO_LICENCE": "0812241W",
       "NOM_PERSONNE": "LUSSEAU",
       "PRENOM_PERSONNE": "Laurent",
@@ -80655,8 +80601,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 77,
-      "RANG": 77,
+      "Rang_ligue": 76,
+      "RANG": 76,
       "NO_LICENCE": "0005536T",
       "NOM_PERSONNE": "ROUSSELON",
       "PRENOM_PERSONNE": "Regis",
@@ -80682,8 +80628,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 78,
-      "RANG": 78,
+      "Rang_ligue": 77,
+      "RANG": 77,
       "NO_LICENCE": "0968375G",
       "NOM_PERSONNE": "DOUILLARD",
       "PRENOM_PERSONNE": "Olivier",
@@ -80709,8 +80655,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 79,
-      "RANG": 79,
+      "Rang_ligue": 78,
+      "RANG": 78,
       "NO_LICENCE": "1070035X",
       "NOM_PERSONNE": "GRARD",
       "PRENOM_PERSONNE": "Mikael",
@@ -80736,8 +80682,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 80,
-      "RANG": 80,
+      "Rang_ligue": 79,
+      "RANG": 79,
       "NO_LICENCE": "0876817M",
       "NOM_PERSONNE": "DUHOUX",
       "PRENOM_PERSONNE": "Pascal",
@@ -80763,8 +80709,8 @@
       "_classement_nom": "Senior 2 Homme Arc à Poulies 2027"
     },
     {
-      "Rang_ligue": 81,
-      "RANG": 81,
+      "Rang_ligue": 80,
+      "RANG": 80,
       "NO_LICENCE": "0469271C",
       "NOM_PERSONNE": "ROFFI",
       "PRENOM_PERSONNE": "Christophe",
