@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T09:34:58.909459Z",
+    "generated_at": "2026-12-29T09:19:13.401815Z",
     "saison": "2027",
     "ligue": "CR12"
   },
@@ -434,7 +434,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "48",
+      "RANG_NAT": "47",
       "_classement_nom": "Scratch Homme Arc Nu 2027"
     },
     {
@@ -461,7 +461,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "57",
+      "RANG_NAT": "56",
       "_classement_nom": "Scratch Homme Arc Nu 2027"
     },
     {
@@ -1811,7 +1811,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "820",
+      "RANG_NAT": "821",
       "_classement_nom": "Scratch Homme Arc Nu 2027"
     },
     {
@@ -2216,7 +2216,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "984",
+      "RANG_NAT": "983",
       "_classement_nom": "Scratch Homme Arc Nu 2027"
     },
     {
@@ -2405,7 +2405,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1127",
+      "RANG_NAT": "1126",
       "_classement_nom": "Scratch Homme Arc Nu 2027"
     },
     {
@@ -2513,7 +2513,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1203",
+      "RANG_NAT": "1202",
       "_classement_nom": "Scratch Homme Arc Nu 2027"
     },
     {
@@ -2702,7 +2702,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1253",
+      "RANG_NAT": "1251",
       "_classement_nom": "Scratch Homme Arc Nu 2027"
     },
     {
@@ -2945,39 +2945,12 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1576",
+      "RANG_NAT": "1575",
       "_classement_nom": "Scratch Homme Arc Nu 2027"
     },
     {
       "Rang_ligue": 100,
       "RANG": 100,
-      "NO_LICENCE": "0379198X",
-      "NOM_PERSONNE": "HALLEREAU",
-      "PRENOM_PERSONNE": "Joel",
-      "SEXE": "H",
-      "ARME": "B",
-      "CAT": "S3",
-      "CATEGORIE": "S3",
-      "NOM_STRUCTURE": "ARC NATURE VALLETAIS",
-      "NOM_ABREGE": "VALLET",
-      "CODE_STRUCTURE": "1244031",
-      "DEPARTEMENT": "44",
-      "SCORE1": "247",
-      "SCORE2": "0",
-      "SCORE3": "0",
-      "MOY_SCORE": "247",
-      "DISCIPLINE": "S",
-      "DISTANCE": "",
-      "BLASON": "",
-      "TAE_TYPE": "",
-      "CAT_TIR": "",
-      "CAT_CLASS": "",
-      "RANG_NAT": "1580",
-      "_classement_nom": "Scratch Homme Arc Nu 2027"
-    },
-    {
-      "Rang_ligue": 101,
-      "RANG": 101,
       "NO_LICENCE": "1026482U",
       "NOM_PERSONNE": "DEROUET",
       "PRENOM_PERSONNE": "Bruno",
@@ -2989,6 +2962,33 @@
       "NOM_ABREGE": "LES ARCHERS FLORENTAIS",
       "CODE_STRUCTURE": "1249140",
       "DEPARTEMENT": "49",
+      "SCORE1": "247",
+      "SCORE2": "0",
+      "SCORE3": "0",
+      "MOY_SCORE": "247",
+      "DISCIPLINE": "S",
+      "DISTANCE": "",
+      "BLASON": "",
+      "TAE_TYPE": "",
+      "CAT_TIR": "",
+      "CAT_CLASS": "",
+      "RANG_NAT": "1581",
+      "_classement_nom": "Scratch Homme Arc Nu 2027"
+    },
+    {
+      "Rang_ligue": 101,
+      "RANG": 101,
+      "NO_LICENCE": "0379198X",
+      "NOM_PERSONNE": "HALLEREAU",
+      "PRENOM_PERSONNE": "Joel",
+      "SEXE": "H",
+      "ARME": "B",
+      "CAT": "S3",
+      "CATEGORIE": "S3",
+      "NOM_STRUCTURE": "ARC NATURE VALLETAIS",
+      "NOM_ABREGE": "VALLET",
+      "CODE_STRUCTURE": "1244031",
+      "DEPARTEMENT": "44",
       "SCORE1": "247",
       "SCORE2": "0",
       "SCORE3": "0",
@@ -4781,7 +4781,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "722",
+      "RANG_NAT": "724",
       "_classement_nom": "Scratch Femme Arc Nu 2027"
     },
     {
@@ -5051,7 +5051,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "47",
+      "RANG_NAT": "46",
       "_classement_nom": "Seniors Homme Arc Nu 2027"
     },
     {
@@ -5078,7 +5078,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "56",
+      "RANG_NAT": "55",
       "_classement_nom": "Seniors Homme Arc Nu 2027"
     },
     {
@@ -5888,7 +5888,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "463",
+      "RANG_NAT": "464",
       "_classement_nom": "Seniors Homme Arc Nu 2027"
     },
     {
@@ -6266,7 +6266,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "750",
+      "RANG_NAT": "752",
       "_classement_nom": "Seniors Homme Arc Nu 2027"
     },
     {
@@ -6428,7 +6428,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "822",
+      "RANG_NAT": "821",
       "_classement_nom": "Seniors Homme Arc Nu 2027"
     },
     {
@@ -6995,7 +6995,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1113",
+      "RANG_NAT": "1111",
       "_classement_nom": "Seniors Homme Arc Nu 2027"
     },
     {
@@ -7103,7 +7103,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1185",
+      "RANG_NAT": "1186",
       "_classement_nom": "Seniors Homme Arc Nu 2027"
     },
     {
@@ -7211,7 +7211,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1203",
+      "RANG_NAT": "1204",
       "_classement_nom": "Seniors Homme Arc Nu 2027"
     },
     {
@@ -7346,7 +7346,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1293",
+      "RANG_NAT": "1292",
       "_classement_nom": "Seniors Homme Arc Nu 2027"
     },
     {
@@ -7589,7 +7589,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1571",
+      "RANG_NAT": "1572",
       "_classement_nom": "Seniors Homme Arc Nu 2027"
     },
     {
@@ -8696,7 +8696,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "680",
+      "RANG_NAT": "679",
       "_classement_nom": "Seniors Femme Arc Nu 2027"
     },
     {
@@ -12206,7 +12206,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "97",
+      "RANG_NAT": "96",
       "_classement_nom": "U11 Homme Classique 2027"
     },
     {
@@ -12368,7 +12368,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "161",
+      "RANG_NAT": "160",
       "_classement_nom": "U11 Homme Classique 2027"
     },
     {
@@ -13934,7 +13934,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "328",
+      "RANG_NAT": "330",
       "_classement_nom": "U15 Homme Arc Classique 2027"
     },
     {
@@ -15149,7 +15149,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "177",
+      "RANG_NAT": "176",
       "_classement_nom": "U18 Homme Arc Classique 2027"
     },
     {
@@ -15932,7 +15932,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "595",
+      "RANG_NAT": "596",
       "_classement_nom": "U18 Homme Arc Classique 2027"
     },
     {
@@ -16013,7 +16013,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "642",
+      "RANG_NAT": "643",
       "_classement_nom": "U18 Homme Arc Classique 2027"
     },
     {
@@ -16175,7 +16175,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "704",
+      "RANG_NAT": "703",
       "_classement_nom": "U18 Homme Arc Classique 2027"
     },
     {
@@ -16229,7 +16229,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "714",
+      "RANG_NAT": "713",
       "_classement_nom": "U18 Homme Arc Classique 2027"
     },
     {
@@ -17633,7 +17633,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "310",
+      "RANG_NAT": "309",
       "_classement_nom": "U21 Homme Arc Classique 2027"
     },
     {
@@ -17687,7 +17687,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "322",
+      "RANG_NAT": "321",
       "_classement_nom": "U21 Homme Arc Classique 2027"
     },
     {
@@ -18524,7 +18524,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "262",
+      "RANG_NAT": "263",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -19577,7 +19577,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "671",
+      "RANG_NAT": "669",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -19604,7 +19604,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "700",
+      "RANG_NAT": "699",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -19664,6 +19664,33 @@
     {
       "Rang_ligue": 63,
       "RANG": 63,
+      "NO_LICENCE": "0985555F",
+      "NOM_PERSONNE": "CHAUSSARD",
+      "PRENOM_PERSONNE": "Come",
+      "SEXE": "H",
+      "ARME": "C",
+      "CAT": "U21",
+      "CATEGORIE": "U21",
+      "NOM_STRUCTURE": "ARCHERS DU VAL D'AUTHION",
+      "NOM_ABREGE": "MAZE",
+      "CODE_STRUCTURE": "1249049",
+      "DEPARTEMENT": "49",
+      "SCORE1": "535",
+      "SCORE2": "0",
+      "SCORE3": "0",
+      "MOY_SCORE": "535",
+      "DISCIPLINE": "S",
+      "DISTANCE": "",
+      "BLASON": "",
+      "TAE_TYPE": "",
+      "CAT_TIR": "",
+      "CAT_CLASS": "",
+      "RANG_NAT": "735",
+      "_classement_nom": "Scratch Homme Arc Classique 2027"
+    },
+    {
+      "Rang_ligue": 64,
+      "RANG": 64,
       "NO_LICENCE": "0754730J",
       "NOM_PERSONNE": "PASQUIER",
       "PRENOM_PERSONNE": "Fabrice",
@@ -19686,33 +19713,6 @@
       "CAT_TIR": "",
       "CAT_CLASS": "",
       "RANG_NAT": "736",
-      "_classement_nom": "Scratch Homme Arc Classique 2027"
-    },
-    {
-      "Rang_ligue": 64,
-      "RANG": 64,
-      "NO_LICENCE": "0985555F",
-      "NOM_PERSONNE": "CHAUSSARD",
-      "PRENOM_PERSONNE": "Come",
-      "SEXE": "H",
-      "ARME": "C",
-      "CAT": "U21",
-      "CATEGORIE": "U21",
-      "NOM_STRUCTURE": "ARCHERS DU VAL D'AUTHION",
-      "NOM_ABREGE": "MAZE",
-      "CODE_STRUCTURE": "1249049",
-      "DEPARTEMENT": "49",
-      "SCORE1": "535",
-      "SCORE2": "0",
-      "SCORE3": "0",
-      "MOY_SCORE": "535",
-      "DISCIPLINE": "S",
-      "DISTANCE": "",
-      "BLASON": "",
-      "TAE_TYPE": "",
-      "CAT_TIR": "",
-      "CAT_CLASS": "",
-      "RANG_NAT": "738",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -21089,7 +21089,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1328",
+      "RANG_NAT": "1327",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -21467,7 +21467,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1474",
+      "RANG_NAT": "1471",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -21980,7 +21980,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1637",
+      "RANG_NAT": "1636",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -22871,7 +22871,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1996",
+      "RANG_NAT": "1997",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -23006,7 +23006,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2089",
+      "RANG_NAT": "2091",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -23249,7 +23249,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2199",
+      "RANG_NAT": "2198",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -23600,7 +23600,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2341",
+      "RANG_NAT": "2342",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -23789,7 +23789,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2427",
+      "RANG_NAT": "2424",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -23816,7 +23816,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2435",
+      "RANG_NAT": "2429",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -23843,7 +23843,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2437",
+      "RANG_NAT": "2436",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -24119,6 +24119,33 @@
     {
       "Rang_ligue": 228,
       "RANG": 228,
+      "NO_LICENCE": "0327871G",
+      "NOM_PERSONNE": "PASQUIER",
+      "PRENOM_PERSONNE": "Philippe",
+      "SEXE": "H",
+      "ARME": "C",
+      "CAT": "S2",
+      "CATEGORIE": "S2",
+      "NOM_STRUCTURE": "CIE DES ARCHERS DU S.O CANDEEN",
+      "NOM_ABREGE": "CANDE",
+      "CODE_STRUCTURE": "1249047",
+      "DEPARTEMENT": "49",
+      "SCORE1": "498",
+      "SCORE2": "0",
+      "SCORE3": "0",
+      "MOY_SCORE": "498",
+      "DISCIPLINE": "S",
+      "DISTANCE": "",
+      "BLASON": "",
+      "TAE_TYPE": "",
+      "CAT_TIR": "",
+      "CAT_CLASS": "",
+      "RANG_NAT": "2545",
+      "_classement_nom": "Scratch Homme Arc Classique 2027"
+    },
+    {
+      "Rang_ligue": 229,
+      "RANG": 229,
       "NO_LICENCE": "0042084U",
       "NOM_PERSONNE": "DENIS",
       "PRENOM_PERSONNE": "Ladislas",
@@ -24141,33 +24168,6 @@
       "CAT_TIR": "",
       "CAT_CLASS": "",
       "RANG_NAT": "2547",
-      "_classement_nom": "Scratch Homme Arc Classique 2027"
-    },
-    {
-      "Rang_ligue": 229,
-      "RANG": 229,
-      "NO_LICENCE": "0327871G",
-      "NOM_PERSONNE": "PASQUIER",
-      "PRENOM_PERSONNE": "Philippe",
-      "SEXE": "H",
-      "ARME": "C",
-      "CAT": "S2",
-      "CATEGORIE": "S2",
-      "NOM_STRUCTURE": "CIE DES ARCHERS DU S.O CANDEEN",
-      "NOM_ABREGE": "CANDE",
-      "CODE_STRUCTURE": "1249047",
-      "DEPARTEMENT": "49",
-      "SCORE1": "498",
-      "SCORE2": "0",
-      "SCORE3": "0",
-      "MOY_SCORE": "498",
-      "DISCIPLINE": "S",
-      "DISTANCE": "",
-      "BLASON": "",
-      "TAE_TYPE": "",
-      "CAT_TIR": "",
-      "CAT_CLASS": "",
-      "RANG_NAT": "2549",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -24275,7 +24275,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2599",
+      "RANG_NAT": "2598",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -24464,7 +24464,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2658",
+      "RANG_NAT": "2660",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -24605,33 +24605,6 @@
     {
       "Rang_ligue": 246,
       "RANG": 246,
-      "NO_LICENCE": "0936613H",
-      "NOM_PERSONNE": "RENAUD",
-      "PRENOM_PERSONNE": "Isaac",
-      "SEXE": "H",
-      "ARME": "C",
-      "CAT": "U21",
-      "CATEGORIE": "U21",
-      "NOM_STRUCTURE": "TIR A L'ARC CHATEAU GONTIER",
-      "NOM_ABREGE": "CHATEAU GONTIER",
-      "CODE_STRUCTURE": "1253085",
-      "DEPARTEMENT": "53",
-      "SCORE1": "495",
-      "SCORE2": "0",
-      "SCORE3": "0",
-      "MOY_SCORE": "495",
-      "DISCIPLINE": "S",
-      "DISTANCE": "",
-      "BLASON": "",
-      "TAE_TYPE": "",
-      "CAT_TIR": "",
-      "CAT_CLASS": "",
-      "RANG_NAT": "2716",
-      "_classement_nom": "Scratch Homme Arc Classique 2027"
-    },
-    {
-      "Rang_ligue": 247,
-      "RANG": 247,
       "NO_LICENCE": "0890274P",
       "NOM_PERSONNE": "BRACHET",
       "PRENOM_PERSONNE": "Christophe",
@@ -24653,7 +24626,34 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2717",
+      "RANG_NAT": "2711",
+      "_classement_nom": "Scratch Homme Arc Classique 2027"
+    },
+    {
+      "Rang_ligue": 247,
+      "RANG": 247,
+      "NO_LICENCE": "0936613H",
+      "NOM_PERSONNE": "RENAUD",
+      "PRENOM_PERSONNE": "Isaac",
+      "SEXE": "H",
+      "ARME": "C",
+      "CAT": "U21",
+      "CATEGORIE": "U21",
+      "NOM_STRUCTURE": "TIR A L'ARC CHATEAU GONTIER",
+      "NOM_ABREGE": "CHATEAU GONTIER",
+      "CODE_STRUCTURE": "1253085",
+      "DEPARTEMENT": "53",
+      "SCORE1": "495",
+      "SCORE2": "0",
+      "SCORE3": "0",
+      "MOY_SCORE": "495",
+      "DISCIPLINE": "S",
+      "DISTANCE": "",
+      "BLASON": "",
+      "TAE_TYPE": "",
+      "CAT_TIR": "",
+      "CAT_CLASS": "",
+      "RANG_NAT": "2715",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -24734,7 +24734,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2736",
+      "RANG_NAT": "2735",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -25058,7 +25058,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2950",
+      "RANG_NAT": "2943",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -25328,7 +25328,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3013",
+      "RANG_NAT": "3019",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -25544,7 +25544,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3197",
+      "RANG_NAT": "3209",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -25571,7 +25571,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3202",
+      "RANG_NAT": "3210",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -25868,7 +25868,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3362",
+      "RANG_NAT": "3363",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -25901,17 +25901,17 @@
     {
       "Rang_ligue": 294,
       "RANG": 294,
-      "NO_LICENCE": "0403205S",
-      "NOM_PERSONNE": "CAMBOT",
-      "PRENOM_PERSONNE": "Florian",
+      "NO_LICENCE": "1030425L",
+      "NOM_PERSONNE": "AIRAULT",
+      "PRENOM_PERSONNE": "Gabriel",
       "SEXE": "H",
       "ARME": "C",
       "CAT": "S2",
       "CATEGORIE": "S2",
-      "NOM_STRUCTURE": "LA FLECHE MACAIROISE",
-      "NOM_ABREGE": "ST MACAIRE EN MAUGES",
-      "CODE_STRUCTURE": "1249059",
-      "DEPARTEMENT": "49",
+      "NOM_STRUCTURE": "LES ARCHERS DE LA DIGUE",
+      "NOM_ABREGE": "MONTAIGU",
+      "CODE_STRUCTURE": "1285121",
+      "DEPARTEMENT": "85",
       "SCORE1": "485",
       "SCORE2": "481",
       "SCORE3": "0",
@@ -25928,17 +25928,17 @@
     {
       "Rang_ligue": 295,
       "RANG": 295,
-      "NO_LICENCE": "1030425L",
-      "NOM_PERSONNE": "AIRAULT",
-      "PRENOM_PERSONNE": "Gabriel",
+      "NO_LICENCE": "0403205S",
+      "NOM_PERSONNE": "CAMBOT",
+      "PRENOM_PERSONNE": "Florian",
       "SEXE": "H",
       "ARME": "C",
       "CAT": "S2",
       "CATEGORIE": "S2",
-      "NOM_STRUCTURE": "LES ARCHERS DE LA DIGUE",
-      "NOM_ABREGE": "MONTAIGU",
-      "CODE_STRUCTURE": "1285121",
-      "DEPARTEMENT": "85",
+      "NOM_STRUCTURE": "LA FLECHE MACAIROISE",
+      "NOM_ABREGE": "ST MACAIRE EN MAUGES",
+      "CODE_STRUCTURE": "1249059",
+      "DEPARTEMENT": "49",
       "SCORE1": "485",
       "SCORE2": "481",
       "SCORE3": "0",
@@ -26003,7 +26003,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3418",
+      "RANG_NAT": "3419",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -26516,22 +26516,22 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3596",
+      "RANG_NAT": "3597",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
       "Rang_ligue": 317,
       "RANG": 317,
-      "NO_LICENCE": "1003109V",
-      "NOM_PERSONNE": "THEBAUD",
-      "PRENOM_PERSONNE": "Denis",
+      "NO_LICENCE": "0440625R",
+      "NOM_PERSONNE": "BOSMAN",
+      "PRENOM_PERSONNE": "Jean-philippe",
       "SEXE": "H",
       "ARME": "C",
       "CAT": "S3",
       "CATEGORIE": "S3",
-      "NOM_STRUCTURE": "LES ARCHERS PORNICAIS",
-      "NOM_ABREGE": "PORNIC",
-      "CODE_STRUCTURE": "1244046",
+      "NOM_STRUCTURE": "ARCHERS DE ST HERBLAIN",
+      "NOM_ABREGE": "ST HERBLAIN",
+      "CODE_STRUCTURE": "1244002",
       "DEPARTEMENT": "44",
       "SCORE1": "480",
       "SCORE2": "0",
@@ -26543,22 +26543,22 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3597",
+      "RANG_NAT": "3600",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
       "Rang_ligue": 318,
       "RANG": 318,
-      "NO_LICENCE": "0440625R",
-      "NOM_PERSONNE": "BOSMAN",
-      "PRENOM_PERSONNE": "Jean-philippe",
+      "NO_LICENCE": "1003109V",
+      "NOM_PERSONNE": "THEBAUD",
+      "PRENOM_PERSONNE": "Denis",
       "SEXE": "H",
       "ARME": "C",
       "CAT": "S3",
       "CATEGORIE": "S3",
-      "NOM_STRUCTURE": "ARCHERS DE ST HERBLAIN",
-      "NOM_ABREGE": "ST HERBLAIN",
-      "CODE_STRUCTURE": "1244002",
+      "NOM_STRUCTURE": "LES ARCHERS PORNICAIS",
+      "NOM_ABREGE": "PORNIC",
+      "CODE_STRUCTURE": "1244046",
       "DEPARTEMENT": "44",
       "SCORE1": "480",
       "SCORE2": "0",
@@ -26786,7 +26786,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3728",
+      "RANG_NAT": "3727",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -26840,7 +26840,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3778",
+      "RANG_NAT": "3777",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -26867,7 +26867,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3793",
+      "RANG_NAT": "3792",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -26894,7 +26894,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3806",
+      "RANG_NAT": "3805",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -26921,7 +26921,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3815",
+      "RANG_NAT": "3816",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -26948,7 +26948,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3818",
+      "RANG_NAT": "3817",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -26975,7 +26975,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3824",
+      "RANG_NAT": "3823",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27002,7 +27002,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3830",
+      "RANG_NAT": "3829",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27029,7 +27029,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3838",
+      "RANG_NAT": "3837",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27056,7 +27056,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3842",
+      "RANG_NAT": "3841",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27083,7 +27083,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3864",
+      "RANG_NAT": "3858",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27110,7 +27110,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3886",
+      "RANG_NAT": "3885",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27137,7 +27137,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3900",
+      "RANG_NAT": "3895",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27164,7 +27164,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3901",
+      "RANG_NAT": "3898",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27191,7 +27191,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3920",
+      "RANG_NAT": "3919",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27218,7 +27218,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3931",
+      "RANG_NAT": "3930",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27245,7 +27245,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3935",
+      "RANG_NAT": "3934",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27299,7 +27299,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3943",
+      "RANG_NAT": "3942",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27326,7 +27326,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3961",
+      "RANG_NAT": "3960",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27353,7 +27353,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3974",
+      "RANG_NAT": "3973",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27380,7 +27380,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4000",
+      "RANG_NAT": "3999",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27407,7 +27407,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4005",
+      "RANG_NAT": "4004",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27434,7 +27434,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4023",
+      "RANG_NAT": "4022",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27461,7 +27461,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4091",
+      "RANG_NAT": "4097",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27488,7 +27488,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4101",
+      "RANG_NAT": "4100",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27515,7 +27515,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4102",
+      "RANG_NAT": "4101",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27542,7 +27542,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4104",
+      "RANG_NAT": "4103",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27569,7 +27569,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4128",
+      "RANG_NAT": "4127",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27596,7 +27596,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4133",
+      "RANG_NAT": "4132",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27623,7 +27623,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4134",
+      "RANG_NAT": "4133",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27650,7 +27650,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4178",
+      "RANG_NAT": "4177",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27677,7 +27677,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4224",
+      "RANG_NAT": "4223",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27704,7 +27704,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4234",
+      "RANG_NAT": "4233",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27731,7 +27731,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4244",
+      "RANG_NAT": "4243",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27758,7 +27758,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4249",
+      "RANG_NAT": "4248",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27785,7 +27785,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4250",
+      "RANG_NAT": "4249",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27812,7 +27812,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4252",
+      "RANG_NAT": "4251",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27839,7 +27839,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4287",
+      "RANG_NAT": "4286",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27866,39 +27866,12 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4298",
+      "RANG_NAT": "4297",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
       "Rang_ligue": 367,
       "RANG": 367,
-      "NO_LICENCE": "1000550K",
-      "NOM_PERSONNE": "NAUD",
-      "PRENOM_PERSONNE": "Mathieu",
-      "SEXE": "H",
-      "ARME": "C",
-      "CAT": "S2",
-      "CATEGORIE": "S2",
-      "NOM_STRUCTURE": "TIR A L'ARC DE CHATAIGNERAIE",
-      "NOM_ABREGE": "LA CHATAIGNERAIE",
-      "CODE_STRUCTURE": "1285115",
-      "DEPARTEMENT": "85",
-      "SCORE1": "466",
-      "SCORE2": "0",
-      "SCORE3": "0",
-      "MOY_SCORE": "466",
-      "DISCIPLINE": "S",
-      "DISTANCE": "",
-      "BLASON": "",
-      "TAE_TYPE": "",
-      "CAT_TIR": "",
-      "CAT_CLASS": "",
-      "RANG_NAT": "4311",
-      "_classement_nom": "Scratch Homme Arc Classique 2027"
-    },
-    {
-      "Rang_ligue": 368,
-      "RANG": 368,
       "NO_LICENCE": "1054330W",
       "NOM_PERSONNE": "LECOQ",
       "PRENOM_PERSONNE": "Régis",
@@ -27920,7 +27893,34 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4315",
+      "RANG_NAT": "4310",
+      "_classement_nom": "Scratch Homme Arc Classique 2027"
+    },
+    {
+      "Rang_ligue": 368,
+      "RANG": 368,
+      "NO_LICENCE": "1000550K",
+      "NOM_PERSONNE": "NAUD",
+      "PRENOM_PERSONNE": "Mathieu",
+      "SEXE": "H",
+      "ARME": "C",
+      "CAT": "S2",
+      "CATEGORIE": "S2",
+      "NOM_STRUCTURE": "TIR A L'ARC DE CHATAIGNERAIE",
+      "NOM_ABREGE": "LA CHATAIGNERAIE",
+      "CODE_STRUCTURE": "1285115",
+      "DEPARTEMENT": "85",
+      "SCORE1": "466",
+      "SCORE2": "0",
+      "SCORE3": "0",
+      "MOY_SCORE": "466",
+      "DISCIPLINE": "S",
+      "DISTANCE": "",
+      "BLASON": "",
+      "TAE_TYPE": "",
+      "CAT_TIR": "",
+      "CAT_CLASS": "",
+      "RANG_NAT": "4312",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27947,7 +27947,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4348",
+      "RANG_NAT": "4347",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -27974,7 +27974,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4379",
+      "RANG_NAT": "4378",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28001,7 +28001,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4412",
+      "RANG_NAT": "4411",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28028,7 +28028,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4416",
+      "RANG_NAT": "4415",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28055,7 +28055,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4428",
+      "RANG_NAT": "4427",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28082,7 +28082,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4430",
+      "RANG_NAT": "4429",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28109,7 +28109,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4458",
+      "RANG_NAT": "4448",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28136,7 +28136,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4469",
+      "RANG_NAT": "4468",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28163,7 +28163,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4479",
+      "RANG_NAT": "4478",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28190,7 +28190,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4481",
+      "RANG_NAT": "4480",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28217,7 +28217,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4520",
+      "RANG_NAT": "4519",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28244,7 +28244,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4545",
+      "RANG_NAT": "4544",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28271,7 +28271,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4546",
+      "RANG_NAT": "4545",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28298,7 +28298,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4549",
+      "RANG_NAT": "4548",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28325,7 +28325,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4554",
+      "RANG_NAT": "4553",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28352,7 +28352,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4563",
+      "RANG_NAT": "4561",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28379,7 +28379,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4573",
+      "RANG_NAT": "4568",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28406,7 +28406,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4577",
+      "RANG_NAT": "4576",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28433,7 +28433,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4578",
+      "RANG_NAT": "4577",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28460,7 +28460,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4580",
+      "RANG_NAT": "4579",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28487,7 +28487,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4594",
+      "RANG_NAT": "4593",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28514,7 +28514,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4600",
+      "RANG_NAT": "4599",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28541,7 +28541,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4620",
+      "RANG_NAT": "4623",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28568,7 +28568,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4655",
+      "RANG_NAT": "4654",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28595,7 +28595,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4658",
+      "RANG_NAT": "4657",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28622,7 +28622,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4720",
+      "RANG_NAT": "4716",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28649,7 +28649,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4726",
+      "RANG_NAT": "4725",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28676,7 +28676,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4743",
+      "RANG_NAT": "4742",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28703,7 +28703,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4761",
+      "RANG_NAT": "4759",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28730,7 +28730,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4764",
+      "RANG_NAT": "4763",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28757,7 +28757,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4765",
+      "RANG_NAT": "4764",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28784,7 +28784,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4785",
+      "RANG_NAT": "4784",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28811,7 +28811,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4808",
+      "RANG_NAT": "4807",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28838,7 +28838,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4809",
+      "RANG_NAT": "4808",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28865,7 +28865,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4823",
+      "RANG_NAT": "4822",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28892,7 +28892,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4844",
+      "RANG_NAT": "4843",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28919,7 +28919,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4858",
+      "RANG_NAT": "4857",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28946,7 +28946,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4862",
+      "RANG_NAT": "4861",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -28973,7 +28973,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4865",
+      "RANG_NAT": "4864",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29000,7 +29000,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4915",
+      "RANG_NAT": "4914",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29027,7 +29027,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4928",
+      "RANG_NAT": "4920",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29054,7 +29054,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4934",
+      "RANG_NAT": "4933",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29081,7 +29081,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4937",
+      "RANG_NAT": "4936",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29108,7 +29108,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4944",
+      "RANG_NAT": "4943",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29135,7 +29135,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4962",
+      "RANG_NAT": "4961",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29162,7 +29162,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4977",
+      "RANG_NAT": "4976",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29189,7 +29189,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4981",
+      "RANG_NAT": "4980",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29216,7 +29216,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5006",
+      "RANG_NAT": "5005",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29243,7 +29243,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5008",
+      "RANG_NAT": "5007",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29270,7 +29270,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5028",
+      "RANG_NAT": "5027",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29297,7 +29297,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5057",
+      "RANG_NAT": "5056",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29324,7 +29324,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5080",
+      "RANG_NAT": "5079",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29351,7 +29351,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5081",
+      "RANG_NAT": "5080",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29378,7 +29378,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5090",
+      "RANG_NAT": "5089",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29405,7 +29405,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5095",
+      "RANG_NAT": "5094",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29432,7 +29432,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5108",
+      "RANG_NAT": "5107",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29459,7 +29459,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5109",
+      "RANG_NAT": "5108",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29486,7 +29486,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5127",
+      "RANG_NAT": "5126",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29513,7 +29513,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5143",
+      "RANG_NAT": "5142",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29540,7 +29540,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5161",
+      "RANG_NAT": "5160",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29567,7 +29567,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5184",
+      "RANG_NAT": "5183",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29594,7 +29594,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5216",
+      "RANG_NAT": "5215",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29621,7 +29621,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5227",
+      "RANG_NAT": "5226",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29648,7 +29648,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5237",
+      "RANG_NAT": "5236",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29675,7 +29675,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5257",
+      "RANG_NAT": "5256",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29702,7 +29702,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5280",
+      "RANG_NAT": "5286",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29729,7 +29729,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5293",
+      "RANG_NAT": "5292",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29756,7 +29756,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5319",
+      "RANG_NAT": "5318",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29783,7 +29783,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5337",
+      "RANG_NAT": "5336",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29810,7 +29810,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5350",
+      "RANG_NAT": "5356",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29837,7 +29837,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5365",
+      "RANG_NAT": "5364",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29864,7 +29864,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5369",
+      "RANG_NAT": "5368",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29891,7 +29891,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5371",
+      "RANG_NAT": "5370",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29918,7 +29918,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5379",
+      "RANG_NAT": "5378",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29945,7 +29945,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5408",
+      "RANG_NAT": "5407",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29972,7 +29972,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5426",
+      "RANG_NAT": "5428",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -29999,7 +29999,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5430",
+      "RANG_NAT": "5432",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30026,7 +30026,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5452",
+      "RANG_NAT": "5451",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30053,7 +30053,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5457",
+      "RANG_NAT": "5456",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30080,7 +30080,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5459",
+      "RANG_NAT": "5458",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30107,7 +30107,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5461",
+      "RANG_NAT": "5463",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30134,7 +30134,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5469",
+      "RANG_NAT": "5468",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30161,7 +30161,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5493",
+      "RANG_NAT": "5492",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30188,7 +30188,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5499",
+      "RANG_NAT": "5505",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30215,7 +30215,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5508",
+      "RANG_NAT": "5507",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30242,7 +30242,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5511",
+      "RANG_NAT": "5510",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30269,7 +30269,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5522",
+      "RANG_NAT": "5521",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30296,7 +30296,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5524",
+      "RANG_NAT": "5523",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30323,7 +30323,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5532",
+      "RANG_NAT": "5531",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30350,7 +30350,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5595",
+      "RANG_NAT": "5594",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30377,39 +30377,12 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5610",
+      "RANG_NAT": "5609",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
       "Rang_ligue": 460,
       "RANG": 460,
-      "NO_LICENCE": "1007101J",
-      "NOM_PERSONNE": "BLAITEAU",
-      "PRENOM_PERSONNE": "Luc",
-      "SEXE": "H",
-      "ARME": "C",
-      "CAT": "S2",
-      "CATEGORIE": "S2",
-      "NOM_STRUCTURE": "S G T A - TIR A L'ARC",
-      "NOM_ABREGE": "ANGERS",
-      "CODE_STRUCTURE": "1249056",
-      "DEPARTEMENT": "49",
-      "SCORE1": "435",
-      "SCORE2": "0",
-      "SCORE3": "0",
-      "MOY_SCORE": "435",
-      "DISCIPLINE": "S",
-      "DISTANCE": "",
-      "BLASON": "",
-      "TAE_TYPE": "",
-      "CAT_TIR": "",
-      "CAT_CLASS": "",
-      "RANG_NAT": "5656",
-      "_classement_nom": "Scratch Homme Arc Classique 2027"
-    },
-    {
-      "Rang_ligue": 461,
-      "RANG": 461,
       "NO_LICENCE": "0700301X",
       "NOM_PERSONNE": "GUIGNOT",
       "PRENOM_PERSONNE": "Killian",
@@ -30431,7 +30404,34 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5668",
+      "RANG_NAT": "5656",
+      "_classement_nom": "Scratch Homme Arc Classique 2027"
+    },
+    {
+      "Rang_ligue": 461,
+      "RANG": 461,
+      "NO_LICENCE": "1007101J",
+      "NOM_PERSONNE": "BLAITEAU",
+      "PRENOM_PERSONNE": "Luc",
+      "SEXE": "H",
+      "ARME": "C",
+      "CAT": "S2",
+      "CATEGORIE": "S2",
+      "NOM_STRUCTURE": "S G T A - TIR A L'ARC",
+      "NOM_ABREGE": "ANGERS",
+      "CODE_STRUCTURE": "1249056",
+      "DEPARTEMENT": "49",
+      "SCORE1": "435",
+      "SCORE2": "0",
+      "SCORE3": "0",
+      "MOY_SCORE": "435",
+      "DISCIPLINE": "S",
+      "DISTANCE": "",
+      "BLASON": "",
+      "TAE_TYPE": "",
+      "CAT_TIR": "",
+      "CAT_CLASS": "",
+      "RANG_NAT": "5665",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30458,7 +30458,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5684",
+      "RANG_NAT": "5683",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30485,7 +30485,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5705",
+      "RANG_NAT": "5704",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30512,7 +30512,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5720",
+      "RANG_NAT": "5719",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30539,7 +30539,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5736",
+      "RANG_NAT": "5735",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30566,7 +30566,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5746",
+      "RANG_NAT": "5745",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30593,7 +30593,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5780",
+      "RANG_NAT": "5779",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30620,7 +30620,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5817",
+      "RANG_NAT": "5816",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30647,7 +30647,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5819",
+      "RANG_NAT": "5818",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30674,7 +30674,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5848",
+      "RANG_NAT": "5847",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30701,7 +30701,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5857",
+      "RANG_NAT": "5856",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30728,7 +30728,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5861",
+      "RANG_NAT": "5859",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30755,7 +30755,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5867",
+      "RANG_NAT": "5860",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30782,7 +30782,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5874",
+      "RANG_NAT": "5873",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30809,7 +30809,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5883",
+      "RANG_NAT": "5882",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30836,39 +30836,12 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5892",
+      "RANG_NAT": "5891",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
       "Rang_ligue": 477,
       "RANG": 477,
-      "NO_LICENCE": "0861967W",
-      "NOM_PERSONNE": "ZITTE",
-      "PRENOM_PERSONNE": "Lionel",
-      "SEXE": "H",
-      "ARME": "C",
-      "CAT": "S2",
-      "CATEGORIE": "S2",
-      "NOM_STRUCTURE": "TIR A L'ARC CHATEAU GONTIER",
-      "NOM_ABREGE": "CHATEAU GONTIER",
-      "CODE_STRUCTURE": "1253085",
-      "DEPARTEMENT": "53",
-      "SCORE1": "428",
-      "SCORE2": "0",
-      "SCORE3": "0",
-      "MOY_SCORE": "428",
-      "DISCIPLINE": "S",
-      "DISTANCE": "",
-      "BLASON": "",
-      "TAE_TYPE": "",
-      "CAT_TIR": "",
-      "CAT_CLASS": "",
-      "RANG_NAT": "5903",
-      "_classement_nom": "Scratch Homme Arc Classique 2027"
-    },
-    {
-      "Rang_ligue": 478,
-      "RANG": 478,
       "NO_LICENCE": "0979026J",
       "NOM_PERSONNE": "LE JALLE",
       "PRENOM_PERSONNE": "Jean-loic",
@@ -30890,7 +30863,34 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5905",
+      "RANG_NAT": "5901",
+      "_classement_nom": "Scratch Homme Arc Classique 2027"
+    },
+    {
+      "Rang_ligue": 478,
+      "RANG": 478,
+      "NO_LICENCE": "0861967W",
+      "NOM_PERSONNE": "ZITTE",
+      "PRENOM_PERSONNE": "Lionel",
+      "SEXE": "H",
+      "ARME": "C",
+      "CAT": "S2",
+      "CATEGORIE": "S2",
+      "NOM_STRUCTURE": "TIR A L'ARC CHATEAU GONTIER",
+      "NOM_ABREGE": "CHATEAU GONTIER",
+      "CODE_STRUCTURE": "1253085",
+      "DEPARTEMENT": "53",
+      "SCORE1": "428",
+      "SCORE2": "0",
+      "SCORE3": "0",
+      "MOY_SCORE": "428",
+      "DISCIPLINE": "S",
+      "DISTANCE": "",
+      "BLASON": "",
+      "TAE_TYPE": "",
+      "CAT_TIR": "",
+      "CAT_CLASS": "",
+      "RANG_NAT": "5904",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30917,7 +30917,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5921",
+      "RANG_NAT": "5920",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30944,7 +30944,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5942",
+      "RANG_NAT": "5939",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30971,7 +30971,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "5996",
+      "RANG_NAT": "6004",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -30998,7 +30998,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6017",
+      "RANG_NAT": "6016",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31025,7 +31025,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6042",
+      "RANG_NAT": "6041",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31052,7 +31052,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6045",
+      "RANG_NAT": "6044",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31079,7 +31079,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6046",
+      "RANG_NAT": "6045",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31106,7 +31106,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6051",
+      "RANG_NAT": "6050",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31133,7 +31133,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6062",
+      "RANG_NAT": "6061",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31160,7 +31160,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6071",
+      "RANG_NAT": "6070",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31187,7 +31187,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6072",
+      "RANG_NAT": "6071",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31214,7 +31214,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6077",
+      "RANG_NAT": "6076",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31241,7 +31241,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6088",
+      "RANG_NAT": "6087",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31268,7 +31268,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6089",
+      "RANG_NAT": "6088",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31295,7 +31295,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6096",
+      "RANG_NAT": "6095",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31322,7 +31322,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6102",
+      "RANG_NAT": "6101",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31349,39 +31349,12 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6107",
+      "RANG_NAT": "6106",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
       "Rang_ligue": 496,
       "RANG": 496,
-      "NO_LICENCE": "0051207K",
-      "NOM_PERSONNE": "CAVERNE",
-      "PRENOM_PERSONNE": "Guy",
-      "SEXE": "H",
-      "ARME": "C",
-      "CAT": "S3",
-      "CATEGORIE": "S3",
-      "NOM_STRUCTURE": "LES ARCHERS PORNICAIS",
-      "NOM_ABREGE": "PORNIC",
-      "CODE_STRUCTURE": "1244046",
-      "DEPARTEMENT": "44",
-      "SCORE1": "421",
-      "SCORE2": "0",
-      "SCORE3": "0",
-      "MOY_SCORE": "421",
-      "DISCIPLINE": "S",
-      "DISTANCE": "",
-      "BLASON": "",
-      "TAE_TYPE": "",
-      "CAT_TIR": "",
-      "CAT_CLASS": "",
-      "RANG_NAT": "6118",
-      "_classement_nom": "Scratch Homme Arc Classique 2027"
-    },
-    {
-      "Rang_ligue": 497,
-      "RANG": 497,
       "NO_LICENCE": "0450647J",
       "NOM_PERSONNE": "PORTRON",
       "PRENOM_PERSONNE": "Gerard",
@@ -31403,7 +31376,34 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6120",
+      "RANG_NAT": "6115",
+      "_classement_nom": "Scratch Homme Arc Classique 2027"
+    },
+    {
+      "Rang_ligue": 497,
+      "RANG": 497,
+      "NO_LICENCE": "0051207K",
+      "NOM_PERSONNE": "CAVERNE",
+      "PRENOM_PERSONNE": "Guy",
+      "SEXE": "H",
+      "ARME": "C",
+      "CAT": "S3",
+      "CATEGORIE": "S3",
+      "NOM_STRUCTURE": "LES ARCHERS PORNICAIS",
+      "NOM_ABREGE": "PORNIC",
+      "CODE_STRUCTURE": "1244046",
+      "DEPARTEMENT": "44",
+      "SCORE1": "421",
+      "SCORE2": "0",
+      "SCORE3": "0",
+      "MOY_SCORE": "421",
+      "DISCIPLINE": "S",
+      "DISTANCE": "",
+      "BLASON": "",
+      "TAE_TYPE": "",
+      "CAT_TIR": "",
+      "CAT_CLASS": "",
+      "RANG_NAT": "6116",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31430,7 +31430,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6125",
+      "RANG_NAT": "6118",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31457,7 +31457,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6133",
+      "RANG_NAT": "6132",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31484,7 +31484,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6151",
+      "RANG_NAT": "6150",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31511,7 +31511,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6201",
+      "RANG_NAT": "6199",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31538,7 +31538,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6220",
+      "RANG_NAT": "6219",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31565,7 +31565,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6246",
+      "RANG_NAT": "6245",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31592,7 +31592,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6256",
+      "RANG_NAT": "6255",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31619,7 +31619,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6259",
+      "RANG_NAT": "6258",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31646,7 +31646,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6272",
+      "RANG_NAT": "6271",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31673,7 +31673,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6275",
+      "RANG_NAT": "6274",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31700,7 +31700,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6280",
+      "RANG_NAT": "6279",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31727,7 +31727,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6298",
+      "RANG_NAT": "6297",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31754,7 +31754,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6302",
+      "RANG_NAT": "6301",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31781,7 +31781,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6306",
+      "RANG_NAT": "6305",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31808,7 +31808,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6334",
+      "RANG_NAT": "6333",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31835,7 +31835,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6347",
+      "RANG_NAT": "6346",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31862,7 +31862,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6365",
+      "RANG_NAT": "6358",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31889,7 +31889,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6367",
+      "RANG_NAT": "6366",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31916,39 +31916,12 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6370",
+      "RANG_NAT": "6369",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
       "Rang_ligue": 517,
       "RANG": 517,
-      "NO_LICENCE": "0004732U",
-      "NOM_PERSONNE": "MAJOLI",
-      "PRENOM_PERSONNE": "Paul",
-      "SEXE": "H",
-      "ARME": "C",
-      "CAT": "U21",
-      "CATEGORIE": "U21",
-      "NOM_STRUCTURE": "LES ARCHERS DES TOUCHES",
-      "NOM_ABREGE": "LES TOUCHES",
-      "CODE_STRUCTURE": "1244016",
-      "DEPARTEMENT": "44",
-      "SCORE1": "412",
-      "SCORE2": "0",
-      "SCORE3": "0",
-      "MOY_SCORE": "412",
-      "DISCIPLINE": "S",
-      "DISTANCE": "",
-      "BLASON": "",
-      "TAE_TYPE": "",
-      "CAT_TIR": "",
-      "CAT_CLASS": "",
-      "RANG_NAT": "6379",
-      "_classement_nom": "Scratch Homme Arc Classique 2027"
-    },
-    {
-      "Rang_ligue": 518,
-      "RANG": 518,
       "NO_LICENCE": "1066718I",
       "NOM_PERSONNE": "PLUMAS",
       "PRENOM_PERSONNE": "Stéphane",
@@ -31970,7 +31943,34 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6383",
+      "RANG_NAT": "6377",
+      "_classement_nom": "Scratch Homme Arc Classique 2027"
+    },
+    {
+      "Rang_ligue": 518,
+      "RANG": 518,
+      "NO_LICENCE": "0004732U",
+      "NOM_PERSONNE": "MAJOLI",
+      "PRENOM_PERSONNE": "Paul",
+      "SEXE": "H",
+      "ARME": "C",
+      "CAT": "U21",
+      "CATEGORIE": "U21",
+      "NOM_STRUCTURE": "LES ARCHERS DES TOUCHES",
+      "NOM_ABREGE": "LES TOUCHES",
+      "CODE_STRUCTURE": "1244016",
+      "DEPARTEMENT": "44",
+      "SCORE1": "412",
+      "SCORE2": "0",
+      "SCORE3": "0",
+      "MOY_SCORE": "412",
+      "DISCIPLINE": "S",
+      "DISTANCE": "",
+      "BLASON": "",
+      "TAE_TYPE": "",
+      "CAT_TIR": "",
+      "CAT_CLASS": "",
+      "RANG_NAT": "6380",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -31997,7 +31997,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6388",
+      "RANG_NAT": "6387",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32024,7 +32024,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6406",
+      "RANG_NAT": "6405",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32051,7 +32051,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6430",
+      "RANG_NAT": "6429",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32078,7 +32078,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6454",
+      "RANG_NAT": "6453",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32105,7 +32105,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6471",
+      "RANG_NAT": "6469",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32132,7 +32132,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6486",
+      "RANG_NAT": "6485",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32159,7 +32159,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6505",
+      "RANG_NAT": "6504",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32186,7 +32186,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6508",
+      "RANG_NAT": "6507",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32213,7 +32213,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6537",
+      "RANG_NAT": "6536",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32240,7 +32240,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6548",
+      "RANG_NAT": "6549",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32267,39 +32267,12 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6559",
+      "RANG_NAT": "6558",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
       "Rang_ligue": 530,
       "RANG": 530,
-      "NO_LICENCE": "0051696S",
-      "NOM_PERSONNE": "FORTEAUX",
-      "PRENOM_PERSONNE": "Marc",
-      "SEXE": "H",
-      "ARME": "C",
-      "CAT": "S3",
-      "CATEGORIE": "S3",
-      "NOM_STRUCTURE": "ARCHERS DE ST HERBLAIN",
-      "NOM_ABREGE": "ST HERBLAIN",
-      "CODE_STRUCTURE": "1244002",
-      "DEPARTEMENT": "44",
-      "SCORE1": "404",
-      "SCORE2": "0",
-      "SCORE3": "0",
-      "MOY_SCORE": "404",
-      "DISCIPLINE": "S",
-      "DISTANCE": "",
-      "BLASON": "",
-      "TAE_TYPE": "",
-      "CAT_TIR": "",
-      "CAT_CLASS": "",
-      "RANG_NAT": "6569",
-      "_classement_nom": "Scratch Homme Arc Classique 2027"
-    },
-    {
-      "Rang_ligue": 531,
-      "RANG": 531,
       "NO_LICENCE": "1075795L",
       "NOM_PERSONNE": "RAFFIN",
       "PRENOM_PERSONNE": "Olivier",
@@ -32321,7 +32294,34 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6576",
+      "RANG_NAT": "6570",
+      "_classement_nom": "Scratch Homme Arc Classique 2027"
+    },
+    {
+      "Rang_ligue": 531,
+      "RANG": 531,
+      "NO_LICENCE": "0051696S",
+      "NOM_PERSONNE": "FORTEAUX",
+      "PRENOM_PERSONNE": "Marc",
+      "SEXE": "H",
+      "ARME": "C",
+      "CAT": "S3",
+      "CATEGORIE": "S3",
+      "NOM_STRUCTURE": "ARCHERS DE ST HERBLAIN",
+      "NOM_ABREGE": "ST HERBLAIN",
+      "CODE_STRUCTURE": "1244002",
+      "DEPARTEMENT": "44",
+      "SCORE1": "404",
+      "SCORE2": "0",
+      "SCORE3": "0",
+      "MOY_SCORE": "404",
+      "DISCIPLINE": "S",
+      "DISTANCE": "",
+      "BLASON": "",
+      "TAE_TYPE": "",
+      "CAT_TIR": "",
+      "CAT_CLASS": "",
+      "RANG_NAT": "6571",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32348,7 +32348,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6612",
+      "RANG_NAT": "6611",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32375,7 +32375,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6632",
+      "RANG_NAT": "6631",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32402,7 +32402,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6640",
+      "RANG_NAT": "6639",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32429,7 +32429,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6641",
+      "RANG_NAT": "6640",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32456,7 +32456,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6647",
+      "RANG_NAT": "6646",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32483,7 +32483,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6656",
+      "RANG_NAT": "6655",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32510,7 +32510,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6716",
+      "RANG_NAT": "6715",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32537,7 +32537,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6718",
+      "RANG_NAT": "6717",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32564,7 +32564,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6720",
+      "RANG_NAT": "6723",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32591,7 +32591,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6728",
+      "RANG_NAT": "6727",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32618,7 +32618,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6732",
+      "RANG_NAT": "6731",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32645,7 +32645,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6736",
+      "RANG_NAT": "6735",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32672,7 +32672,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6761",
+      "RANG_NAT": "6760",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32699,7 +32699,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6803",
+      "RANG_NAT": "6802",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32726,7 +32726,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6814",
+      "RANG_NAT": "6813",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32753,7 +32753,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6819",
+      "RANG_NAT": "6818",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32780,7 +32780,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6846",
+      "RANG_NAT": "6845",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32807,7 +32807,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6873",
+      "RANG_NAT": "6872",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32861,7 +32861,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6894",
+      "RANG_NAT": "6893",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32888,7 +32888,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6904",
+      "RANG_NAT": "6903",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32915,7 +32915,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6912",
+      "RANG_NAT": "6911",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32942,7 +32942,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6923",
+      "RANG_NAT": "6922",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -32969,39 +32969,12 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6932",
+      "RANG_NAT": "6931",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
       "Rang_ligue": 556,
       "RANG": 556,
-      "NO_LICENCE": "0944365J",
-      "NOM_PERSONNE": "OUVRARD",
-      "PRENOM_PERSONNE": "Stephane",
-      "SEXE": "H",
-      "ARME": "C",
-      "CAT": "S2",
-      "CATEGORIE": "S2",
-      "NOM_STRUCTURE": "ARCHERS DE GROSBREUIL",
-      "NOM_ABREGE": "GROSBREUIL",
-      "CODE_STRUCTURE": "1285124",
-      "DEPARTEMENT": "85",
-      "SCORE1": "385",
-      "SCORE2": "0",
-      "SCORE3": "0",
-      "MOY_SCORE": "385",
-      "DISCIPLINE": "S",
-      "DISTANCE": "",
-      "BLASON": "",
-      "TAE_TYPE": "",
-      "CAT_TIR": "",
-      "CAT_CLASS": "",
-      "RANG_NAT": "6950",
-      "_classement_nom": "Scratch Homme Arc Classique 2027"
-    },
-    {
-      "Rang_ligue": 557,
-      "RANG": 557,
       "NO_LICENCE": "1028414C",
       "NOM_PERSONNE": "LOUNISSI",
       "PRENOM_PERSONNE": "Jean",
@@ -33023,7 +32996,34 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6952",
+      "RANG_NAT": "6946",
+      "_classement_nom": "Scratch Homme Arc Classique 2027"
+    },
+    {
+      "Rang_ligue": 557,
+      "RANG": 557,
+      "NO_LICENCE": "0944365J",
+      "NOM_PERSONNE": "OUVRARD",
+      "PRENOM_PERSONNE": "Stephane",
+      "SEXE": "H",
+      "ARME": "C",
+      "CAT": "S2",
+      "CATEGORIE": "S2",
+      "NOM_STRUCTURE": "ARCHERS DE GROSBREUIL",
+      "NOM_ABREGE": "GROSBREUIL",
+      "CODE_STRUCTURE": "1285124",
+      "DEPARTEMENT": "85",
+      "SCORE1": "385",
+      "SCORE2": "0",
+      "SCORE3": "0",
+      "MOY_SCORE": "385",
+      "DISCIPLINE": "S",
+      "DISTANCE": "",
+      "BLASON": "",
+      "TAE_TYPE": "",
+      "CAT_TIR": "",
+      "CAT_CLASS": "",
+      "RANG_NAT": "6953",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33050,7 +33050,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6957",
+      "RANG_NAT": "6956",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33077,7 +33077,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "6963",
+      "RANG_NAT": "6962",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33104,7 +33104,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7001",
+      "RANG_NAT": "7000",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33131,7 +33131,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7008",
+      "RANG_NAT": "7007",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33158,7 +33158,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7018",
+      "RANG_NAT": "7017",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33185,7 +33185,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7049",
+      "RANG_NAT": "7048",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33212,7 +33212,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7060",
+      "RANG_NAT": "7061",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33239,7 +33239,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7067",
+      "RANG_NAT": "7066",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33293,7 +33293,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7085",
+      "RANG_NAT": "7084",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33320,7 +33320,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7097",
+      "RANG_NAT": "7096",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33347,7 +33347,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7098",
+      "RANG_NAT": "7097",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33374,7 +33374,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7110",
+      "RANG_NAT": "7108",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33401,7 +33401,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7116",
+      "RANG_NAT": "7115",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33428,7 +33428,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7124",
+      "RANG_NAT": "7119",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33455,7 +33455,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7162",
+      "RANG_NAT": "7161",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33482,7 +33482,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7202",
+      "RANG_NAT": "7200",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33509,7 +33509,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7215",
+      "RANG_NAT": "7214",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33536,7 +33536,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7227",
+      "RANG_NAT": "7226",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33563,7 +33563,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7231",
+      "RANG_NAT": "7230",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33590,7 +33590,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7240",
+      "RANG_NAT": "7239",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33617,7 +33617,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7250",
+      "RANG_NAT": "7249",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33644,7 +33644,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7277",
+      "RANG_NAT": "7273",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33671,7 +33671,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7282",
+      "RANG_NAT": "7281",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33698,7 +33698,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7302",
+      "RANG_NAT": "7298",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33725,7 +33725,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7307",
+      "RANG_NAT": "7306",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33752,39 +33752,12 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7308",
+      "RANG_NAT": "7307",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
       "Rang_ligue": 585,
       "RANG": 585,
-      "NO_LICENCE": "0022074U",
-      "NOM_PERSONNE": "TUROUNET",
-      "PRENOM_PERSONNE": "Thimeo",
-      "SEXE": "H",
-      "ARME": "C",
-      "CAT": "U18",
-      "CATEGORIE": "U18",
-      "NOM_STRUCTURE": "CIE LES FLECHES DONGEOISES",
-      "NOM_ABREGE": "DONGES",
-      "CODE_STRUCTURE": "1244010",
-      "DEPARTEMENT": "44",
-      "SCORE1": "361",
-      "SCORE2": "0",
-      "SCORE3": "0",
-      "MOY_SCORE": "361",
-      "DISCIPLINE": "S",
-      "DISTANCE": "",
-      "BLASON": "",
-      "TAE_TYPE": "",
-      "CAT_TIR": "",
-      "CAT_CLASS": "",
-      "RANG_NAT": "7313",
-      "_classement_nom": "Scratch Homme Arc Classique 2027"
-    },
-    {
-      "Rang_ligue": 586,
-      "RANG": 586,
       "NO_LICENCE": "0993521P",
       "NOM_PERSONNE": "GREINER",
       "PRENOM_PERSONNE": "Jocelyn",
@@ -33806,7 +33779,34 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7316",
+      "RANG_NAT": "7317",
+      "_classement_nom": "Scratch Homme Arc Classique 2027"
+    },
+    {
+      "Rang_ligue": 586,
+      "RANG": 586,
+      "NO_LICENCE": "0022074U",
+      "NOM_PERSONNE": "TUROUNET",
+      "PRENOM_PERSONNE": "Thimeo",
+      "SEXE": "H",
+      "ARME": "C",
+      "CAT": "U18",
+      "CATEGORIE": "U18",
+      "NOM_STRUCTURE": "CIE LES FLECHES DONGEOISES",
+      "NOM_ABREGE": "DONGES",
+      "CODE_STRUCTURE": "1244010",
+      "DEPARTEMENT": "44",
+      "SCORE1": "361",
+      "SCORE2": "0",
+      "SCORE3": "0",
+      "MOY_SCORE": "361",
+      "DISCIPLINE": "S",
+      "DISTANCE": "",
+      "BLASON": "",
+      "TAE_TYPE": "",
+      "CAT_TIR": "",
+      "CAT_CLASS": "",
+      "RANG_NAT": "7321",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33860,7 +33860,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7369",
+      "RANG_NAT": "7368",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33887,7 +33887,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7374",
+      "RANG_NAT": "7373",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33914,7 +33914,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7376",
+      "RANG_NAT": "7375",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33941,7 +33941,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7383",
+      "RANG_NAT": "7382",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33968,7 +33968,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7390",
+      "RANG_NAT": "7389",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -33995,7 +33995,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7393",
+      "RANG_NAT": "7392",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34022,7 +34022,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7399",
+      "RANG_NAT": "7401",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34049,7 +34049,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7413",
+      "RANG_NAT": "7412",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34076,7 +34076,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7414",
+      "RANG_NAT": "7413",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34157,7 +34157,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7432",
+      "RANG_NAT": "7431",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34184,7 +34184,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7441",
+      "RANG_NAT": "7440",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34211,7 +34211,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7448",
+      "RANG_NAT": "7446",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34238,7 +34238,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7456",
+      "RANG_NAT": "7454",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34265,7 +34265,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7485",
+      "RANG_NAT": "7484",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34292,7 +34292,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7487",
+      "RANG_NAT": "7486",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34319,7 +34319,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7491",
+      "RANG_NAT": "7490",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34346,7 +34346,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7496",
+      "RANG_NAT": "7495",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34373,7 +34373,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7503",
+      "RANG_NAT": "7505",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34400,7 +34400,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7512",
+      "RANG_NAT": "7511",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34427,7 +34427,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7516",
+      "RANG_NAT": "7514",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34454,7 +34454,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7532",
+      "RANG_NAT": "7531",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34481,39 +34481,12 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7578",
+      "RANG_NAT": "7572",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
       "Rang_ligue": 612,
       "RANG": 612,
-      "NO_LICENCE": "0045586A",
-      "NOM_PERSONNE": "BAUDRY",
-      "PRENOM_PERSONNE": "Gerard",
-      "SEXE": "H",
-      "ARME": "C",
-      "CAT": "S3",
-      "CATEGORIE": "S3",
-      "NOM_STRUCTURE": "AMICALE DU BEIGNON BASSET",
-      "NOM_ABREGE": "BEIGNON BASSET",
-      "CODE_STRUCTURE": "1285131",
-      "DEPARTEMENT": "85",
-      "SCORE1": "333",
-      "SCORE2": "0",
-      "SCORE3": "0",
-      "MOY_SCORE": "333",
-      "DISCIPLINE": "S",
-      "DISTANCE": "",
-      "BLASON": "",
-      "TAE_TYPE": "",
-      "CAT_TIR": "",
-      "CAT_CLASS": "",
-      "RANG_NAT": "7589",
-      "_classement_nom": "Scratch Homme Arc Classique 2027"
-    },
-    {
-      "Rang_ligue": 613,
-      "RANG": 613,
       "NO_LICENCE": "1021915D",
       "NOM_PERSONNE": "CONCAUD",
       "PRENOM_PERSONNE": "Celyan",
@@ -34535,7 +34508,34 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7590",
+      "RANG_NAT": "7584",
+      "_classement_nom": "Scratch Homme Arc Classique 2027"
+    },
+    {
+      "Rang_ligue": 613,
+      "RANG": 613,
+      "NO_LICENCE": "0045586A",
+      "NOM_PERSONNE": "BAUDRY",
+      "PRENOM_PERSONNE": "Gerard",
+      "SEXE": "H",
+      "ARME": "C",
+      "CAT": "S3",
+      "CATEGORIE": "S3",
+      "NOM_STRUCTURE": "AMICALE DU BEIGNON BASSET",
+      "NOM_ABREGE": "BEIGNON BASSET",
+      "CODE_STRUCTURE": "1285131",
+      "DEPARTEMENT": "85",
+      "SCORE1": "333",
+      "SCORE2": "0",
+      "SCORE3": "0",
+      "MOY_SCORE": "333",
+      "DISCIPLINE": "S",
+      "DISTANCE": "",
+      "BLASON": "",
+      "TAE_TYPE": "",
+      "CAT_TIR": "",
+      "CAT_CLASS": "",
+      "RANG_NAT": "7585",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34562,7 +34562,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7596",
+      "RANG_NAT": "7594",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34589,7 +34589,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7630",
+      "RANG_NAT": "7629",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34616,7 +34616,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7633",
+      "RANG_NAT": "7632",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34643,7 +34643,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7646",
+      "RANG_NAT": "7645",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34670,7 +34670,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7653",
+      "RANG_NAT": "7650",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34697,7 +34697,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7655",
+      "RANG_NAT": "7654",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34724,7 +34724,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7666",
+      "RANG_NAT": "7665",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34751,7 +34751,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7673",
+      "RANG_NAT": "7672",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34778,7 +34778,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7674",
+      "RANG_NAT": "7673",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34805,7 +34805,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7684",
+      "RANG_NAT": "7683",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34832,7 +34832,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7724",
+      "RANG_NAT": "7723",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34859,7 +34859,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7732",
+      "RANG_NAT": "7731",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34886,7 +34886,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7735",
+      "RANG_NAT": "7734",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34913,7 +34913,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7743",
+      "RANG_NAT": "7742",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34940,7 +34940,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7744",
+      "RANG_NAT": "7743",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34967,7 +34967,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7747",
+      "RANG_NAT": "7746",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -34994,7 +34994,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7752",
+      "RANG_NAT": "7751",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -35021,7 +35021,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7792",
+      "RANG_NAT": "7791",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -35075,7 +35075,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7820",
+      "RANG_NAT": "7819",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -35102,7 +35102,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7823",
+      "RANG_NAT": "7822",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -35129,7 +35129,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7841",
+      "RANG_NAT": "7840",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -35156,7 +35156,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7850",
+      "RANG_NAT": "7849",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -35183,7 +35183,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7862",
+      "RANG_NAT": "7861",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -35210,7 +35210,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7887",
+      "RANG_NAT": "7886",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -35237,7 +35237,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7916",
+      "RANG_NAT": "7915",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -35264,7 +35264,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7933",
+      "RANG_NAT": "7932",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -35291,7 +35291,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7964",
+      "RANG_NAT": "7963",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -35318,7 +35318,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7980",
+      "RANG_NAT": "7981",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -35345,7 +35345,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "7992",
+      "RANG_NAT": "7991",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -35399,7 +35399,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "8009",
+      "RANG_NAT": "8008",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -35426,7 +35426,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "8022",
+      "RANG_NAT": "8021",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -35453,7 +35453,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "8048",
+      "RANG_NAT": "8047",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -35480,7 +35480,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "8054",
+      "RANG_NAT": "8053",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -35507,7 +35507,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "8056",
+      "RANG_NAT": "8055",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -35534,7 +35534,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "8066",
+      "RANG_NAT": "8063",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -35561,7 +35561,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "8083",
+      "RANG_NAT": "8082",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -35588,7 +35588,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "8093",
+      "RANG_NAT": "8092",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -35615,7 +35615,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "8104",
+      "RANG_NAT": "8103",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -35642,7 +35642,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "8122",
+      "RANG_NAT": "8121",
       "_classement_nom": "Scratch Homme Arc Classique 2027"
     },
     {
@@ -36290,7 +36290,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "329",
+      "RANG_NAT": "328",
       "_classement_nom": "U13 Femme Arc Classique 2027"
     },
     {
@@ -38909,7 +38909,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "805",
+      "RANG_NAT": "806",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -38963,7 +38963,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "830",
+      "RANG_NAT": "832",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -39935,7 +39935,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1175",
+      "RANG_NAT": "1177",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -40799,7 +40799,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1668",
+      "RANG_NAT": "1671",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -41420,7 +41420,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1998",
+      "RANG_NAT": "1996",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -41771,7 +41771,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2154",
+      "RANG_NAT": "2155",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -41825,7 +41825,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2182",
+      "RANG_NAT": "2183",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -41879,7 +41879,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2211",
+      "RANG_NAT": "2210",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -42068,7 +42068,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2295",
+      "RANG_NAT": "2300",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -42284,7 +42284,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2434",
+      "RANG_NAT": "2432",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -42473,7 +42473,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2519",
+      "RANG_NAT": "2524",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -42878,7 +42878,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2700",
+      "RANG_NAT": "2699",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -42959,7 +42959,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2721",
+      "RANG_NAT": "2719",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -43175,7 +43175,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2844",
+      "RANG_NAT": "2842",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -43391,7 +43391,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2979",
+      "RANG_NAT": "2976",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -43472,7 +43472,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3028",
+      "RANG_NAT": "3027",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -43607,7 +43607,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3117",
+      "RANG_NAT": "3122",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -43688,7 +43688,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3143",
+      "RANG_NAT": "3142",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -43985,7 +43985,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3325",
+      "RANG_NAT": "3324",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -44012,7 +44012,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3338",
+      "RANG_NAT": "3339",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -44153,16 +44153,16 @@
     {
       "Rang_ligue": 252,
       "RANG": 252,
-      "NO_LICENCE": "0440511S",
-      "NOM_PERSONNE": "FORTIN",
-      "PRENOM_PERSONNE": "Magali",
+      "NO_LICENCE": "0039425D",
+      "NOM_PERSONNE": "MOREAU",
+      "PRENOM_PERSONNE": "Tasha",
       "SEXE": "F",
       "ARME": "C",
       "CAT": "S2",
       "CATEGORIE": "S2",
-      "NOM_STRUCTURE": "CIE ARCHERS DE VERTOU",
-      "NOM_ABREGE": "VERTOU",
-      "CODE_STRUCTURE": "1244041",
+      "NOM_STRUCTURE": "A.S.CORDEMAIS TIR ARC",
+      "NOM_ABREGE": "CORDEMAIS",
+      "CODE_STRUCTURE": "1244017",
       "DEPARTEMENT": "44",
       "SCORE1": "391",
       "SCORE2": "0",
@@ -44174,22 +44174,22 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3419",
+      "RANG_NAT": "3420",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
       "Rang_ligue": 253,
       "RANG": 253,
-      "NO_LICENCE": "0039425D",
-      "NOM_PERSONNE": "MOREAU",
-      "PRENOM_PERSONNE": "Tasha",
+      "NO_LICENCE": "0440511S",
+      "NOM_PERSONNE": "FORTIN",
+      "PRENOM_PERSONNE": "Magali",
       "SEXE": "F",
       "ARME": "C",
       "CAT": "S2",
       "CATEGORIE": "S2",
-      "NOM_STRUCTURE": "A.S.CORDEMAIS TIR ARC",
-      "NOM_ABREGE": "CORDEMAIS",
-      "CODE_STRUCTURE": "1244017",
+      "NOM_STRUCTURE": "CIE ARCHERS DE VERTOU",
+      "NOM_ABREGE": "VERTOU",
+      "CODE_STRUCTURE": "1244041",
       "DEPARTEMENT": "44",
       "SCORE1": "391",
       "SCORE2": "0",
@@ -44228,7 +44228,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3423",
+      "RANG_NAT": "3426",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -44444,7 +44444,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3515",
+      "RANG_NAT": "3517",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -44525,7 +44525,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3552",
+      "RANG_NAT": "3551",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -44579,7 +44579,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3578",
+      "RANG_NAT": "3582",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -44741,7 +44741,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3695",
+      "RANG_NAT": "3699",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -45335,39 +45335,12 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "3994",
+      "RANG_NAT": "3992",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
       "Rang_ligue": 296,
       "RANG": 296,
-      "NO_LICENCE": "1018176I",
-      "NOM_PERSONNE": "GIRARD",
-      "PRENOM_PERSONNE": "Andréa",
-      "SEXE": "F",
-      "ARME": "C",
-      "CAT": "U18",
-      "CATEGORIE": "U18",
-      "NOM_STRUCTURE": "LES ARCHERS DE SABLE",
-      "NOM_ABREGE": "SABLE SUR SARTHE",
-      "CODE_STRUCTURE": "1272090",
-      "DEPARTEMENT": "72",
-      "SCORE1": "341",
-      "SCORE2": "0",
-      "SCORE3": "0",
-      "MOY_SCORE": "341",
-      "DISCIPLINE": "S",
-      "DISTANCE": "",
-      "BLASON": "",
-      "TAE_TYPE": "",
-      "CAT_TIR": "",
-      "CAT_CLASS": "",
-      "RANG_NAT": "4032",
-      "_classement_nom": "Scratch Femme Arc Classique 2027"
-    },
-    {
-      "Rang_ligue": 297,
-      "RANG": 297,
       "NO_LICENCE": "1030570A",
       "NOM_PERSONNE": "CHARRIER",
       "PRENOM_PERSONNE": "Sophie",
@@ -45389,7 +45362,34 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4036",
+      "RANG_NAT": "4032",
+      "_classement_nom": "Scratch Femme Arc Classique 2027"
+    },
+    {
+      "Rang_ligue": 297,
+      "RANG": 297,
+      "NO_LICENCE": "1018176I",
+      "NOM_PERSONNE": "GIRARD",
+      "PRENOM_PERSONNE": "Andréa",
+      "SEXE": "F",
+      "ARME": "C",
+      "CAT": "U18",
+      "CATEGORIE": "U18",
+      "NOM_STRUCTURE": "LES ARCHERS DE SABLE",
+      "NOM_ABREGE": "SABLE SUR SARTHE",
+      "CODE_STRUCTURE": "1272090",
+      "DEPARTEMENT": "72",
+      "SCORE1": "341",
+      "SCORE2": "0",
+      "SCORE3": "0",
+      "MOY_SCORE": "341",
+      "DISCIPLINE": "S",
+      "DISTANCE": "",
+      "BLASON": "",
+      "TAE_TYPE": "",
+      "CAT_TIR": "",
+      "CAT_CLASS": "",
+      "RANG_NAT": "4034",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -45551,7 +45551,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4126",
+      "RANG_NAT": "4127",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -45605,7 +45605,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4133",
+      "RANG_NAT": "4131",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -45632,7 +45632,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4146",
+      "RANG_NAT": "4147",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -45794,7 +45794,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4219",
+      "RANG_NAT": "4222",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -45848,7 +45848,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4241",
+      "RANG_NAT": "4240",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -45881,33 +45881,6 @@
     {
       "Rang_ligue": 316,
       "RANG": 316,
-      "NO_LICENCE": "0444360A",
-      "NOM_PERSONNE": "VADE",
-      "PRENOM_PERSONNE": "Sylvie",
-      "SEXE": "F",
-      "ARME": "C",
-      "CAT": "S3",
-      "CATEGORIE": "S3",
-      "NOM_STRUCTURE": "VSF TIR A L'ARC",
-      "NOM_ABREGE": "LA FERTE BERNARD",
-      "CODE_STRUCTURE": "1272112",
-      "DEPARTEMENT": "72",
-      "SCORE1": "309",
-      "SCORE2": "0",
-      "SCORE3": "0",
-      "MOY_SCORE": "309",
-      "DISCIPLINE": "S",
-      "DISTANCE": "",
-      "BLASON": "",
-      "TAE_TYPE": "",
-      "CAT_TIR": "",
-      "CAT_CLASS": "",
-      "RANG_NAT": "4267",
-      "_classement_nom": "Scratch Femme Arc Classique 2027"
-    },
-    {
-      "Rang_ligue": 317,
-      "RANG": 317,
       "NO_LICENCE": "1061689X",
       "NOM_PERSONNE": "RANCUREL",
       "PRENOM_PERSONNE": "Tiffany",
@@ -45919,6 +45892,33 @@
       "NOM_ABREGE": "MONTAIGU",
       "CODE_STRUCTURE": "1285121",
       "DEPARTEMENT": "85",
+      "SCORE1": "309",
+      "SCORE2": "0",
+      "SCORE3": "0",
+      "MOY_SCORE": "309",
+      "DISCIPLINE": "S",
+      "DISTANCE": "",
+      "BLASON": "",
+      "TAE_TYPE": "",
+      "CAT_TIR": "",
+      "CAT_CLASS": "",
+      "RANG_NAT": "4266",
+      "_classement_nom": "Scratch Femme Arc Classique 2027"
+    },
+    {
+      "Rang_ligue": 317,
+      "RANG": 317,
+      "NO_LICENCE": "0444360A",
+      "NOM_PERSONNE": "VADE",
+      "PRENOM_PERSONNE": "Sylvie",
+      "SEXE": "F",
+      "ARME": "C",
+      "CAT": "S3",
+      "CATEGORIE": "S3",
+      "NOM_STRUCTURE": "VSF TIR A L'ARC",
+      "NOM_ABREGE": "LA FERTE BERNARD",
+      "CODE_STRUCTURE": "1272112",
+      "DEPARTEMENT": "72",
       "SCORE1": "309",
       "SCORE2": "0",
       "SCORE3": "0",
@@ -46010,7 +46010,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4295",
+      "RANG_NAT": "4294",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -46253,7 +46253,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4427",
+      "RANG_NAT": "4428",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -46415,7 +46415,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4556",
+      "RANG_NAT": "4555",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -46496,7 +46496,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4597",
+      "RANG_NAT": "4596",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -46631,7 +46631,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "4644",
+      "RANG_NAT": "4645",
       "_classement_nom": "Scratch Femme Arc Classique 2027"
     },
     {
@@ -47360,7 +47360,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "375",
+      "RANG_NAT": "374",
       "_classement_nom": "U18 Femme Arc Classique 2027"
     },
     {
@@ -49115,7 +49115,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "157",
+      "RANG_NAT": "156",
       "_classement_nom": "U21 Femme Arc Classique 2027"
     },
     {
@@ -49493,7 +49493,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "280",
+      "RANG_NAT": "281",
       "_classement_nom": "U21 Femme Arc Classique 2027"
     },
     {
@@ -53651,7 +53651,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "277",
+      "RANG_NAT": "276",
       "_classement_nom": "Senior 1 Femme Arc Classique 2027"
     },
     {
@@ -54677,7 +54677,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "756",
+      "RANG_NAT": "758",
       "_classement_nom": "Senior 1 Femme Arc Classique 2027"
     },
     {
@@ -54704,7 +54704,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "767",
+      "RANG_NAT": "769",
       "_classement_nom": "Senior 1 Femme Arc Classique 2027"
     },
     {
@@ -55028,7 +55028,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "955",
+      "RANG_NAT": "954",
       "_classement_nom": "Senior 1 Femme Arc Classique 2027"
     },
     {
@@ -55109,7 +55109,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "996",
+      "RANG_NAT": "997",
       "_classement_nom": "Senior 1 Femme Arc Classique 2027"
     },
     {
@@ -55217,7 +55217,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1092",
+      "RANG_NAT": "1091",
       "_classement_nom": "Senior 1 Femme Arc Classique 2027"
     },
     {
@@ -55352,7 +55352,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1188",
+      "RANG_NAT": "1189",
       "_classement_nom": "Senior 1 Femme Arc Classique 2027"
     },
     {
@@ -55433,7 +55433,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1200",
+      "RANG_NAT": "1201",
       "_classement_nom": "Senior 1 Femme Arc Classique 2027"
     },
     {
@@ -55865,7 +55865,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "70",
+      "RANG_NAT": "71",
       "_classement_nom": "Senior 2 Homme Arc Classique 2027"
     },
     {
@@ -57647,7 +57647,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "723",
+      "RANG_NAT": "722",
       "_classement_nom": "Senior 2 Homme Arc Classique 2027"
     },
     {
@@ -58436,16 +58436,16 @@
     {
       "Rang_ligue": 106,
       "RANG": 106,
-      "NO_LICENCE": "0068469Y",
-      "NOM_PERSONNE": "RELANDEAU",
-      "PRENOM_PERSONNE": "Xavier",
+      "NO_LICENCE": "0954571C",
+      "NOM_PERSONNE": "GELABALE",
+      "PRENOM_PERSONNE": "Laurent",
       "SEXE": "H",
       "ARME": "C",
       "CAT": "S2",
       "CATEGORIE": "S2",
-      "NOM_STRUCTURE": "ARCHERS D'ORVAULT",
-      "NOM_ABREGE": "ORVAULT",
-      "CODE_STRUCTURE": "1244042",
+      "NOM_STRUCTURE": "LES ARCHERS DU BIGNON",
+      "NOM_ABREGE": "LE BIGNON",
+      "CODE_STRUCTURE": "1244008",
       "DEPARTEMENT": "44",
       "SCORE1": "500",
       "SCORE2": "0",
@@ -58457,22 +58457,22 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1033",
+      "RANG_NAT": "1032",
       "_classement_nom": "Senior 2 Homme Arc Classique 2027"
     },
     {
       "Rang_ligue": 107,
       "RANG": 107,
-      "NO_LICENCE": "0954571C",
-      "NOM_PERSONNE": "GELABALE",
-      "PRENOM_PERSONNE": "Laurent",
+      "NO_LICENCE": "0068469Y",
+      "NOM_PERSONNE": "RELANDEAU",
+      "PRENOM_PERSONNE": "Xavier",
       "SEXE": "H",
       "ARME": "C",
       "CAT": "S2",
       "CATEGORIE": "S2",
-      "NOM_STRUCTURE": "LES ARCHERS DU BIGNON",
-      "NOM_ABREGE": "LE BIGNON",
-      "CODE_STRUCTURE": "1244008",
+      "NOM_STRUCTURE": "ARCHERS D'ORVAULT",
+      "NOM_ABREGE": "ORVAULT",
+      "CODE_STRUCTURE": "1244042",
       "DEPARTEMENT": "44",
       "SCORE1": "500",
       "SCORE2": "0",
@@ -58673,7 +58673,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1085",
+      "RANG_NAT": "1084",
       "_classement_nom": "Senior 2 Homme Arc Classique 2027"
     },
     {
@@ -58970,7 +58970,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1246",
+      "RANG_NAT": "1249",
       "_classement_nom": "Senior 2 Homme Arc Classique 2027"
     },
     {
@@ -59078,7 +59078,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1277",
+      "RANG_NAT": "1276",
       "_classement_nom": "Senior 2 Homme Arc Classique 2027"
     },
     {
@@ -59219,33 +59219,6 @@
     {
       "Rang_ligue": 135,
       "RANG": 135,
-      "NO_LICENCE": "0998018C",
-      "NOM_PERSONNE": "GRASLAN",
-      "PRENOM_PERSONNE": "Vincent",
-      "SEXE": "H",
-      "ARME": "C",
-      "CAT": "S2",
-      "CATEGORIE": "S2",
-      "NOM_STRUCTURE": "ARCHERS DE ST GILLES CROIX VIE",
-      "NOM_ABREGE": "ST GILLES CROIX DE VIE",
-      "CODE_STRUCTURE": "1285117",
-      "DEPARTEMENT": "85",
-      "SCORE1": "487",
-      "SCORE2": "0",
-      "SCORE3": "0",
-      "MOY_SCORE": "487",
-      "DISCIPLINE": "S",
-      "DISTANCE": "",
-      "BLASON": "",
-      "TAE_TYPE": "",
-      "CAT_TIR": "",
-      "CAT_CLASS": "",
-      "RANG_NAT": "1362",
-      "_classement_nom": "Senior 2 Homme Arc Classique 2027"
-    },
-    {
-      "Rang_ligue": 136,
-      "RANG": 136,
       "NO_LICENCE": "0062123A",
       "NOM_PERSONNE": "HERBRETEAU",
       "PRENOM_PERSONNE": "Jérôme",
@@ -59267,7 +59240,34 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1363",
+      "RANG_NAT": "1360",
+      "_classement_nom": "Senior 2 Homme Arc Classique 2027"
+    },
+    {
+      "Rang_ligue": 136,
+      "RANG": 136,
+      "NO_LICENCE": "0998018C",
+      "NOM_PERSONNE": "GRASLAN",
+      "PRENOM_PERSONNE": "Vincent",
+      "SEXE": "H",
+      "ARME": "C",
+      "CAT": "S2",
+      "CATEGORIE": "S2",
+      "NOM_STRUCTURE": "ARCHERS DE ST GILLES CROIX VIE",
+      "NOM_ABREGE": "ST GILLES CROIX DE VIE",
+      "CODE_STRUCTURE": "1285117",
+      "DEPARTEMENT": "85",
+      "SCORE1": "487",
+      "SCORE2": "0",
+      "SCORE3": "0",
+      "MOY_SCORE": "487",
+      "DISCIPLINE": "S",
+      "DISTANCE": "",
+      "BLASON": "",
+      "TAE_TYPE": "",
+      "CAT_TIR": "",
+      "CAT_CLASS": "",
+      "RANG_NAT": "1368",
       "_classement_nom": "Senior 2 Homme Arc Classique 2027"
     },
     {
@@ -59429,7 +59429,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1434",
+      "RANG_NAT": "1433",
       "_classement_nom": "Senior 2 Homme Arc Classique 2027"
     },
     {
@@ -59462,17 +59462,17 @@
     {
       "Rang_ligue": 144,
       "RANG": 144,
-      "NO_LICENCE": "0403205S",
-      "NOM_PERSONNE": "CAMBOT",
-      "PRENOM_PERSONNE": "Florian",
+      "NO_LICENCE": "1030425L",
+      "NOM_PERSONNE": "AIRAULT",
+      "PRENOM_PERSONNE": "Gabriel",
       "SEXE": "H",
       "ARME": "C",
       "CAT": "S2",
       "CATEGORIE": "S2",
-      "NOM_STRUCTURE": "LA FLECHE MACAIROISE",
-      "NOM_ABREGE": "ST MACAIRE EN MAUGES",
-      "CODE_STRUCTURE": "1249059",
-      "DEPARTEMENT": "49",
+      "NOM_STRUCTURE": "LES ARCHERS DE LA DIGUE",
+      "NOM_ABREGE": "MONTAIGU",
+      "CODE_STRUCTURE": "1285121",
+      "DEPARTEMENT": "85",
       "SCORE1": "485",
       "SCORE2": "481",
       "SCORE3": "0",
@@ -59489,17 +59489,17 @@
     {
       "Rang_ligue": 145,
       "RANG": 145,
-      "NO_LICENCE": "1030425L",
-      "NOM_PERSONNE": "AIRAULT",
-      "PRENOM_PERSONNE": "Gabriel",
+      "NO_LICENCE": "0403205S",
+      "NOM_PERSONNE": "CAMBOT",
+      "PRENOM_PERSONNE": "Florian",
       "SEXE": "H",
       "ARME": "C",
       "CAT": "S2",
       "CATEGORIE": "S2",
-      "NOM_STRUCTURE": "LES ARCHERS DE LA DIGUE",
-      "NOM_ABREGE": "MONTAIGU",
-      "CODE_STRUCTURE": "1285121",
-      "DEPARTEMENT": "85",
+      "NOM_STRUCTURE": "LA FLECHE MACAIROISE",
+      "NOM_ABREGE": "ST MACAIRE EN MAUGES",
+      "CODE_STRUCTURE": "1249059",
+      "DEPARTEMENT": "49",
       "SCORE1": "485",
       "SCORE2": "481",
       "SCORE3": "0",
@@ -59726,7 +59726,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1519",
+      "RANG_NAT": "1522",
       "_classement_nom": "Senior 2 Homme Arc Classique 2027"
     },
     {
@@ -59888,7 +59888,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1637",
+      "RANG_NAT": "1639",
       "_classement_nom": "Senior 2 Homme Arc Classique 2027"
     },
     {
@@ -59915,7 +59915,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1649",
+      "RANG_NAT": "1651",
       "_classement_nom": "Senior 2 Homme Arc Classique 2027"
     },
     {
@@ -59942,7 +59942,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1651",
+      "RANG_NAT": "1652",
       "_classement_nom": "Senior 2 Homme Arc Classique 2027"
     },
     {
@@ -59996,7 +59996,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1671",
+      "RANG_NAT": "1670",
       "_classement_nom": "Senior 2 Homme Arc Classique 2027"
     },
     {
@@ -60239,7 +60239,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1800",
+      "RANG_NAT": "1802",
       "_classement_nom": "Senior 2 Homme Arc Classique 2027"
     },
     {
@@ -60266,7 +60266,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1802",
+      "RANG_NAT": "1803",
       "_classement_nom": "Senior 2 Homme Arc Classique 2027"
     },
     {
@@ -60536,7 +60536,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1952",
+      "RANG_NAT": "1954",
       "_classement_nom": "Senior 2 Homme Arc Classique 2027"
     },
     {
@@ -60644,7 +60644,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2027",
+      "RANG_NAT": "2029",
       "_classement_nom": "Senior 2 Homme Arc Classique 2027"
     },
     {
@@ -60860,7 +60860,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2157",
+      "RANG_NAT": "2159",
       "_classement_nom": "Senior 2 Homme Arc Classique 2027"
     },
     {
@@ -61022,7 +61022,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2284",
+      "RANG_NAT": "2290",
       "_classement_nom": "Senior 2 Homme Arc Classique 2027"
     },
     {
@@ -61076,7 +61076,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2361",
+      "RANG_NAT": "2362",
       "_classement_nom": "Senior 2 Homme Arc Classique 2027"
     },
     {
@@ -61184,7 +61184,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2404",
+      "RANG_NAT": "2403",
       "_classement_nom": "Senior 2 Homme Arc Classique 2027"
     },
     {
@@ -61292,7 +61292,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2444",
+      "RANG_NAT": "2443",
       "_classement_nom": "Senior 2 Homme Arc Classique 2027"
     },
     {
@@ -61481,7 +61481,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2588",
+      "RANG_NAT": "2585",
       "_classement_nom": "Senior 2 Homme Arc Classique 2027"
     },
     {
@@ -61643,7 +61643,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2680",
+      "RANG_NAT": "2681",
       "_classement_nom": "Senior 2 Homme Arc Classique 2027"
     },
     {
@@ -61778,7 +61778,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2775",
+      "RANG_NAT": "2776",
       "_classement_nom": "Senior 2 Homme Arc Classique 2027"
     },
     {
@@ -61859,7 +61859,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2830",
+      "RANG_NAT": "2829",
       "_classement_nom": "Senior 2 Homme Arc Classique 2027"
     },
     {
@@ -61967,7 +61967,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2873",
+      "RANG_NAT": "2869",
       "_classement_nom": "Senior 2 Homme Arc Classique 2027"
     },
     {
@@ -61994,7 +61994,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2887",
+      "RANG_NAT": "2886",
       "_classement_nom": "Senior 2 Homme Arc Classique 2027"
     },
     {
@@ -63911,7 +63911,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1046",
+      "RANG_NAT": "1044",
       "_classement_nom": "Senior 2 Femme Arc Classique 2027"
     },
     {
@@ -64106,6 +64106,33 @@
     {
       "Rang_ligue": 76,
       "RANG": 76,
+      "NO_LICENCE": "1063725F",
+      "NOM_PERSONNE": "LAPORTE",
+      "PRENOM_PERSONNE": "Sandra",
+      "SEXE": "F",
+      "ARME": "C",
+      "CAT": "S2",
+      "CATEGORIE": "S2",
+      "NOM_STRUCTURE": "ARCHERS DE ST HERBLAIN",
+      "NOM_ABREGE": "ST HERBLAIN",
+      "CODE_STRUCTURE": "1244002",
+      "DEPARTEMENT": "44",
+      "SCORE1": "391",
+      "SCORE2": "0",
+      "SCORE3": "0",
+      "MOY_SCORE": "391",
+      "DISCIPLINE": "S",
+      "DISTANCE": "",
+      "BLASON": "",
+      "TAE_TYPE": "",
+      "CAT_TIR": "",
+      "CAT_CLASS": "",
+      "RANG_NAT": "1151",
+      "_classement_nom": "Senior 2 Femme Arc Classique 2027"
+    },
+    {
+      "Rang_ligue": 77,
+      "RANG": 77,
       "NO_LICENCE": "0039425D",
       "NOM_PERSONNE": "MOREAU",
       "PRENOM_PERSONNE": "Tasha",
@@ -64127,12 +64154,12 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1151",
+      "RANG_NAT": "1152",
       "_classement_nom": "Senior 2 Femme Arc Classique 2027"
     },
     {
-      "Rang_ligue": 77,
-      "RANG": 77,
+      "Rang_ligue": 78,
+      "RANG": 78,
       "NO_LICENCE": "0440511S",
       "NOM_PERSONNE": "FORTIN",
       "PRENOM_PERSONNE": "Magali",
@@ -64143,33 +64170,6 @@
       "NOM_STRUCTURE": "CIE ARCHERS DE VERTOU",
       "NOM_ABREGE": "VERTOU",
       "CODE_STRUCTURE": "1244041",
-      "DEPARTEMENT": "44",
-      "SCORE1": "391",
-      "SCORE2": "0",
-      "SCORE3": "0",
-      "MOY_SCORE": "391",
-      "DISCIPLINE": "S",
-      "DISTANCE": "",
-      "BLASON": "",
-      "TAE_TYPE": "",
-      "CAT_TIR": "",
-      "CAT_CLASS": "",
-      "RANG_NAT": "1153",
-      "_classement_nom": "Senior 2 Femme Arc Classique 2027"
-    },
-    {
-      "Rang_ligue": 78,
-      "RANG": 78,
-      "NO_LICENCE": "1063725F",
-      "NOM_PERSONNE": "LAPORTE",
-      "PRENOM_PERSONNE": "Sandra",
-      "SEXE": "F",
-      "ARME": "C",
-      "CAT": "S2",
-      "CATEGORIE": "S2",
-      "NOM_STRUCTURE": "ARCHERS DE ST HERBLAIN",
-      "NOM_ABREGE": "ST HERBLAIN",
-      "CODE_STRUCTURE": "1244002",
       "DEPARTEMENT": "44",
       "SCORE1": "391",
       "SCORE2": "0",
@@ -64370,7 +64370,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1236",
+      "RANG_NAT": "1234",
       "_classement_nom": "Senior 2 Femme Arc Classique 2027"
     },
     {
@@ -64424,7 +64424,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1261",
+      "RANG_NAT": "1260",
       "_classement_nom": "Senior 2 Femme Arc Classique 2027"
     },
     {
@@ -64640,7 +64640,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1341",
+      "RANG_NAT": "1340",
       "_classement_nom": "Senior 2 Femme Arc Classique 2027"
     },
     {
@@ -65774,7 +65774,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "413",
+      "RANG_NAT": "414",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -66503,7 +66503,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "733",
+      "RANG_NAT": "732",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -66530,7 +66530,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "736",
+      "RANG_NAT": "735",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -66557,7 +66557,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "769",
+      "RANG_NAT": "768",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -66584,7 +66584,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "825",
+      "RANG_NAT": "824",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -66611,7 +66611,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "827",
+      "RANG_NAT": "826",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -66638,7 +66638,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "838",
+      "RANG_NAT": "837",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -66665,7 +66665,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "839",
+      "RANG_NAT": "838",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -66692,7 +66692,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "851",
+      "RANG_NAT": "850",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -66719,7 +66719,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "866",
+      "RANG_NAT": "865",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -66746,7 +66746,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "872",
+      "RANG_NAT": "871",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -66773,7 +66773,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "905",
+      "RANG_NAT": "904",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -66800,7 +66800,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "920",
+      "RANG_NAT": "919",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -66827,7 +66827,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "924",
+      "RANG_NAT": "923",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -66854,7 +66854,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "928",
+      "RANG_NAT": "927",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -66881,7 +66881,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "930",
+      "RANG_NAT": "929",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -66908,7 +66908,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "942",
+      "RANG_NAT": "941",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -66935,7 +66935,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "969",
+      "RANG_NAT": "968",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -66962,7 +66962,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "980",
+      "RANG_NAT": "979",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -66989,7 +66989,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "995",
+      "RANG_NAT": "993",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67016,7 +67016,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1006",
+      "RANG_NAT": "1005",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67043,7 +67043,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1053",
+      "RANG_NAT": "1052",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67070,7 +67070,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1059",
+      "RANG_NAT": "1058",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67097,7 +67097,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1067",
+      "RANG_NAT": "1066",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67124,7 +67124,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1077",
+      "RANG_NAT": "1076",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67151,7 +67151,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1079",
+      "RANG_NAT": "1078",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67178,7 +67178,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1096",
+      "RANG_NAT": "1095",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67205,7 +67205,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1097",
+      "RANG_NAT": "1096",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67232,7 +67232,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1136",
+      "RANG_NAT": "1135",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67259,7 +67259,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1148",
+      "RANG_NAT": "1147",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67286,7 +67286,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1151",
+      "RANG_NAT": "1150",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67313,7 +67313,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1158",
+      "RANG_NAT": "1157",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67340,7 +67340,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1179",
+      "RANG_NAT": "1178",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67367,7 +67367,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1189",
+      "RANG_NAT": "1188",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67394,7 +67394,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1235",
+      "RANG_NAT": "1234",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67421,7 +67421,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1249",
+      "RANG_NAT": "1248",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67448,7 +67448,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1251",
+      "RANG_NAT": "1250",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67475,7 +67475,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1268",
+      "RANG_NAT": "1267",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67529,7 +67529,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1283",
+      "RANG_NAT": "1282",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67556,7 +67556,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1352",
+      "RANG_NAT": "1351",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67583,7 +67583,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1361",
+      "RANG_NAT": "1360",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67610,7 +67610,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1399",
+      "RANG_NAT": "1398",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67637,7 +67637,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1403",
+      "RANG_NAT": "1402",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67664,7 +67664,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1407",
+      "RANG_NAT": "1406",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67691,7 +67691,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1410",
+      "RANG_NAT": "1409",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67718,7 +67718,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1413",
+      "RANG_NAT": "1412",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67745,7 +67745,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1451",
+      "RANG_NAT": "1450",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67772,7 +67772,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1461",
+      "RANG_NAT": "1460",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67799,7 +67799,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1465",
+      "RANG_NAT": "1464",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67826,7 +67826,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1472",
+      "RANG_NAT": "1471",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67853,7 +67853,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1476",
+      "RANG_NAT": "1474",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67880,7 +67880,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1483",
+      "RANG_NAT": "1482",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67907,7 +67907,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1486",
+      "RANG_NAT": "1485",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67934,7 +67934,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1488",
+      "RANG_NAT": "1486",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67961,7 +67961,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1499",
+      "RANG_NAT": "1498",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -67988,7 +67988,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1540",
+      "RANG_NAT": "1539",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68015,7 +68015,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1552",
+      "RANG_NAT": "1551",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68042,7 +68042,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1553",
+      "RANG_NAT": "1552",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68069,7 +68069,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1558",
+      "RANG_NAT": "1557",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68096,7 +68096,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1571",
+      "RANG_NAT": "1570",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68123,7 +68123,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1575",
+      "RANG_NAT": "1574",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68150,7 +68150,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1580",
+      "RANG_NAT": "1579",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68204,7 +68204,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1609",
+      "RANG_NAT": "1608",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68231,7 +68231,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1631",
+      "RANG_NAT": "1630",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68258,7 +68258,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1640",
+      "RANG_NAT": "1639",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68285,7 +68285,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1648",
+      "RANG_NAT": "1650",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68312,7 +68312,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1663",
+      "RANG_NAT": "1662",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68339,7 +68339,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1676",
+      "RANG_NAT": "1675",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68366,7 +68366,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1677",
+      "RANG_NAT": "1676",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68393,7 +68393,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1683",
+      "RANG_NAT": "1682",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68420,7 +68420,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1707",
+      "RANG_NAT": "1706",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68447,7 +68447,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1712",
+      "RANG_NAT": "1708",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68474,7 +68474,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1727",
+      "RANG_NAT": "1726",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68501,7 +68501,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1738",
+      "RANG_NAT": "1737",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68528,7 +68528,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1743",
+      "RANG_NAT": "1742",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68555,7 +68555,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1766",
+      "RANG_NAT": "1765",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68582,7 +68582,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1773",
+      "RANG_NAT": "1772",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68609,7 +68609,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1780",
+      "RANG_NAT": "1779",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68663,7 +68663,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1790",
+      "RANG_NAT": "1791",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68690,7 +68690,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1814",
+      "RANG_NAT": "1813",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68717,7 +68717,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1843",
+      "RANG_NAT": "1842",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68744,7 +68744,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1864",
+      "RANG_NAT": "1863",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68771,7 +68771,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1884",
+      "RANG_NAT": "1883",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68798,7 +68798,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1887",
+      "RANG_NAT": "1886",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68825,7 +68825,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1888",
+      "RANG_NAT": "1887",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68852,7 +68852,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1903",
+      "RANG_NAT": "1902",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68906,7 +68906,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1929",
+      "RANG_NAT": "1928",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68933,7 +68933,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1931",
+      "RANG_NAT": "1930",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68960,7 +68960,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1934",
+      "RANG_NAT": "1933",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -68987,7 +68987,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1947",
+      "RANG_NAT": "1946",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -69014,7 +69014,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1955",
+      "RANG_NAT": "1954",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -69041,7 +69041,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1958",
+      "RANG_NAT": "1957",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -69068,7 +69068,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1968",
+      "RANG_NAT": "1967",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -69095,7 +69095,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1969",
+      "RANG_NAT": "1968",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -69122,7 +69122,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1972",
+      "RANG_NAT": "1971",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -69176,7 +69176,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1982",
+      "RANG_NAT": "1981",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -69203,7 +69203,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1995",
+      "RANG_NAT": "1996",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -69230,7 +69230,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1998",
+      "RANG_NAT": "1997",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -69257,7 +69257,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2034",
+      "RANG_NAT": "2033",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -69284,7 +69284,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2037",
+      "RANG_NAT": "2036",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -69311,7 +69311,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2065",
+      "RANG_NAT": "2064",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -69338,7 +69338,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2091",
+      "RANG_NAT": "2090",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -69365,7 +69365,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2105",
+      "RANG_NAT": "2104",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -69392,7 +69392,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2132",
+      "RANG_NAT": "2131",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -69419,7 +69419,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2134",
+      "RANG_NAT": "2133",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -69446,7 +69446,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2145",
+      "RANG_NAT": "2144",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -69473,7 +69473,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2149",
+      "RANG_NAT": "2148",
       "_classement_nom": "Senior 3 Homme Arc Classique 2027"
     },
     {
@@ -72092,7 +72092,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "778",
+      "RANG_NAT": "783",
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
@@ -72308,7 +72308,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "873",
+      "RANG_NAT": "876",
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
@@ -72362,7 +72362,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "916",
+      "RANG_NAT": "917",
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
@@ -72551,7 +72551,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1037",
+      "RANG_NAT": "1036",
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
@@ -73259,33 +73259,6 @@
     {
       "Rang_ligue": 98,
       "RANG": 98,
-      "NO_LICENCE": "0416640V",
-      "NOM_PERSONNE": "HUMEAU",
-      "PRENOM_PERSONNE": "Olivier",
-      "SEXE": "H",
-      "ARME": "P",
-      "CAT": "S3",
-      "CATEGORIE": "S3",
-      "NOM_STRUCTURE": "CLUB DES ARCHERS DE CHANTONNAY",
-      "NOM_ABREGE": "CHANTONNAY",
-      "CODE_STRUCTURE": "1285116",
-      "DEPARTEMENT": "85",
-      "SCORE1": "541",
-      "SCORE2": "0",
-      "SCORE3": "0",
-      "MOY_SCORE": "541",
-      "DISCIPLINE": "S",
-      "DISTANCE": "",
-      "BLASON": "",
-      "TAE_TYPE": "",
-      "CAT_TIR": "",
-      "CAT_CLASS": "",
-      "RANG_NAT": "1498",
-      "_classement_nom": "Scratch Homme Arc à Poulies 2027"
-    },
-    {
-      "Rang_ligue": 99,
-      "RANG": 99,
       "NO_LICENCE": "0212974U",
       "NOM_PERSONNE": "GUERRIER",
       "PRENOM_PERSONNE": "Norbert",
@@ -73307,7 +73280,34 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1501",
+      "RANG_NAT": "1500",
+      "_classement_nom": "Scratch Homme Arc à Poulies 2027"
+    },
+    {
+      "Rang_ligue": 99,
+      "RANG": 99,
+      "NO_LICENCE": "0416640V",
+      "NOM_PERSONNE": "HUMEAU",
+      "PRENOM_PERSONNE": "Olivier",
+      "SEXE": "H",
+      "ARME": "P",
+      "CAT": "S3",
+      "CATEGORIE": "S3",
+      "NOM_STRUCTURE": "CLUB DES ARCHERS DE CHANTONNAY",
+      "NOM_ABREGE": "CHANTONNAY",
+      "CODE_STRUCTURE": "1285116",
+      "DEPARTEMENT": "85",
+      "SCORE1": "541",
+      "SCORE2": "0",
+      "SCORE3": "0",
+      "MOY_SCORE": "541",
+      "DISCIPLINE": "S",
+      "DISTANCE": "",
+      "BLASON": "",
+      "TAE_TYPE": "",
+      "CAT_TIR": "",
+      "CAT_CLASS": "",
+      "RANG_NAT": "1502",
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
@@ -73583,6 +73583,33 @@
     {
       "Rang_ligue": 110,
       "RANG": 110,
+      "NO_LICENCE": "0768348L",
+      "NOM_PERSONNE": "GUERIN",
+      "PRENOM_PERSONNE": "Jerome",
+      "SEXE": "H",
+      "ARME": "P",
+      "CAT": "S2",
+      "CATEGORIE": "S2",
+      "NOM_STRUCTURE": "UNION SPORTIVE DU LUART",
+      "NOM_ABREGE": "LE LUART",
+      "CODE_STRUCTURE": "1272095",
+      "DEPARTEMENT": "72",
+      "SCORE1": "532",
+      "SCORE2": "0",
+      "SCORE3": "0",
+      "MOY_SCORE": "532",
+      "DISCIPLINE": "S",
+      "DISTANCE": "",
+      "BLASON": "",
+      "TAE_TYPE": "",
+      "CAT_TIR": "",
+      "CAT_CLASS": "",
+      "RANG_NAT": "1753",
+      "_classement_nom": "Scratch Homme Arc à Poulies 2027"
+    },
+    {
+      "Rang_ligue": 111,
+      "RANG": 111,
       "NO_LICENCE": "0331275G",
       "NOM_PERSONNE": "MISRAKI",
       "PRENOM_PERSONNE": "Pierre-alexandre",
@@ -73605,33 +73632,6 @@
       "CAT_TIR": "",
       "CAT_CLASS": "",
       "RANG_NAT": "1754",
-      "_classement_nom": "Scratch Homme Arc à Poulies 2027"
-    },
-    {
-      "Rang_ligue": 111,
-      "RANG": 111,
-      "NO_LICENCE": "0768348L",
-      "NOM_PERSONNE": "GUERIN",
-      "PRENOM_PERSONNE": "Jerome",
-      "SEXE": "H",
-      "ARME": "P",
-      "CAT": "S2",
-      "CATEGORIE": "S2",
-      "NOM_STRUCTURE": "UNION SPORTIVE DU LUART",
-      "NOM_ABREGE": "LE LUART",
-      "CODE_STRUCTURE": "1272095",
-      "DEPARTEMENT": "72",
-      "SCORE1": "532",
-      "SCORE2": "0",
-      "SCORE3": "0",
-      "MOY_SCORE": "532",
-      "DISCIPLINE": "S",
-      "DISTANCE": "",
-      "BLASON": "",
-      "TAE_TYPE": "",
-      "CAT_TIR": "",
-      "CAT_CLASS": "",
-      "RANG_NAT": "1755",
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
@@ -73685,7 +73685,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1769",
+      "RANG_NAT": "1768",
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
@@ -73793,7 +73793,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1821",
+      "RANG_NAT": "1818",
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
@@ -73820,7 +73820,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1823",
+      "RANG_NAT": "1820",
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
@@ -73955,7 +73955,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1888",
+      "RANG_NAT": "1890",
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
@@ -74063,7 +74063,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1981",
+      "RANG_NAT": "1982",
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
@@ -74144,7 +74144,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "1995",
+      "RANG_NAT": "1997",
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
@@ -74198,7 +74198,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2013",
+      "RANG_NAT": "2014",
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
@@ -74306,7 +74306,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2080",
+      "RANG_NAT": "2079",
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
@@ -74387,7 +74387,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2125",
+      "RANG_NAT": "2123",
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
@@ -74414,7 +74414,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2134",
+      "RANG_NAT": "2131",
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
@@ -74495,7 +74495,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2168",
+      "RANG_NAT": "2171",
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
@@ -74630,7 +74630,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2247",
+      "RANG_NAT": "2248",
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
@@ -74684,7 +74684,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2266",
+      "RANG_NAT": "2267",
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
@@ -74765,7 +74765,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2312",
+      "RANG_NAT": "2311",
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
@@ -74981,7 +74981,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "2420",
+      "RANG_NAT": "2421",
       "_classement_nom": "Scratch Homme Arc à Poulies 2027"
     },
     {
@@ -76358,7 +76358,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "302",
+      "RANG_NAT": "303",
       "_classement_nom": "Scratch Femme Arc à Poulies 2027"
     },
     {
@@ -76466,7 +76466,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "368",
+      "RANG_NAT": "367",
       "_classement_nom": "Scratch Femme Arc à Poulies 2027"
     },
     {
@@ -76979,7 +76979,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "665",
+      "RANG_NAT": "664",
       "_classement_nom": "Scratch Femme Arc à Poulies 2027"
     },
     {
@@ -81110,7 +81110,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "163",
+      "RANG_NAT": "164",
       "_classement_nom": "Senior 2 Femme Arc à Poulies 2027"
     },
     {
@@ -81218,7 +81218,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "197",
+      "RANG_NAT": "198",
       "_classement_nom": "Senior 2 Femme Arc à Poulies 2027"
     },
     {
@@ -82514,7 +82514,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "560",
+      "RANG_NAT": "556",
       "_classement_nom": "Senior 3 Homme Arc à Poulies 2027"
     },
     {
@@ -82595,7 +82595,7 @@
       "TAE_TYPE": "",
       "CAT_TIR": "",
       "CAT_CLASS": "",
-      "RANG_NAT": "648",
+      "RANG_NAT": "649",
       "_classement_nom": "Senior 3 Homme Arc à Poulies 2027"
     },
     {
